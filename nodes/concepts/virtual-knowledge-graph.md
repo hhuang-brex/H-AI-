@@ -16,6 +16,7 @@ related:
   - [[repair-and-clarification]]
   - [[mcp-tool-layer]]
   - [[references-ontology-agents-2026-11]]
+  - [[context-engineering]]
 status: living
 created: 2026-11-29
 ---

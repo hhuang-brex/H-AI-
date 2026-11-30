@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-29",
   "node_count": 185,
-  "edge_count": 1784,
+  "edge_count": 1786,
   "nodes": [
     {
       "id": "action-authority",
@@ -1108,7 +1108,8 @@
         "references-context-management-2026-11",
         "manus-context-engineering",
         "semantic-context-layer",
-        "open-knowledge-format"
+        "open-knowledge-format",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -5790,7 +5791,9 @@
       ],
       "status": "living",
       "created": "2026-11-29",
-      "clusters": [],
+      "clusters": [
+        "context-engineering"
+      ],
       "related": [
         "semantic-context-layer",
         "ontology-grounded-agent",
@@ -5803,7 +5806,8 @@
         "tool-schema-design",
         "repair-and-clarification",
         "mcp-tool-layer",
-        "references-ontology-agents-2026-11"
+        "references-ontology-agents-2026-11",
+        "context-engineering"
       ]
     },
     {
@@ -7796,6 +7800,11 @@
     {
       "from": "context-engineering",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
+      "to": "virtual-knowledge-graph",
       "kind": "related"
     },
     {
@@ -14626,6 +14635,11 @@
     {
       "from": "virtual-knowledge-graph",
       "to": "building-ontology-backed-memory",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "context-engineering",
       "kind": "related"
     },
     {

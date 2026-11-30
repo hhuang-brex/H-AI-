@@ -141,6 +141,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [skill-text-authoring](nodes/concepts/skill-text-authoring.md) — how to improve a skill's instruction text by hand: cut what the model already knows, match specificity to task fragility, structure for partial reads, keep rule sets small and unnested, and gate every edit on an eval.
 - [sms-context-windowing](nodes/concepts/sms-context-windowing.md) — what's in the prompt: per-thread, structured, bounded.
 - [text-to-sql-retrieval](nodes/concepts/text-to-sql-retrieval.md) — natural-language→SQL over a structured store as a retrieval modality beside RAG — with its guardrail bundle: dynamic schema selection, dynamic few-shot, SELECT-only, record cap, bounded self-correcting retry.
+- [virtual-knowledge-graph](nodes/concepts/virtual-knowledge-graph.md) — Virtual knowledge graph (ontology-based data access): query data where it lives through an ontology and mappings, add symbolic reasoning, and expose it to agents as tools. AWS's 2026 reference architecture, assessed.
 
 **[domain-chatbot-design](nodes/topics/domain-chatbot-design.md)**
 - [action-authority](nodes/concepts/action-authority.md) — what the bot can *do*; tiered authority enforced at the tool layer.
@@ -274,9 +275,6 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [tool-result-grounding](nodes/concepts/tool-result-grounding.md) — feeding tool output back into the loop so the model can act on it — trimming, shaping, and distinguishing error from success.
 - [tool-schema-design](nodes/concepts/tool-schema-design.md) — writing tool definitions the model can reliably pick and call — names, descriptions, parameter shapes, and the errors they return.
 - [tool-selection-and-routing](nodes/concepts/tool-selection-and-routing.md) — helping the model pick the right tool when there are many — disambiguation, hierarchical routing, and keeping the active set small.
-
-**Concepts — unclustered**
-- [virtual-knowledge-graph](nodes/concepts/virtual-knowledge-graph.md) — Virtual knowledge graph (ontology-based data access): query data where it lives through an ontology and mappings, add symbolic reasoning, and expose it to agents as tools. AWS's 2026 reference architecture, assessed.
 
 ### Projects — by kind
 
