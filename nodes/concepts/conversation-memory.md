@@ -12,6 +12,7 @@ related:
   - [[escalation-handoff]]
   - [[repair-and-clarification]]
   - [[episode-boundary-detection]]
+  - [[open-knowledge-format]]
 status: living
 created: 2026-06-08
 summary: "three horizons; what to remember, what not to."

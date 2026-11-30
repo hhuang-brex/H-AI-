@@ -17,6 +17,7 @@ related:
   - [[references-agent-skill-authoring]]
   - [[uber-agent-skills-at-scale]]
   - [[mcp-tool-layer]]
+  - [[open-knowledge-format]]
 status: living
 created: 2026-06-21
 ---

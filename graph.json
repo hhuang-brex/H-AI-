@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-25",
-  "node_count": 179,
-  "edge_count": 1671,
+  "generated": "2026-11-29",
+  "node_count": 180,
+  "edge_count": 1692,
   "nodes": [
     {
       "id": "action-authority",
@@ -429,7 +429,8 @@
         "skill-lifecycle-and-drift",
         "references-agent-skill-authoring",
         "uber-agent-skills-at-scale",
-        "mcp-tool-layer"
+        "mcp-tool-layer",
+        "open-knowledge-format"
       ]
     },
     {
@@ -1015,7 +1016,8 @@
         "just-in-time-context",
         "references-context-management-2026-11",
         "manus-context-engineering",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "open-knowledge-format"
       ]
     },
     {
@@ -1085,7 +1087,8 @@
         "domain-knowledge-injection",
         "escalation-handoff",
         "repair-and-clarification",
-        "episode-boundary-detection"
+        "episode-boundary-detection",
+        "open-knowledge-format"
       ]
     },
     {
@@ -3034,6 +3037,45 @@
       ]
     },
     {
+      "id": "open-knowledge-format",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/open-knowledge-format.md",
+      "title": "Open Knowledge Format (OKF)",
+      "summary": "Google Cloud's Open Knowledge Format (OKF v0.2): agent-maintained knowledge as markdown + frontmatter with provenance, trust tiers, staleness, and attested computations; plus a first paper using it for memory.",
+      "tags": [
+        "okf",
+        "knowledge-format",
+        "provenance",
+        "trust",
+        "context-engineering",
+        "semantic-layer",
+        "memory"
+      ],
+      "status": "living",
+      "created": "2026-11-29",
+      "clusters": [
+        "context-engineering"
+      ],
+      "related": [
+        "semantic-context-layer",
+        "context-engineering",
+        "agent-skills-progressive-disclosure",
+        "just-in-time-context",
+        "ontology-knowledge-memory-layering",
+        "building-ontology-backed-memory",
+        "bitemporal-fact-invalidation-memory",
+        "skill-lifecycle-and-drift",
+        "text-to-sql-retrieval",
+        "tool-result-grounding",
+        "conversation-memory",
+        "memory-retrieval",
+        "episode-boundary-detection",
+        "system-one-decision-models",
+        "references-ontology-agents-2026-11"
+      ]
+    },
+    {
       "id": "operator-trust-injection",
       "type": "concept",
       "kind": null,
@@ -3924,7 +3966,8 @@
         "references-ontology-llm-agents",
         "ontology-grounded-agent",
         "building-ontology-backed-memory",
-        "memory-graph-topology"
+        "memory-graph-topology",
+        "open-knowledge-format"
       ]
     },
     {
@@ -4501,7 +4544,8 @@
         "references-ontology-agents-2026-11",
         "references-ontology-llm-agents",
         "context-engineering",
-        "task-agent-pattern"
+        "task-agent-pattern",
+        "open-knowledge-format"
       ]
     },
     {
@@ -5017,7 +5061,8 @@
         "harness-token-economics",
         "llm-output-design",
         "task-agent-pattern",
-        "decision-model-deployment"
+        "decision-model-deployment",
+        "open-knowledge-format"
       ]
     },
     {
@@ -6428,6 +6473,11 @@
     },
     {
       "from": "agent-skills-progressive-disclosure",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "agent-skills-progressive-disclosure",
       "to": "references-agent-skill-authoring",
       "kind": "related"
     },
@@ -7278,6 +7328,11 @@
     },
     {
       "from": "context-engineering",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
       "to": "prompt-component-attribution",
       "kind": "related"
     },
@@ -7404,6 +7459,11 @@
     {
       "from": "conversation-memory",
       "to": "escalation-handoff",
+      "kind": "related"
+    },
+    {
+      "from": "conversation-memory",
+      "to": "open-knowledge-format",
       "kind": "related"
     },
     {
@@ -10317,6 +10377,81 @@
       "kind": "related"
     },
     {
+      "from": "open-knowledge-format",
+      "to": "agent-skills-progressive-disclosure",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "bitemporal-fact-invalidation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "building-ontology-backed-memory",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "conversation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "episode-boundary-detection",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "just-in-time-context",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "memory-retrieval",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "ontology-knowledge-memory-layering",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "references-ontology-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "semantic-context-layer",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "system-one-decision-models",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "text-to-sql-retrieval",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
+      "to": "tool-result-grounding",
+      "kind": "related"
+    },
+    {
       "from": "operator-trust-injection",
       "to": "conversation-memory",
       "kind": "related"
@@ -11548,6 +11683,11 @@
     },
     {
       "from": "references-ontology-agents-2026-11",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "references-ontology-agents-2026-11",
       "to": "references-ontology-llm-agents",
       "kind": "related"
     },
@@ -12274,6 +12414,11 @@
     {
       "from": "semantic-context-layer",
       "to": "ontology-knowledge-memory-layering",
+      "kind": "related"
+    },
+    {
+      "from": "semantic-context-layer",
+      "to": "open-knowledge-format",
       "kind": "related"
     },
     {
@@ -13054,6 +13199,11 @@
     {
       "from": "system-one-decision-models",
       "to": "native-thinking-vs-prompted-reasoning",
+      "kind": "related"
+    },
+    {
+      "from": "system-one-decision-models",
+      "to": "open-knowledge-format",
       "kind": "related"
     },
     {

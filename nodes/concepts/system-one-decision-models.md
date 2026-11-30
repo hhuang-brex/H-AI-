@@ -19,6 +19,7 @@ related:
   - [[llm-output-design]]
   - [[task-agent-pattern]]
   - [[decision-model-deployment]]
+  - [[open-knowledge-format]]
 status: living
 created: 2026-10-25
 ---

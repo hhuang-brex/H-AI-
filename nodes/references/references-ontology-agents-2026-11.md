@@ -9,6 +9,7 @@ related:
   - [[ontology-grounded-agent]]
   - [[building-ontology-backed-memory]]
   - [[memory-graph-topology]]
+  - [[open-knowledge-format]]
 status: snapshot
 created: 2026-11-25
 ---
@@ -57,6 +58,11 @@ Sources for [semantic-context-layer](../concepts/semantic-context-layer.md). Thi
 | [Microsoft GraphRAG docs](https://microsoft.github.io/graphrag/) | Indexing pipeline and query modes; recommends prompt tuning |
 
 **Failed to verify:** Palantir's "Ontology augmented generation" page returned 404 at `/docs/foundry/architecture-center/ontology-augmented-generation/`, and the AIP overview does not describe how permissions apply to LLM actions. The dbt docs list the Administrative API as both self-hosted-only and remote-supported. The Snowflake spec never states that these fields improve accuracy, only "higher-quality results."
+
+## Open Knowledge Format (fetched 2026-11-29)
+
+- [OKF SPEC.md v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) — Google Cloud knowledge-catalog repo, Apache-2.0; v0.2 landed 2026-07-24 (commit 780fe9d), last spec edit 2026-08-21. Read in full.
+- [2611.34576](https://arxiv.org/abs/2611.34576) — *Procedure Inference as Memory*, Bodigutla et al., 2026-11-25. OKF-indexed episodic memory for a hiring assistant; HTML read to 100k of 116k characters (appendices not read). Distilled in [open-knowledge-format](../concepts/open-knowledge-format.md).
 
 ## Read but not used
 
