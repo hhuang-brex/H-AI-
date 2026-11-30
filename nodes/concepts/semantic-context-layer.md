@@ -24,6 +24,7 @@ related:
   - [[context-engineering]]
   - [[task-agent-pattern]]
   - [[open-knowledge-format]]
+  - [[virtual-knowledge-graph]]
 status: living
 created: 2026-11-25
 ---
@@ -77,7 +78,7 @@ Three shared design choices line up with the research above:
 - **Actions sit next to meaning.** Palantir puts write actions in the ontology itself, with an optional confirmation step, which is the action-gating job in the first table.
 - **Valid values are first-class.** Snowflake's enumerated sample values and dbt's `get_dimension_values` stop the model inventing filter values, the same failure the process-graph paper fixed with code lists.
 
-A vendor-neutral file format for such a layer, with provenance and trust fields, is [open-knowledge-format](open-knowledge-format.md).
+Querying data in place through an ontology and mappings, with symbolic reasoning, is [virtual-knowledge-graph](virtual-knowledge-graph.md) (AWS's 2026 reference architecture). A vendor-neutral file format for such a layer, with provenance and trust fields, is [open-knowledge-format](open-knowledge-format.md).
 
 ## The pattern
 

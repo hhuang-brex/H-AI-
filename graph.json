@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-29",
-  "node_count": 184,
-  "edge_count": 1767,
+  "node_count": 185,
+  "edge_count": 1784,
   "nodes": [
     {
       "id": "action-authority",
@@ -3101,7 +3101,8 @@
         "domain-event-task-ontology",
         "decision-engine-contract",
         "references-ontology-llm-agents",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -3133,7 +3134,8 @@
         "domain-knowledge-injection",
         "agent-native-memory-framework",
         "references-ontology-llm-agents",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -4136,7 +4138,8 @@
         "ontology-grounded-agent",
         "building-ontology-backed-memory",
         "memory-graph-topology",
-        "open-knowledge-format"
+        "open-knowledge-format",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -4714,7 +4717,8 @@
         "references-ontology-llm-agents",
         "context-engineering",
         "task-agent-pattern",
-        "open-knowledge-format"
+        "open-knowledge-format",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -5391,7 +5395,8 @@
         "grounding-and-citation",
         "prompt-time-knowledge-capture",
         "prince-reliable-agentic-case-study",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -5764,6 +5769,41 @@
         "conversation-memory",
         "cot-as-forensic-artifact",
         "llm-evaluation"
+      ]
+    },
+    {
+      "id": "virtual-knowledge-graph",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/virtual-knowledge-graph.md",
+      "title": "Virtual Knowledge Graph",
+      "summary": "Virtual knowledge graph (ontology-based data access): query data where it lives through an ontology and mappings, add symbolic reasoning, and expose it to agents as tools. AWS's 2026 reference architecture, assessed.",
+      "tags": [
+        "ontology",
+        "knowledge-graph",
+        "semantic-layer",
+        "obda",
+        "sparql",
+        "reasoning",
+        "mcp",
+        "aws"
+      ],
+      "status": "living",
+      "created": "2026-11-29",
+      "clusters": [],
+      "related": [
+        "semantic-context-layer",
+        "ontology-grounded-agent",
+        "ontology-as-validator-shacl",
+        "ontology-knowledge-memory-layering",
+        "building-ontology-backed-memory",
+        "llm-as-autoformalizer-plus-solver",
+        "text-to-sql-retrieval",
+        "open-knowledge-format",
+        "tool-schema-design",
+        "repair-and-clarification",
+        "mcp-tool-layer",
+        "references-ontology-agents-2026-11"
       ]
     },
     {
@@ -10749,6 +10789,11 @@
       "kind": "related"
     },
     {
+      "from": "ontology-as-validator-shacl",
+      "to": "virtual-knowledge-graph",
+      "kind": "related"
+    },
+    {
       "from": "ontology-grounded-agent",
       "to": "agent-native-memory-framework",
       "kind": "related"
@@ -10791,6 +10836,11 @@
     {
       "from": "ontology-grounded-agent",
       "to": "task-agent-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "ontology-grounded-agent",
+      "to": "virtual-knowledge-graph",
       "kind": "related"
     },
     {
@@ -12229,6 +12279,11 @@
       "kind": "related"
     },
     {
+      "from": "references-ontology-agents-2026-11",
+      "to": "virtual-knowledge-graph",
+      "kind": "related"
+    },
+    {
       "from": "references-ontology-llm-agents",
       "to": "bitemporal-fact-invalidation-memory",
       "kind": "related"
@@ -12981,6 +13036,11 @@
     {
       "from": "semantic-context-layer",
       "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "semantic-context-layer",
+      "to": "virtual-knowledge-graph",
       "kind": "related"
     },
     {
@@ -14034,6 +14094,11 @@
       "kind": "related"
     },
     {
+      "from": "text-to-sql-retrieval",
+      "to": "virtual-knowledge-graph",
+      "kind": "related"
+    },
+    {
       "from": "thread-disambiguation-prompts",
       "to": "episode-boundary-detection",
       "kind": "related"
@@ -14556,6 +14621,66 @@
     {
       "from": "verbal-self-correction",
       "to": "verbal-reinforcement-vs-gradient-rl",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "building-ontology-backed-memory",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "llm-as-autoformalizer-plus-solver",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "mcp-tool-layer",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "ontology-as-validator-shacl",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "ontology-grounded-agent",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "ontology-knowledge-memory-layering",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "references-ontology-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "repair-and-clarification",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "semantic-context-layer",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "text-to-sql-retrieval",
+      "kind": "related"
+    },
+    {
+      "from": "virtual-knowledge-graph",
+      "to": "tool-schema-design",
       "kind": "related"
     },
     {

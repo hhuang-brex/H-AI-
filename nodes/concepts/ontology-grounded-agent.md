@@ -13,6 +13,7 @@ related:
   - [[agent-native-memory-framework]]
   - [[references-ontology-llm-agents]]
   - [[semantic-context-layer]]
+  - [[virtual-knowledge-graph]]
 status: living
 created: 2026-07-03
 ---

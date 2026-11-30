@@ -275,6 +275,9 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [tool-schema-design](nodes/concepts/tool-schema-design.md) — writing tool definitions the model can reliably pick and call — names, descriptions, parameter shapes, and the errors they return.
 - [tool-selection-and-routing](nodes/concepts/tool-selection-and-routing.md) — helping the model pick the right tool when there are many — disambiguation, hierarchical routing, and keeping the active set small.
 
+**Concepts — unclustered**
+- [virtual-knowledge-graph](nodes/concepts/virtual-knowledge-graph.md) — Virtual knowledge graph (ontology-based data access): query data where it lives through an ontology and mappings, add symbolic reasoning, and expose it to agents as tools. AWS's 2026 reference architecture, assessed.
+
 ### Projects — by kind
 
 **Specs**

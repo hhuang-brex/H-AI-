@@ -10,6 +10,7 @@ related:
   - [[building-ontology-backed-memory]]
   - [[memory-graph-topology]]
   - [[open-knowledge-format]]
+  - [[virtual-knowledge-graph]]
 status: snapshot
 created: 2026-11-25
 ---
@@ -63,6 +64,10 @@ Sources for [semantic-context-layer](../concepts/semantic-context-layer.md). Thi
 
 - [OKF SPEC.md v0.2](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) — Google Cloud knowledge-catalog repo, Apache-2.0; v0.2 landed 2026-07-24 (commit 780fe9d), last spec edit 2026-08-21. Read in full.
 - [2611.34576](https://arxiv.org/abs/2611.34576) — *Procedure Inference as Memory*, Bodigutla et al., 2026-11-25. OKF-indexed episodic memory for a hiring assistant; HTML read to 100k of 116k characters (appendices not read). Distilled in [open-knowledge-format](../concepts/open-knowledge-format.md).
+
+## AWS virtual knowledge graph guide (fetched 2026-11-29)
+
+- [Semantic Layer for Agentic AI using Ontology, Symbolic Reasoning, and Virtual Knowledge Graph](https://docs.aws.amazon.com/prescriptive-guidance/latest/semantic-layer-agentic-ai-ontology-reasoning-virtual-knowledge-graph/semantic-layer-agentic-ai-ontology-reasoning-virtual-knowledge-graph.html) — AWS Prescriptive Guidance, Simpson, Riggan, Schiros; published 2026-07-24; tradeoffs page dated "as of May 2026." Seven of its pages read. No measured results. Distilled in [virtual-knowledge-graph](../concepts/virtual-knowledge-graph.md).
 
 ## Read but not used
 
