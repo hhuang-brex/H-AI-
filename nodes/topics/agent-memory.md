@@ -28,6 +28,7 @@ related:
   - [[proactive-memory-intervention]]
   - [[prompt-time-knowledge-capture]]
   - [[memory-poisoning]]
+  - [[offline-memory-consolidation]]
 status: living
 created: 2026-06-12
 ---

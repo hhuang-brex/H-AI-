@@ -20,6 +20,7 @@ related:
   - [[prompt-injection-and-isolation]]
   - [[task-agent-pattern]]
   - [[references-assistant-agents-2026-11]]
+  - [[offline-memory-consolidation]]
 status: living
 created: 2026-11-29
 ---

@@ -10,6 +10,7 @@ related:
   - [[conversation-memory]]
   - [[references-task-agent-design]]
   - [[assistant-delegation-design]]
+  - [[offline-memory-consolidation]]
 status: snapshot
 created: 2026-11-29
 ---
@@ -54,6 +55,10 @@ For [assistant-delegation-design](../concepts/assistant-delegation-design.md).
 | Papers | Empty commitments [2610.01045](https://arxiv.org/abs/2610.01045); SABench [2610.34167](https://arxiv.org/abs/2610.34167) (NeurIPS 2026); BARC-Bench [2610.32024](https://arxiv.org/abs/2610.32024); delegated-scope violations [2611.04086](https://arxiv.org/abs/2611.04086); revocation [2609.21284](https://arxiv.org/abs/2609.21284); ResidualAuth [2609.08062](https://arxiv.org/abs/2609.08062); delegation survey [2611.09730](https://arxiv.org/abs/2611.09730); MANDATE taxonomy [2610.34748](https://arxiv.org/abs/2610.34748); OpenClaw values [2609.22067](https://arxiv.org/abs/2609.22067); CASK [2610.09008](https://arxiv.org/abs/2610.09008); EGMemory [2609.23465](https://arxiv.org/abs/2609.23465); plan-commitment threshold [2611.19663](https://arxiv.org/abs/2611.19663) |
 
 Searches on scheduling and calendar agents returned mostly LLM-serving schedulers, not calendar assistants. OpenAI's engineering blog had no assistant-agent posts in range.
+
+## Offline consolidation (fetched 2026-11-29)
+
+For [offline-memory-consolidation](../concepts/offline-memory-consolidation.md): Sleep-time Compute [2504.13171](https://arxiv.org/abs/2504.13171); Auto-Dreamer [2605.20616](https://arxiv.org/abs/2605.20616); MemDream [2609.34545](https://arxiv.org/abs/2609.34545); SLICE-Mem [2610.33015](https://arxiv.org/abs/2610.33015); Manufactured Confidence [2606.29279](https://arxiv.org/abs/2606.29279); AuthMem-Bench [2608.01679](https://arxiv.org/abs/2608.01679); LAPSE [2609.36457](https://arxiv.org/abs/2609.36457); TrustMem [2606.25161](https://arxiv.org/abs/2606.25161); "Can an LLM dream?" [2611.21648](https://arxiv.org/abs/2611.21648); Retain or Consolidate [2607.17545](https://arxiv.org/abs/2607.17545); MEMOIR [2611.07631](https://arxiv.org/abs/2611.07631); consolidation epistemics [2609.33013](https://arxiv.org/abs/2609.33013). Read but not used: Skill Dreaming [2610.36188](https://arxiv.org/abs/2610.36188) (no numbers in abstract), sleep-like fast weights [2605.26099](https://arxiv.org/abs/2605.26099) (model-internal), dual-layer memory [2608.22215](https://arxiv.org/abs/2608.22215). arXiv searches for "dreaming" and "sleep-time compute" mostly returned world-model RL and sleep-medicine papers.
 
 ## Not followed up
 

@@ -22,6 +22,7 @@ related:
   - [[llm-evaluation]]
   - [[action-execution-safety]]
   - [[references-rsi-2026-11]]
+  - [[offline-memory-consolidation]]
 status: living
 created: 2026-10-18
 ---

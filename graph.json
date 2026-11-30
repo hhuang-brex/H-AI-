@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-29",
-  "node_count": 183,
-  "edge_count": 1747,
+  "node_count": 184,
+  "edge_count": 1767,
   "nodes": [
     {
       "id": "action-authority",
@@ -366,7 +366,8 @@
         "references-memory-theory",
         "proactive-memory-intervention",
         "prompt-time-knowledge-capture",
-        "memory-poisoning"
+        "memory-poisoning",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -619,7 +620,8 @@
         "goal-decomposition",
         "prompt-injection-and-isolation",
         "task-agent-pattern",
-        "references-assistant-agents-2026-11"
+        "references-assistant-agents-2026-11",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -1178,7 +1180,8 @@
         "repair-and-clarification",
         "episode-boundary-detection",
         "open-knowledge-format",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -2736,7 +2739,8 @@
         "references-context-and-memory",
         "memory-poisoning",
         "decision-model-deployment",
-        "episode-boundary-detection"
+        "episode-boundary-detection",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -2809,7 +2813,8 @@
         "multi-agent-delegation",
         "agent-native-memory-framework",
         "references-recursive-self-improvement",
-        "recursive-self-improvement"
+        "recursive-self-improvement",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -2989,6 +2994,44 @@
         "recency-bias-prompt-design",
         "llm-observability",
         "system-one-decision-models"
+      ]
+    },
+    {
+      "id": "offline-memory-consolidation",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/offline-memory-consolidation.md",
+      "title": "Offline Memory Consolidation (\"Dreaming\")",
+      "summary": "\\\"Dreaming\\\": consolidate agent memory offline from logs instead of during the task. What it buys, how it goes wrong (hearsay becomes fact, authority collapses), and the gates a builder needs.",
+      "tags": [
+        "memory",
+        "consolidation",
+        "dreaming",
+        "sleep-time-compute",
+        "background",
+        "agent",
+        "provenance"
+      ],
+      "status": "living",
+      "created": "2026-11-29",
+      "clusters": [
+        "agent-memory",
+        "recursive-self-improvement"
+      ],
+      "related": [
+        "memory-consolidation-and-forgetting",
+        "conversation-memory",
+        "agent-memory",
+        "assistant-delegation-design",
+        "assistant-agent-failure-modes",
+        "background-agent-execution",
+        "memory-poisoning",
+        "bitemporal-fact-invalidation-memory",
+        "skill-lifecycle-and-drift",
+        "open-knowledge-format",
+        "context-compaction",
+        "recursive-self-improvement",
+        "references-assistant-agents-2026-11"
       ]
     },
     {
@@ -3650,7 +3693,8 @@
         "decision-audit-trail",
         "llm-evaluation",
         "action-execution-safety",
-        "references-rsi-2026-11"
+        "references-rsi-2026-11",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -3741,7 +3785,8 @@
         "background-agent-execution",
         "conversation-memory",
         "references-task-agent-design",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "offline-memory-consolidation"
       ]
     },
     {
@@ -6510,6 +6555,11 @@
     },
     {
       "from": "agent-memory",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "agent-memory",
       "to": "ontology-knowledge-memory-layering",
       "kind": "related"
     },
@@ -6956,6 +7006,11 @@
     {
       "from": "assistant-delegation-design",
       "to": "memory-consolidation-and-forgetting",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "offline-memory-consolidation",
       "kind": "related"
     },
     {
@@ -7786,6 +7841,11 @@
     {
       "from": "conversation-memory",
       "to": "escalation-handoff",
+      "kind": "related"
+    },
+    {
+      "from": "conversation-memory",
+      "to": "offline-memory-consolidation",
       "kind": "related"
     },
     {
@@ -10175,6 +10235,11 @@
     },
     {
       "from": "memory-consolidation-and-forgetting",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "memory-consolidation-and-forgetting",
       "to": "prompt-time-knowledge-capture",
       "kind": "related"
     },
@@ -10266,6 +10331,11 @@
     {
       "from": "memory-poisoning",
       "to": "multi-agent-delegation",
+      "kind": "related"
+    },
+    {
+      "from": "memory-poisoning",
+      "to": "offline-memory-consolidation",
       "kind": "related"
     },
     {
@@ -10496,6 +10566,71 @@
     {
       "from": "native-thinking-vs-prompted-reasoning",
       "to": "system-one-decision-models",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "agent-memory",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "bitemporal-fact-invalidation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "context-compaction",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "conversation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "memory-consolidation-and-forgetting",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "memory-poisoning",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "references-assistant-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "skill-lifecycle-and-drift",
       "kind": "related"
     },
     {
@@ -11470,6 +11605,11 @@
     },
     {
       "from": "recursive-self-improvement",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "recursive-self-improvement",
       "to": "offline-prompt-optimization",
       "kind": "related"
     },
@@ -11621,6 +11761,11 @@
     {
       "from": "references-assistant-agents-2026-11",
       "to": "conversation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "offline-memory-consolidation",
       "kind": "related"
     },
     {

@@ -14,6 +14,7 @@ related:
   - [[episode-boundary-detection]]
   - [[open-knowledge-format]]
   - [[assistant-agent-failure-modes]]
+  - [[offline-memory-consolidation]]
 status: living
 created: 2026-06-08
 summary: "three horizons; what to remember, what not to."

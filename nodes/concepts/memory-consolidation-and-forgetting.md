@@ -15,6 +15,7 @@ related:
   - [[memory-poisoning]]
   - [[decision-model-deployment]]
   - [[episode-boundary-detection]]
+  - [[offline-memory-consolidation]]
 status: living
 created: 2026-06-12
 ---
@@ -60,6 +61,8 @@ This is the same mechanism [agentic-context-engineering-ace](agentic-context-eng
 ## The science framing
 
 Consolidation and decay are not engineering conveniences retrofitted with biology vocabulary — they're directly modeled on memory consolidation and the adaptive value of forgetting from cognitive science, and instantiated in LLM-agent memory systems (memory-stream reflection, OS-style eviction from main context to external store). Treat the empirical work as design source, not decoration; see [references-context-and-memory](../references/references-context-and-memory.md).
+
+Running consolidation offline ("dreaming") and its specific failures — hearsay hardening into fact, lost authority, flattened time cues — are in [offline-memory-consolidation](offline-memory-consolidation.md).
 
 ## Pitfalls
 
