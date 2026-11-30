@@ -21,6 +21,7 @@ related:
   - [[task-agent-pattern]]
   - [[human-in-the-loop-control]]
   - [[references-assistant-agents-2026-11]]
+  - [[assistant-delegation-design]]
 status: living
 created: 2026-11-29
 ---
@@ -95,6 +96,8 @@ The graph's synthesis:
 5. **Hard facts in an auditable store,** not compressed context.
 6. **All inbound content untrusted; outbound content checked.**
 7. **Eval on outcomes,** not tool-call success: completed before deadline, check-ins acted on, drafts sent unedited.
+
+The design side (goals shaped for review, permissions over instructions, promises backed by a runtime, side-effect checks, curated knowledge) is [assistant-delegation-design](assistant-delegation-design.md).
 
 ## References
 

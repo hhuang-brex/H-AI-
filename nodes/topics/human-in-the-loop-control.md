@@ -15,6 +15,7 @@ related:
   - [[action-authority]]
   - [[hard-surface-irrevocability]]
   - [[assistant-agent-failure-modes]]
+  - [[assistant-delegation-design]]
 status: living
 created: 2026-06-11
 ---

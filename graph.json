@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-29",
-  "node_count": 182,
-  "edge_count": 1723,
+  "node_count": 183,
+  "edge_count": 1747,
   "nodes": [
     {
       "id": "action-authority",
@@ -35,7 +35,8 @@
         "intent-and-disambiguation",
         "prompt-injection-and-isolation",
         "recursive-self-improvement",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -576,6 +577,48 @@
         "recursive-self-improvement",
         "task-agent-pattern",
         "human-in-the-loop-control",
+        "references-assistant-agents-2026-11",
+        "assistant-delegation-design"
+      ]
+    },
+    {
+      "id": "assistant-delegation-design",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/assistant-delegation-design.md",
+      "title": "Assistant Delegation Design",
+      "summary": "How to design a delegated assistant agent: give goals shaped for review, limit permissions rather than instruct, back every promise with a runtime, check side effects, and curate knowledge from flags.",
+      "tags": [
+        "assistant",
+        "delegation",
+        "goals",
+        "permissions",
+        "review",
+        "memory",
+        "proactive"
+      ],
+      "status": "living",
+      "created": "2026-11-29",
+      "clusters": [
+        "human-in-the-loop-control",
+        "task-agent-pattern"
+      ],
+      "related": [
+        "assistant-agent-failure-modes",
+        "action-authority",
+        "confirm-before-act",
+        "human-in-the-loop-control",
+        "background-agent-execution",
+        "mcp-tasks-long-running-tools",
+        "turn-taking-and-proactivity",
+        "skill-lifecycle-and-drift",
+        "open-knowledge-format",
+        "memory-consolidation-and-forgetting",
+        "stop-and-yield-conditions",
+        "plan-execute-replan",
+        "goal-decomposition",
+        "prompt-injection-and-isolation",
+        "task-agent-pattern",
         "references-assistant-agents-2026-11"
       ]
     },
@@ -923,7 +966,8 @@
         "decision-audit-trail",
         "system-one-decision-models",
         "decision-model-deployment",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -1875,7 +1919,8 @@
         "task-planning",
         "plan-execute-replan",
         "decision-engine-contract",
-        "agent-control-loop"
+        "agent-control-loop",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -2057,7 +2102,8 @@
         "stop-and-yield-conditions",
         "action-authority",
         "hard-surface-irrevocability",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -3120,7 +3166,8 @@
         "memory-retrieval",
         "episode-boundary-detection",
         "system-one-decision-models",
-        "references-ontology-agents-2026-11"
+        "references-ontology-agents-2026-11",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -3693,7 +3740,8 @@
         "turn-taking-and-proactivity",
         "background-agent-execution",
         "conversation-memory",
-        "references-task-agent-design"
+        "references-task-agent-design",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -5179,7 +5227,8 @@
         "system-one-decision-models",
         "decision-model-deployment",
         "semantic-context-layer",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "assistant-delegation-design"
       ]
     },
     {
@@ -5847,6 +5896,11 @@
     {
       "from": "action-authority",
       "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "action-authority",
+      "to": "assistant-delegation-design",
       "kind": "related"
     },
     {
@@ -6781,6 +6835,11 @@
     },
     {
       "from": "assistant-agent-failure-modes",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
       "to": "background-agent-execution",
       "kind": "related"
     },
@@ -6856,6 +6915,86 @@
     },
     {
       "from": "assistant-agent-failure-modes",
+      "to": "turn-taking-and-proactivity",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "goal-decomposition",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "human-in-the-loop-control",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "mcp-tasks-long-running-tools",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "memory-consolidation-and-forgetting",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "plan-execute-replan",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "references-assistant-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "stop-and-yield-conditions",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "task-agent-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
       "to": "turn-taking-and-proactivity",
       "kind": "related"
     },
@@ -7267,6 +7406,11 @@
     {
       "from": "confirm-before-act",
       "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "confirm-before-act",
+      "to": "assistant-delegation-design",
       "kind": "related"
     },
     {
@@ -8681,6 +8825,11 @@
     },
     {
       "from": "goal-decomposition",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "goal-decomposition",
       "to": "decision-engine-contract",
       "kind": "related"
     },
@@ -8882,6 +9031,11 @@
     {
       "from": "human-in-the-loop-control",
       "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "human-in-the-loop-control",
+      "to": "assistant-delegation-design",
       "kind": "related"
     },
     {
@@ -10576,6 +10730,11 @@
     },
     {
       "from": "open-knowledge-format",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "open-knowledge-format",
       "to": "bitemporal-fact-invalidation-memory",
       "kind": "related"
     },
@@ -11447,6 +11606,11 @@
     {
       "from": "references-assistant-agents-2026-11",
       "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "assistant-delegation-design",
       "kind": "related"
     },
     {
@@ -13467,6 +13631,11 @@
     {
       "from": "task-agent-pattern",
       "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "task-agent-pattern",
+      "to": "assistant-delegation-design",
       "kind": "related"
     },
     {

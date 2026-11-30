@@ -9,6 +9,7 @@ related:
   - [[plan-execute-replan]]
   - [[decision-engine-contract]]
   - [[agent-control-loop]]
+  - [[assistant-delegation-design]]
 status: living
 created: 2026-06-11
 ---

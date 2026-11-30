@@ -160,6 +160,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 **[human-in-the-loop-control](nodes/topics/human-in-the-loop-control.md)**
 - [action-authority](nodes/concepts/action-authority.md) — what the bot can *do*; tiered authority enforced at the tool layer.
 - [assistant-agent-failure-modes](nodes/concepts/assistant-agent-failure-modes.md) — Where executive- and personal-assistant agents fail, per 2026 benchmarks: dropped follow-through, over-proactivity, treating proposals as permission, stale preferences, and injection through content.
+- [assistant-delegation-design](nodes/concepts/assistant-delegation-design.md) — How to design a delegated assistant agent: give goals shaped for review, limit permissions rather than instruct, back every promise with a runtime, check side effects, and curate knowledge from flags.
 - [confirm-before-act](nodes/concepts/confirm-before-act.md) — gating an action on explicit user approval, with the gate's strictness scaled to the action's reversibility and blast radius.
 - [hard-surface-irrevocability](nodes/concepts/hard-surface-irrevocability.md) — irrevocable output channels as a first-class category.
 - [interrupt-and-resume](nodes/concepts/interrupt-and-resume.md) — stopping a run in flight — abort vs. pause — and resuming from durable state without redoing completed work or repeating side effects.
@@ -239,6 +240,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 
 **[task-agent-pattern](nodes/topics/task-agent-pattern.md)**
 - [assistant-agent-failure-modes](nodes/concepts/assistant-agent-failure-modes.md) — Where executive- and personal-assistant agents fail, per 2026 benchmarks: dropped follow-through, over-proactivity, treating proposals as permission, stale preferences, and injection through content.
+- [assistant-delegation-design](nodes/concepts/assistant-delegation-design.md) — How to design a delegated assistant agent: give goals shaped for review, limit permissions rather than instruct, back every promise with a runtime, check side effects, and curate knowledge from flags.
 - [decision-audit-trail](nodes/concepts/decision-audit-trail.md) — durable per-decision record (fingerprint + version + reasoning + override history); the substrate replay/drift run on.
 - [decision-engine-contract](nodes/concepts/decision-engine-contract.md) — layered output (decision + confidence + next-action) as the wire format every surface consumes.
 - [decision-model-deployment](nodes/concepts/decision-model-deployment.md) — how to put a System One decision model inside a conversing task agent: which decision points to hand it, how to set escalation thresholds, the design rule 'model judges, code enforces', and what to monitor.

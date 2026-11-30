@@ -9,6 +9,7 @@ related:
   - [[background-agent-execution]]
   - [[conversation-memory]]
   - [[references-task-agent-design]]
+  - [[assistant-delegation-design]]
 status: snapshot
 created: 2026-11-29
 ---
@@ -40,6 +41,20 @@ PraxisMemBench reports 40.78% session success vs 20.60% for "Claude Code's nativ
 | [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async), Runkle and Bengre, LangChain, 2026-11-05 | An orchestrator stays with the user and starts background subagents with start, check, update, cancel, list tools; unfinished tasks are listed in the system prompt; follow-ups either interrupt or enqueue. Pairs with [mcp-tasks-long-running-tools](../concepts/mcp-tasks-long-running-tools.md). |
 | [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory), Lance Martin, Anthropic, 2026-11-06 | Memory as layers: transcripts, notes, wikis, injected context. Telling models to "record only failures" hurt. "Dreaming" (offline review of logs) fixed a wrong note that had blocked progress. A wiki plus search beat search alone on a large corpus (61% vs 53%). Self-reported. |
 
+## Second pass (fetched 2026-11-29)
+
+For [assistant-delegation-design](../concepts/assistant-delegation-design.md).
+
+| Source | Note |
+|---|---|
+| [From tasks to goals](https://www.langchain.com/blog/from-tasks-to-goals), Harrison Chase, 2026-11-16 | Goals vs tasks; triggers; stop rules; no numbers |
+| [Goal Engineering](https://www.langchain.com/blog/goal-engineering), Chase with Actively AI, 2026-11-14 | Scope agents by "motion" so feedback transfers |
+| [How to build a knowledge factory](https://www.langchain.com/blog/knowledge-factory), Chase, 2026-11-21 | Task agents flag, a curator agent updates; no numbers |
+| [Building Draft](https://www.letta.com/blog/building-draft), Sarah Wooders, Letta, 2026-03-19 | Draft-only email, read-only keys, deliberately not proactive; one user's experience |
+| Papers | Empty commitments [2610.01045](https://arxiv.org/abs/2610.01045); SABench [2610.34167](https://arxiv.org/abs/2610.34167) (NeurIPS 2026); BARC-Bench [2610.32024](https://arxiv.org/abs/2610.32024); delegated-scope violations [2611.04086](https://arxiv.org/abs/2611.04086); revocation [2609.21284](https://arxiv.org/abs/2609.21284); ResidualAuth [2609.08062](https://arxiv.org/abs/2609.08062); delegation survey [2611.09730](https://arxiv.org/abs/2611.09730); MANDATE taxonomy [2610.34748](https://arxiv.org/abs/2610.34748); OpenClaw values [2609.22067](https://arxiv.org/abs/2609.22067); CASK [2610.09008](https://arxiv.org/abs/2610.09008); EGMemory [2609.23465](https://arxiv.org/abs/2609.23465); plan-commitment threshold [2611.19663](https://arxiv.org/abs/2611.19663) |
+
+Searches on scheduling and calendar agents returned mostly LLM-serving schedulers, not calendar assistants. OpenAI's engineering blog had no assistant-agent posts in range.
+
 ## Not followed up
 
-LangChain posts on goals ("From tasks to goals," "Goal Engineering," 2026-11-14/16) and many domain-specific personal-agent papers (health, robots, video) were seen but not read.
+Many domain-specific personal-agent papers (health, robots, video) were seen but not read.

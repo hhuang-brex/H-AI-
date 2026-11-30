@@ -19,6 +19,7 @@ related:
   - [[episode-boundary-detection]]
   - [[system-one-decision-models]]
   - [[references-ontology-agents-2026-11]]
+  - [[assistant-delegation-design]]
 status: living
 created: 2026-11-29
 ---
