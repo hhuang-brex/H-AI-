@@ -1,0 +1,45 @@
+---
+id: references-assistant-agents-2026-11
+type: reference
+tags: [assistant, proactive, personal-agent, memory, email, async, evaluation]
+summary: "Papers and engineering blogs, Aug–Nov 2026, on executive/personal assistant agents: proactivity, follow-through, authorization, memory, email safety, async agents; verified 2026-11-29."
+related:
+  - [[assistant-agent-failure-modes]]
+  - [[turn-taking-and-proactivity]]
+  - [[background-agent-execution]]
+  - [[conversation-memory]]
+  - [[references-task-agent-design]]
+status: snapshot
+created: 2026-11-29
+---
+
+# References: Assistant Agents, 2026-11
+
+Sources for [assistant-agent-failure-modes](../concepts/assistant-agent-failure-modes.md).
+
+**Method.** arXiv searches for 2026-08-01 to 2026-11-26 on personal assistant (12 results), proactive + assistant (69), personal agent (122), email + LLM agent (5), and multi-session assistant benchmarks (5). The broad "executive assistant" abstract search returned 508, mostly unrelated. I read 25 abstracts. All fetched 2026-11-29; abstracts only; numbers author-reported.
+
+## Papers
+
+| Theme | Papers |
+|---|---|
+| Follow-through | OptionWorld [2610.28491](https://arxiv.org/abs/2610.28491); AutoBuddy [2611.12393](https://arxiv.org/abs/2611.12393); EmailBench [2609.31906](https://arxiv.org/abs/2609.31906); Pro-Memory [2611.05731](https://arxiv.org/abs/2611.05731) |
+| Proactivity | HALO [2610.39086](https://arxiv.org/abs/2610.39086); TGL trigger controller [2605.30152](https://arxiv.org/abs/2605.30152); video-blind frontier [2611.30895](https://arxiv.org/abs/2611.30895); VagueBench [2611.01878](https://arxiv.org/abs/2611.01878) (EMNLP 2026 oral) |
+| Authorization | Grounding Awareness [2610.18684](https://arxiv.org/abs/2610.18684); auto-purchase line [2610.29216](https://arxiv.org/abs/2610.29216); P-ContextBench [2610.40959](https://arxiv.org/abs/2610.40959) |
+| Memory | MemPABench [2610.30485](https://arxiv.org/abs/2610.30485); StateAuditor [2608.01619](https://arxiv.org/abs/2608.01619); compressed-memory allergy test [2609.05767](https://arxiv.org/abs/2609.05767) (ACM HumanSys 2026); PraxisMemBench [2610.20022](https://arxiv.org/abs/2610.20022); HoMe memory-harness optimization [2611.34624](https://arxiv.org/abs/2611.34624) |
+| Security | Provider-side injection [2610.05266](https://arxiv.org/abs/2610.05266); AgentPhishing [2610.31404](https://arxiv.org/abs/2610.31404); self-evolution vs injection [2610.39122](https://arxiv.org/abs/2610.39122); Safe Personal RSI [2611.23651](https://arxiv.org/abs/2611.23651); email privacy rewriting [2610.18007](https://arxiv.org/abs/2610.18007) |
+| Training and scope | Terrarium app worlds, +18.34 points on τ²-bench [2610.14860](https://arxiv.org/abs/2610.14860); Org-Agent multi-user constraints [2609.34392](https://arxiv.org/abs/2609.34392); LifeVal consumer tasks [2611.06687](https://arxiv.org/abs/2611.06687) (no results in abstract) |
+
+PraxisMemBench reports 40.78% session success vs 20.60% for "Claude Code's native memory"; a benchmark from the method's own authors.
+
+## Engineering blogs (fetched 2026-11-29)
+
+| Post | Takeaways |
+|---|---|
+| [What We've Learned Building Proactive Agents](https://www.langchain.com/blog/what-weve-learned-building-proactive-agents), Sydney Runkle, LangChain, 2026-11-17 | "More than 70% of runs now come from schedules rather than an ad hoc human prompt" (self-report). Outcomes: useful action, useful silence, noise, missed opportunity. Memory signals: seed, feedback, outcomes; problems: salience, expiry, duplication. "Every check-in should be fast to review." |
+| [Agents Are Going Async](https://www.langchain.com/blog/agents-are-going-async), Runkle and Bengre, LangChain, 2026-11-05 | An orchestrator stays with the user and starts background subagents with start, check, update, cancel, list tools; unfinished tasks are listed in the system prompt; follow-ups either interrupt or enqueue. Pairs with [mcp-tasks-long-running-tools](../concepts/mcp-tasks-long-running-tools.md). |
+| [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory), Lance Martin, Anthropic, 2026-11-06 | Memory as layers: transcripts, notes, wikis, injected context. Telling models to "record only failures" hurt. "Dreaming" (offline review of logs) fixed a wrong note that had blocked progress. A wiki plus search beat search alone on a large corpus (61% vs 53%). Self-reported. |
+
+## Not followed up
+
+LangChain posts on goals ("From tasks to goals," "Goal Engineering," 2026-11-14/16) and many domain-specific personal-agent papers (health, robots, video) were seen but not read.

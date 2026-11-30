@@ -24,6 +24,7 @@ related:
   - [[system-one-decision-models]]
   - [[decision-model-deployment]]
   - [[semantic-context-layer]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-06-09
 summary: "engine-primary framing where chat is one surface among several."
@@ -76,6 +77,8 @@ The engine emits one layered decision. The surface decides how to consume it:
 - **Audit interface** — surfaces the decision + reasoning + override history
 
 The engine doesn't know which surface consumed it. A surface change should never require a contract change.
+
+For the executive-assistant case specifically, the measured failure modes (dropped follow-through, over-proactivity, proposals treated as permission, stale preferences, injection through email) are in [assistant-agent-failure-modes](../concepts/assistant-agent-failure-modes.md).
 
 ## Reframing audit
 

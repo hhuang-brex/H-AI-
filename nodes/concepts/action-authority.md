@@ -12,6 +12,7 @@ related:
   - [[intent-and-disambiguation]]
   - [[prompt-injection-and-isolation]]
   - [[recursive-self-improvement]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-06-08
 summary: "what the bot can *do*; tiered authority enforced at the tool layer."

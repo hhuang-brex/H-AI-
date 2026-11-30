@@ -14,6 +14,7 @@ related:
   - [[stop-and-yield-conditions]]
   - [[action-authority]]
   - [[hard-surface-irrevocability]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-06-11
 ---

@@ -159,6 +159,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 
 **[human-in-the-loop-control](nodes/topics/human-in-the-loop-control.md)**
 - [action-authority](nodes/concepts/action-authority.md) — what the bot can *do*; tiered authority enforced at the tool layer.
+- [assistant-agent-failure-modes](nodes/concepts/assistant-agent-failure-modes.md) — Where executive- and personal-assistant agents fail, per 2026 benchmarks: dropped follow-through, over-proactivity, treating proposals as permission, stale preferences, and injection through content.
 - [confirm-before-act](nodes/concepts/confirm-before-act.md) — gating an action on explicit user approval, with the gate's strictness scaled to the action's reversibility and blast radius.
 - [hard-surface-irrevocability](nodes/concepts/hard-surface-irrevocability.md) — irrevocable output channels as a first-class category.
 - [interrupt-and-resume](nodes/concepts/interrupt-and-resume.md) — stopping a run in flight — abort vs. pause — and resuming from durable state without redoing completed work or repeating side effects.
@@ -237,6 +238,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [thread-disambiguation-prompts](nodes/concepts/thread-disambiguation-prompts.md) — how to ask \"which thread?\" in 160 chars.
 
 **[task-agent-pattern](nodes/topics/task-agent-pattern.md)**
+- [assistant-agent-failure-modes](nodes/concepts/assistant-agent-failure-modes.md) — Where executive- and personal-assistant agents fail, per 2026 benchmarks: dropped follow-through, over-proactivity, treating proposals as permission, stale preferences, and injection through content.
 - [decision-audit-trail](nodes/concepts/decision-audit-trail.md) — durable per-decision record (fingerprint + version + reasoning + override history); the substrate replay/drift run on.
 - [decision-engine-contract](nodes/concepts/decision-engine-contract.md) — layered output (decision + confidence + next-action) as the wire format every surface consumes.
 - [decision-model-deployment](nodes/concepts/decision-model-deployment.md) — how to put a System One decision model inside a conversing task agent: which decision points to hand it, how to set escalation thresholds, the design rule 'model judges, code enforces', and what to monitor.
@@ -298,6 +300,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 ### References
 - [references-adaptive-eval](nodes/references/references-adaptive-eval.md) — verified sources for adaptive eval budgeting — anytime-valid stopping, best-arm allocation with valid use of cheap proxies, and psychometric item selection.
 - [references-agent-skill-authoring](nodes/references/references-agent-skill-authoring.md) — verified sources on writing and improving agent skill text — Anthropic's authoring guidance plus the 2026 skill-library literature on valuation, evolution, retrieval documents, compression, rule nesting, and malicious skills.
+- [references-assistant-agents-2026-11](nodes/references/references-assistant-agents-2026-11.md) — Papers and engineering blogs, Aug–Nov 2026, on executive/personal assistant agents: proactivity, follow-through, authorization, memory, email safety, async agents; verified 2026-11-29.
 - [references-chatbot-pagination](nodes/references/references-chatbot-pagination.md) — pagination reading list (Anthropic Writing Tools / Code Execution, MCP cursor spec, NN/g UX patterns).
 - [references-context-and-memory](nodes/references/references-context-and-memory.md) — verified empirical sources behind the context and memory clusters — lost-in-the-middle, context rot, RAG, MemGPT, and generative agents.
 - [references-context-management-2026-11](nodes/references/references-context-management-2026-11.md) — verified papers from 2026-10-15 to 11-19 on context management for agents: what compaction costs, why shorter context can cost more under caching, what context rot really is, and lossless alternatives to summarizing.

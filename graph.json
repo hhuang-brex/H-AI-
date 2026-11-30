@@ -1,7 +1,7 @@
 {
   "generated": "2026-11-29",
-  "node_count": 180,
-  "edge_count": 1692,
+  "node_count": 182,
+  "edge_count": 1723,
   "nodes": [
     {
       "id": "action-authority",
@@ -34,7 +34,8 @@
         "safety-rails-domain-specific",
         "intent-and-disambiguation",
         "prompt-injection-and-isolation",
-        "recursive-self-improvement"
+        "recursive-self-improvement",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -537,6 +538,48 @@
       ]
     },
     {
+      "id": "assistant-agent-failure-modes",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/assistant-agent-failure-modes.md",
+      "title": "Assistant-Agent Failure Modes",
+      "summary": "Where executive- and personal-assistant agents fail, per 2026 benchmarks: dropped follow-through, over-proactivity, treating proposals as permission, stale preferences, and injection through content.",
+      "tags": [
+        "assistant",
+        "proactive",
+        "personal-agent",
+        "memory",
+        "authorization",
+        "email",
+        "evaluation"
+      ],
+      "status": "living",
+      "created": "2026-11-29",
+      "clusters": [
+        "human-in-the-loop-control",
+        "task-agent-pattern"
+      ],
+      "related": [
+        "turn-taking-and-proactivity",
+        "proactive-memory-intervention",
+        "confirm-before-act",
+        "action-authority",
+        "conversation-memory",
+        "memory-consolidation-and-forgetting",
+        "bitemporal-fact-invalidation-memory",
+        "prompt-injection-and-isolation",
+        "repair-and-clarification",
+        "run-state-model",
+        "background-agent-execution",
+        "mcp-tasks-long-running-tools",
+        "system-one-decision-models",
+        "recursive-self-improvement",
+        "task-agent-pattern",
+        "human-in-the-loop-control",
+        "references-assistant-agents-2026-11"
+      ]
+    },
+    {
       "id": "associative-memory-and-attention",
       "type": "concept",
       "kind": null,
@@ -628,7 +671,8 @@
         "llm-observability",
         "when-to-delegate",
         "uber-agent-skills-at-scale",
-        "mcp-tasks-long-running-tools"
+        "mcp-tasks-long-running-tools",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -878,7 +922,8 @@
         "turn-outcome-signal",
         "decision-audit-trail",
         "system-one-decision-models",
-        "decision-model-deployment"
+        "decision-model-deployment",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -1088,7 +1133,8 @@
         "escalation-handoff",
         "repair-and-clarification",
         "episode-boundary-detection",
-        "open-knowledge-format"
+        "open-knowledge-format",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -2010,7 +2056,8 @@
         "interrupt-and-resume",
         "stop-and-yield-conditions",
         "action-authority",
-        "hard-surface-irrevocability"
+        "hard-surface-irrevocability",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -2527,7 +2574,8 @@
         "idempotency-keys",
         "turn-outcome-signal",
         "references-model-context-protocol",
-        "tool-use-design"
+        "tool-use-design",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -3348,7 +3396,8 @@
         "multi-agent-delegation",
         "agent-harness",
         "self-improving-harness",
-        "collaborative-agent-eval"
+        "collaborative-agent-eval",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -3618,6 +3667,33 @@
         "action-execution-safety",
         "uber-agent-skills-at-scale",
         "mcp-tool-layer"
+      ]
+    },
+    {
+      "id": "references-assistant-agents-2026-11",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-assistant-agents-2026-11.md",
+      "title": "References: Assistant Agents, 2026-11",
+      "summary": "Papers and engineering blogs, Aug\u2013Nov 2026, on executive/personal assistant agents: proactivity, follow-through, authorization, memory, email safety, async agents; verified 2026-11-29.",
+      "tags": [
+        "assistant",
+        "proactive",
+        "personal-agent",
+        "memory",
+        "email",
+        "async",
+        "evaluation"
+      ],
+      "status": "snapshot",
+      "created": "2026-11-29",
+      "clusters": [],
+      "related": [
+        "assistant-agent-failure-modes",
+        "turn-taking-and-proactivity",
+        "background-agent-execution",
+        "conversation-memory",
+        "references-task-agent-design"
       ]
     },
     {
@@ -5102,7 +5178,8 @@
         "forced-tool-call-output",
         "system-one-decision-models",
         "decision-model-deployment",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -5469,7 +5546,8 @@
         "escalation-handoff",
         "intent-and-disambiguation",
         "turn-outcome-signal",
-        "episode-boundary-detection"
+        "episode-boundary-detection",
+        "assistant-agent-failure-modes"
       ]
     },
     {
@@ -5766,6 +5844,11 @@
     }
   ],
   "edges": [
+    {
+      "from": "action-authority",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
     {
       "from": "action-authority",
       "to": "domain-chatbot-design",
@@ -6692,6 +6775,91 @@
       "kind": "related"
     },
     {
+      "from": "assistant-agent-failure-modes",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "bitemporal-fact-invalidation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "conversation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "human-in-the-loop-control",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "mcp-tasks-long-running-tools",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "memory-consolidation-and-forgetting",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "proactive-memory-intervention",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "references-assistant-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "repair-and-clarification",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "run-state-model",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "system-one-decision-models",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "task-agent-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
+      "to": "turn-taking-and-proactivity",
+      "kind": "related"
+    },
+    {
       "from": "associative-memory-and-attention",
       "to": "agent-memory",
       "kind": "related"
@@ -6744,6 +6912,11 @@
     {
       "from": "background-agent-execution",
       "to": "agent-state-persistence",
+      "kind": "related"
+    },
+    {
+      "from": "background-agent-execution",
+      "to": "assistant-agent-failure-modes",
       "kind": "related"
     },
     {
@@ -7093,6 +7266,11 @@
     },
     {
       "from": "confirm-before-act",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "confirm-before-act",
       "to": "decision-audit-trail",
       "kind": "related"
     },
@@ -7434,6 +7612,11 @@
     {
       "from": "conversation-memory",
       "to": "agent-state-persistence",
+      "kind": "related"
+    },
+    {
+      "from": "conversation-memory",
+      "to": "assistant-agent-failure-modes",
       "kind": "related"
     },
     {
@@ -8698,6 +8881,11 @@
     },
     {
       "from": "human-in-the-loop-control",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "human-in-the-loop-control",
       "to": "confirm-before-act",
       "kind": "related"
     },
@@ -9539,6 +9727,11 @@
     {
       "from": "manus-context-engineering",
       "to": "uber-agent-skills-at-scale",
+      "kind": "related"
+    },
+    {
+      "from": "mcp-tasks-long-running-tools",
+      "to": "assistant-agent-failure-modes",
       "kind": "related"
     },
     {
@@ -10763,6 +10956,11 @@
     },
     {
       "from": "proactive-memory-intervention",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "proactive-memory-intervention",
       "to": "collaborative-agent-eval",
       "kind": "related"
     },
@@ -11244,6 +11442,31 @@
     {
       "from": "references-agent-skill-authoring",
       "to": "uber-agent-skills-at-scale",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "conversation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "references-task-agent-design",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "turn-taking-and-proactivity",
       "kind": "related"
     },
     {
@@ -13243,6 +13466,11 @@
     },
     {
       "from": "task-agent-pattern",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "task-agent-pattern",
       "to": "decision-audit-trail",
       "kind": "related"
     },
@@ -13824,6 +14052,11 @@
     {
       "from": "turn-outcome-signal",
       "to": "turn-taking-and-proactivity",
+      "kind": "related"
+    },
+    {
+      "from": "turn-taking-and-proactivity",
+      "to": "assistant-agent-failure-modes",
       "kind": "related"
     },
     {

@@ -13,6 +13,7 @@ related:
   - [[repair-and-clarification]]
   - [[episode-boundary-detection]]
   - [[open-knowledge-format]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-06-08
 summary: "three horizons; what to remember, what not to."

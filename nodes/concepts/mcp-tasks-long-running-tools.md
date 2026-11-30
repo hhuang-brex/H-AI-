@@ -18,6 +18,7 @@ related:
   - [[turn-outcome-signal]]
   - [[references-model-context-protocol]]
   - [[tool-use-design]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-11-24
 ---

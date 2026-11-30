@@ -14,6 +14,7 @@ related:
   - [[agent-harness]]
   - [[self-improving-harness]]
   - [[collaborative-agent-eval]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-07-12
 ---

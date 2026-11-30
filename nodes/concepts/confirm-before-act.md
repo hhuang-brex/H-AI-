@@ -14,6 +14,7 @@ related:
   - [[decision-audit-trail]]
   - [[system-one-decision-models]]
   - [[decision-model-deployment]]
+  - [[assistant-agent-failure-modes]]
 status: living
 created: 2026-06-11
 ---
