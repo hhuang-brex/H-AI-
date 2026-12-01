@@ -13,6 +13,7 @@ related:
   - [[code-execution-sandbox-pattern]]
   - [[text-to-sql-retrieval]]
   - [[llm-as-autoformalizer-plus-solver]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-07-13
 ---

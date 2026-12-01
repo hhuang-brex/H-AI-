@@ -7,6 +7,7 @@ related:
   - [[forced-tool-call-output]]
   - [[output-surface-taxonomy]]
   - [[streaming-vs-structured]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-06-07
 summary: "schema-enforced output vs. free-text + post-hoc validator."

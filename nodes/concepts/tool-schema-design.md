@@ -12,6 +12,7 @@ related:
   - [[schema-vs-validator]]
   - [[mcp-tool-layer]]
   - [[mcp-vs-direct-api]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-06-11
 ---
@@ -65,5 +66,8 @@ You can constrain tool args at generation (schema-enforced function calling) or 
 - **Undocumented result shape.** The model can't ground a result it can't predict the shape of — see [tool-result-grounding](tool-result-grounding.md).
 
 ## References
+
+The measured evidence behind these rules — equivalent schemas swinging success from 0% to 97%, parameter schemas steering selection, reasoning-first field order, and BFCL's should-not-call tests — is in [tool-interface-reliability-evidence](tool-interface-reliability-evidence.md).
+
 
 Selection ([tool-selection-and-routing](tool-selection-and-routing.md)) and grounding ([tool-result-grounding](tool-result-grounding.md)) are the two halves of the call that schema design sits between.

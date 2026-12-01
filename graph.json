@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29",
-  "node_count": 185,
-  "edge_count": 1786,
+  "generated": "2026-12-01",
+  "node_count": 187,
+  "edge_count": 1808,
   "nodes": [
     {
       "id": "action-authority",
@@ -1543,7 +1543,8 @@
         "tool-schema-design",
         "code-execution-sandbox-pattern",
         "text-to-sql-retrieval",
-        "llm-as-autoformalizer-plus-solver"
+        "llm-as-autoformalizer-plus-solver",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -1896,7 +1897,8 @@
         "template-rendered-output",
         "layered-defense-pipeline",
         "agent-trajectory-eval",
-        "system-one-decision-models"
+        "system-one-decision-models",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -2038,7 +2040,8 @@
         "agent-control-loop",
         "agent-trajectory-eval",
         "eval-statistical-significance",
-        "harness-token-economics"
+        "harness-token-economics",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -4410,6 +4413,30 @@
       ]
     },
     {
+      "id": "references-tool-interface-reliability",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-tool-interface-reliability.md",
+      "title": "References: Tool Interface Reliability",
+      "summary": "Verified sources on whether tool interface and schema design affect agent reliability: SWE-agent, Gorilla, ToolLLM, BFCL, \u03c4-bench, tool docs, structured-output studies, and 2026 schema-bias work.",
+      "tags": [
+        "tool-use",
+        "schema",
+        "function-calling",
+        "structured-output",
+        "benchmarks"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-01",
+      "clusters": [],
+      "related": [
+        "tool-interface-reliability-evidence",
+        "tool-schema-design",
+        "references-task-agent-design",
+        "references-harness-evaluation"
+      ]
+    },
+    {
       "id": "reflection-loop-taxonomy",
       "type": "concept",
       "kind": null,
@@ -4606,7 +4633,8 @@
         "llm-output-design",
         "forced-tool-call-output",
         "output-surface-taxonomy",
-        "streaming-vs-structured"
+        "streaming-vs-structured",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -5429,6 +5457,41 @@
       ]
     },
     {
+      "id": "tool-interface-reliability-evidence",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/tool-interface-reliability-evidence.md",
+      "title": "Tool Interface Reliability: The Evidence",
+      "summary": "Does tool schema design affect agent reliability? Yes, measurably: the evidence from SWE-agent and BFCL to 2026 schema-bias studies, plus what it implies for tool definitions and structured output.",
+      "tags": [
+        "tool-use",
+        "schema",
+        "function-calling",
+        "structured-output",
+        "evaluation",
+        "reliability"
+      ],
+      "status": "living",
+      "created": "2026-12-01",
+      "clusters": [
+        "tool-use-design"
+      ],
+      "related": [
+        "tool-schema-design",
+        "forced-tool-call-output",
+        "schema-vs-validator",
+        "dsl-vs-code-vs-tool-calls",
+        "tool-selection-and-routing",
+        "tool-result-grounding",
+        "harness-as-hyperparameter",
+        "mcp-tool-layer",
+        "action-authority",
+        "prompt-injection-and-isolation",
+        "tool-use-design",
+        "references-tool-interface-reliability"
+      ]
+    },
+    {
       "id": "tool-result-grounding",
       "type": "concept",
       "kind": null,
@@ -5485,7 +5548,8 @@
         "forced-tool-call-output",
         "schema-vs-validator",
         "mcp-tool-layer",
-        "mcp-vs-direct-api"
+        "mcp-vs-direct-api",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -5555,7 +5619,8 @@
         "output-surface-taxonomy",
         "mcp-tool-layer",
         "mcp-vs-direct-api",
-        "mcp-tasks-long-running-tools"
+        "mcp-tasks-long-running-tools",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -8429,6 +8494,11 @@
     },
     {
       "from": "dsl-vs-code-vs-tool-calls",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "dsl-vs-code-vs-tool-calls",
       "to": "tool-schema-design",
       "kind": "related"
     },
@@ -8924,6 +8994,11 @@
     },
     {
       "from": "forced-tool-call-output",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "forced-tool-call-output",
       "to": "tool-use-design",
       "kind": "related"
     },
@@ -9065,6 +9140,11 @@
     {
       "from": "harness-as-hyperparameter",
       "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "harness-as-hyperparameter",
+      "to": "tool-interface-reliability-evidence",
       "kind": "related"
     },
     {
@@ -12638,6 +12718,26 @@
       "kind": "related"
     },
     {
+      "from": "references-tool-interface-reliability",
+      "to": "references-harness-evaluation",
+      "kind": "related"
+    },
+    {
+      "from": "references-tool-interface-reliability",
+      "to": "references-task-agent-design",
+      "kind": "related"
+    },
+    {
+      "from": "references-tool-interface-reliability",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "references-tool-interface-reliability",
+      "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
       "from": "reflection-loop-taxonomy",
       "to": "agent-control-loop",
       "kind": "related"
@@ -12845,6 +12945,11 @@
     {
       "from": "schema-vs-validator",
       "to": "streaming-vs-structured",
+      "kind": "related"
+    },
+    {
+      "from": "schema-vs-validator",
+      "to": "tool-interface-reliability-evidence",
       "kind": "related"
     },
     {
@@ -14138,6 +14243,66 @@
       "kind": "related"
     },
     {
+      "from": "tool-interface-reliability-evidence",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "dsl-vs-code-vs-tool-calls",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "forced-tool-call-output",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "harness-as-hyperparameter",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "mcp-tool-layer",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "references-tool-interface-reliability",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "schema-vs-validator",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "tool-result-grounding",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "tool-selection-and-routing",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
+      "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
       "from": "tool-result-grounding",
       "to": "code-execution-sandbox-pattern",
       "kind": "related"
@@ -14200,6 +14365,11 @@
     {
       "from": "tool-schema-design",
       "to": "schema-vs-validator",
+      "kind": "related"
+    },
+    {
+      "from": "tool-schema-design",
+      "to": "tool-interface-reliability-evidence",
       "kind": "related"
     },
     {
@@ -14335,6 +14505,11 @@
     {
       "from": "tool-use-design",
       "to": "task-agent-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "tool-use-design",
+      "to": "tool-interface-reliability-evidence",
       "kind": "related"
     },
     {

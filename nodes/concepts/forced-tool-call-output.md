@@ -16,6 +16,7 @@ related:
   - [[layered-defense-pipeline]]
   - [[agent-trajectory-eval]]
   - [[system-one-decision-models]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-06-07
 summary: "when to force schema vs. let the model write free-text."

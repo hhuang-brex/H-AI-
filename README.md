@@ -272,6 +272,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [mcp-tool-layer](nodes/concepts/mcp-tool-layer.md) — the Model Context Protocol as the de-facto tool-interop standard — what it standardizes, the current stateless 2026-07-28 spec, the client-side MUSTs, and what 2026 papers show about failures and security.
 - [mcp-vs-direct-api](nodes/concepts/mcp-vs-direct-api.md) — when to reach a service through an MCP server versus calling its REST API directly from your own tool: what MCP adds on top of an API, what it costs, and why most MCP servers are thin API wrappers.
 - [output-surface-taxonomy](nodes/concepts/output-surface-taxonomy.md) — classify each surface explicitly; per-surface decisions.
+- [tool-interface-reliability-evidence](nodes/concepts/tool-interface-reliability-evidence.md) — Does tool schema design affect agent reliability? Yes, measurably: the evidence from SWE-agent and BFCL to 2026 schema-bias studies, plus what it implies for tool definitions and structured output.
 - [tool-result-grounding](nodes/concepts/tool-result-grounding.md) — feeding tool output back into the loop so the model can act on it — trimming, shaping, and distinguishing error from success.
 - [tool-schema-design](nodes/concepts/tool-schema-design.md) — writing tool definitions the model can reliably pick and call — names, descriptions, parameter shapes, and the errors they return.
 - [tool-selection-and-routing](nodes/concepts/tool-selection-and-routing.md) — helping the model pick the right tool when there are many — disambiguation, hierarchical routing, and keeping the active set small.
@@ -327,6 +328,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [references-system-one-decision-models](nodes/references/references-system-one-decision-models.md) — verified reading list on System One decision models (Jev and open replicas): vendor sources, why they are fast, open reproductions, and the papers that measure accuracy, calibration, agent use, and security.
 - [references-task-agent-design](nodes/references/references-task-agent-design.md) — verified primary sources grounding the agent cluster — ReAct, Reflexion, Toolformer, Tree of Thoughts, MetaGPT, and Anthropic's effective-agents guidance.
 - [references-template-rendered-output](nodes/references/references-template-rendered-output.md) — what's verifiable about template-rendered output in production — Rasa (mechanism confirmed), Ikki (architecture confirmed, outcomes refuted), and why most 'structured output' systems don't qualify.
+- [references-tool-interface-reliability](nodes/references/references-tool-interface-reliability.md) — Verified sources on whether tool interface and schema design affect agent reliability: SWE-agent, Gorilla, ToolLLM, BFCL, τ-bench, tool docs, structured-output studies, and 2026 schema-bias work.
 
 <!-- END GENERATED -->
 

@@ -12,6 +12,7 @@ related:
   - [[agent-trajectory-eval]]
   - [[eval-statistical-significance]]
   - [[harness-token-economics]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-07-20
 ---
