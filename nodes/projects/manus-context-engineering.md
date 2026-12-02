@@ -24,6 +24,7 @@ related:
   - [[uber-agent-skills-at-scale]]
   - [[references-just-in-time-context]]
   - [[semantic-context-layer]]
+  - [[anthropic-context-engineering-guide]]
 status: snapshot
 created: 2026-11-24
 ---
@@ -92,6 +93,8 @@ The graph's synthesis, not Manus's claims:
 5. **Use a fresh context for each repeated item.** For batch work such as triaging 50 emails, run one sub-agent per item rather than one long context.
 6. **Re-check techniques as models improve.** Manus rebuilt its harness repeatedly and dropped its own recitation trick. Retest when you change models.
 7. **Give autonomy a finish line.** An unbounded weekend run left "more than 200 items" waiting for one person's decision ([step-budget-and-runaway-control](../concepts/step-budget-and-runaway-control.md)).
+
+Anthropic's guide reaches the same principles from the quality side: [anthropic-context-engineering-guide](anthropic-context-engineering-guide.md).
 
 ## Not verified
 

@@ -24,6 +24,7 @@ related:
   - [[run-state-model]]
   - [[references-context-management-2026-11]]
   - [[manus-context-engineering]]
+  - [[anthropic-context-engineering-guide]]
 status: living
 created: 2026-10-15
 ---

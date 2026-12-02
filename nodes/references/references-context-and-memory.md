@@ -12,6 +12,7 @@ related:
   - [[just-in-time-context]]
   - [[references-just-in-time-context]]
   - [[references-context-management-2026-11]]
+  - [[anthropic-context-engineering-guide]]
 status: living
 created: 2026-06-12
 ---
@@ -45,7 +46,7 @@ The scientific grounding for the context cluster ([context-engineering](../topic
 
 Backs [just-in-time-context](../concepts/just-in-time-context.md). Every source below was fetched on 2026-10-15; arXiv entries were confirmed at the abstract page only, and their numbers are author-reported.
 
-- **Effective context engineering for AI agents** — Rajasekaran, Dixon, Ryan, Hadfield, Anthropic Applied AI (2025-09-29). https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents — Names the just-in-time strategy: hold lightweight identifiers and load data at runtime with tools, in contrast to embedding-based pre-inference retrieval. Gives the Claude Code hybrid (`CLAUDE.md` up front, `glob`/`grep` just in time) and states the cost: runtime exploration is slower than precomputed retrieval. Vendor engineering post; mechanism, not measurement.
+- **Effective context engineering for AI agents** — Rajasekaran, Dixon, Ryan, Hadfield, Anthropic Applied AI (2025-09-29). https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents — Names the just-in-time strategy: hold lightweight identifiers and load data at runtime with tools, in contrast to embedding-based pre-inference retrieval. Gives the Claude Code hybrid (`CLAUDE.md` up front, `glob`/`grep` just in time) and states the cost: runtime exploration is slower than precomputed retrieval. Vendor engineering post; mechanism, not measurement. Now also at the `/research/` path; full distillation in [anthropic-context-engineering-guide](../projects/anthropic-context-engineering-guide.md) (re-fetched 2026-12-01).
 - **General Agentic Memory via Deep Research (GAM)** — Yan, Li, Qian, Lu, Liu (2025-11-23). https://arxiv.org/abs/2511.18423 — Frames memory as just-in-time compilation: a lightweight memory plus a complete page-store, and a researcher that builds context per request.
 - **Just-In-Time Agent Memory with Runtime Agentic Research (JAM)** — Yan, Li, Qian, Lu, Li, Liu (2026-09-28). https://arxiv.org/abs/2609.34385 — Names the ahead-of-time vs just-in-time split and trains the researcher; beats AOT memory systems on the reported benchmarks.
 - **Beyond Semantic Similarity: Direct Corpus Interaction** — Li, Zhang, Wei, Lu, Nie + others (2026-05-03). https://arxiv.org/abs/2605.05242 — Raw-corpus search with terminal tools and no index beat sparse, dense, and reranking baselines on several BRIGHT and BEIR sets.

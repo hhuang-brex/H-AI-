@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-01",
-  "node_count": 187,
-  "edge_count": 1808,
+  "node_count": 188,
+  "edge_count": 1828,
   "nodes": [
     {
       "id": "action-authority",
@@ -540,6 +540,42 @@
       ]
     },
     {
+      "id": "anthropic-context-engineering-guide",
+      "type": "project",
+      "kind": "snapshot",
+      "path": "nodes/projects/anthropic-context-engineering-guide.md",
+      "title": "Anthropic's Context-Engineering Guide",
+      "summary": "Anthropic's 2025 context-engineering guide distilled: smallest set of high-signal tokens, prompts at the right altitude, minimal tools, canonical examples, just-in-time retrieval, and three long-task techniques.",
+      "tags": [
+        "context-engineering",
+        "anthropic",
+        "system-prompt",
+        "tools",
+        "compaction",
+        "note-taking",
+        "subagents",
+        "case-study"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-01",
+      "clusters": [],
+      "related": [
+        "context-engineering",
+        "just-in-time-context",
+        "context-compaction",
+        "subagent-context-isolation",
+        "context-budget-allocation",
+        "tool-schema-design",
+        "tool-selection-and-routing",
+        "tool-interface-reliability-evidence",
+        "agent-skills-progressive-disclosure",
+        "offline-memory-consolidation",
+        "manus-context-engineering",
+        "recency-bias-prompt-design",
+        "references-context-and-memory"
+      ]
+    },
+    {
       "id": "assistant-agent-failure-modes",
       "type": "concept",
       "kind": null,
@@ -1064,7 +1100,8 @@
         "decision-model-deployment",
         "episode-boundary-detection",
         "references-context-management-2026-11",
-        "manus-context-engineering"
+        "manus-context-engineering",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -1109,7 +1146,8 @@
         "manus-context-engineering",
         "semantic-context-layer",
         "open-knowledge-format",
-        "virtual-knowledge-graph"
+        "virtual-knowledge-graph",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -2273,7 +2311,8 @@
         "code-execution-sandbox-pattern",
         "run-state-model",
         "references-context-management-2026-11",
-        "manus-context-engineering"
+        "manus-context-engineering",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -2589,7 +2628,8 @@
         "experiential-memory-substrates",
         "uber-agent-skills-at-scale",
         "references-just-in-time-context",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -3847,7 +3887,8 @@
         "memory-types-taxonomy",
         "just-in-time-context",
         "references-just-in-time-context",
-        "references-context-management-2026-11"
+        "references-context-management-2026-11",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -5222,7 +5263,8 @@
         "result-aggregation-and-trust",
         "skill-injection-decision",
         "agent-skills-progressive-disclosure",
-        "manus-context-engineering"
+        "manus-context-engineering",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -5549,7 +5591,8 @@
         "schema-vs-validator",
         "mcp-tool-layer",
         "mcp-vs-direct-api",
-        "tool-interface-reliability-evidence"
+        "tool-interface-reliability-evidence",
+        "anthropic-context-engineering-guide"
       ]
     },
     {
@@ -6988,6 +7031,71 @@
       "kind": "related"
     },
     {
+      "from": "anthropic-context-engineering-guide",
+      "to": "agent-skills-progressive-disclosure",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "context-budget-allocation",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "context-compaction",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "just-in-time-context",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "manus-context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "recency-bias-prompt-design",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "references-context-and-memory",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "subagent-context-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "tool-selection-and-routing",
+      "kind": "related"
+    },
+    {
       "from": "assistant-agent-failure-modes",
       "to": "action-authority",
       "kind": "related"
@@ -7709,6 +7817,11 @@
     },
     {
       "from": "context-compaction",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "context-compaction",
       "to": "context-budget-allocation",
       "kind": "related"
     },
@@ -7770,6 +7883,11 @@
     {
       "from": "context-engineering",
       "to": "agentic-context-engineering-ace",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
+      "to": "anthropic-context-engineering-guide",
       "kind": "related"
     },
     {
@@ -9404,6 +9522,11 @@
     },
     {
       "from": "just-in-time-context",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "just-in-time-context",
       "to": "code-execution-sandbox-pattern",
       "kind": "related"
     },
@@ -9985,6 +10108,11 @@
     {
       "from": "manus-context-engineering",
       "to": "agent-skills-progressive-disclosure",
+      "kind": "related"
+    },
+    {
+      "from": "manus-context-engineering",
+      "to": "anthropic-context-engineering-guide",
       "kind": "related"
     },
     {
@@ -11944,6 +12072,11 @@
     },
     {
       "from": "references-context-and-memory",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "references-context-and-memory",
       "to": "context-engineering",
       "kind": "related"
     },
@@ -13819,6 +13952,11 @@
     },
     {
       "from": "subagent-context-isolation",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "subagent-context-isolation",
       "to": "context-assembly-per-turn",
       "kind": "related"
     },
@@ -14340,6 +14478,11 @@
     {
       "from": "tool-result-grounding",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "tool-schema-design",
+      "to": "anthropic-context-engineering-guide",
       "kind": "related"
     },
     {

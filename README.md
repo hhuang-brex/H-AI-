@@ -288,6 +288,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 
 **Snapshots**
 - [agent-eval-case-study](nodes/projects/agent-eval-case-study.md) — generalized agent platform eval system (2026-06-05 snapshot).
+- [anthropic-context-engineering-guide](nodes/projects/anthropic-context-engineering-guide.md) — Anthropic's 2025 context-engineering guide distilled: smallest set of high-signal tokens, prompts at the right altitude, minimal tools, canonical examples, just-in-time retrieval, and three long-task techniques.
 - [dspy-domain-chatbot-cases](nodes/projects/dspy-domain-chatbot-cases.md) — verified DSPy domain-chatbot success examples (JetBlue, Dr.Copilot, etc.; 2026-06-09 snapshot).
 - [manus-context-engineering](nodes/projects/manus-context-engineering.md) — How Manus manages agent context, 2025–2026: KV-cache-first design, masked tools, restorable compaction, filesystem memory, isolated sub-agents, and what changed as the harness was rebuilt.
 - [prince-reliable-agentic-case-study](nodes/projects/prince-reliable-agentic-case-study.md) — Bayer/Thoughtworks PRINCE — a shipped, peer-reviewed production agentic-RAG + Text-to-SQL system; field validation that reliability = context engineering + harness engineering.

@@ -13,6 +13,7 @@ related:
   - [[mcp-tool-layer]]
   - [[mcp-vs-direct-api]]
   - [[tool-interface-reliability-evidence]]
+  - [[anthropic-context-engineering-guide]]
 status: living
 created: 2026-06-11
 ---

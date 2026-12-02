@@ -16,6 +16,7 @@ related:
   - [[episode-boundary-detection]]
   - [[references-context-management-2026-11]]
   - [[manus-context-engineering]]
+  - [[anthropic-context-engineering-guide]]
 status: living
 created: 2026-06-11
 ---

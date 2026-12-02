@@ -12,6 +12,7 @@ related:
   - [[skill-injection-decision]]
   - [[agent-skills-progressive-disclosure]]
   - [[manus-context-engineering]]
+  - [[anthropic-context-engineering-guide]]
 status: living
 created: 2026-06-11
 ---
