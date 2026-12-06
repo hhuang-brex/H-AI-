@@ -112,6 +112,8 @@ Backs [mcp-vs-direct-api](../concepts/mcp-vs-direct-api.md). Abstract-level only
 - **MCP Bridge** — Ahmadi, Sharif, Banad (v3 2026-03-10). https://arxiv.org/abs/2504.08999 — A REST proxy in front of MCP servers, for clients that can't run stdio.
 - **A Survey of Agent Interoperability Protocols** — Ehtesham et al. (v2 2025-05-23). https://arxiv.org/abs/2505.02279 — MCP, ACP, A2A, and ANP compared.
 
+Added 2026-12-05: **MCP-GRANITE** [2609.24161](https://arxiv.org/abs/2609.24161) (MASCOTS 2026, tool granularity); **Doing Less with More** [2610.23921](https://arxiv.org/abs/2610.23921) (REST/SOAP/MCP/agent latency on arithmetic); **Enterprise MCP auth gateway** [2608.10760](https://arxiv.org/abs/2608.10760) (industry report); **Remote MCP ecosystem** [2609.19100](https://arxiv.org/abs/2609.19100) (179 endpoints); **Runtime authorization consistency** [2609.23498](https://arxiv.org/abs/2609.23498).
+
 ## Blogs — announcement and practitioner engineering
 
 - **Introducing the Model Context Protocol** — Anthropic (2024-11-25; protocol by David Soria Parra & Justin Spahr-Summers). https://www.anthropic.com/news/model-context-protocol — The launch that open-sourced MCP as "a new standard for connecting AI assistants to the systems where data lives," replacing fragmented custom integrations with one protocol. Open-sourced three things at once: the **spec + SDKs**, local server support in Claude Desktop, and the pre-built server repo above. The origin datum for the node's "de-facto tool-interop standard" claim — cite it for *provenance and intent*, and the spec/changelog (not this post) for anything version-specific, since the node's current protocol version (2025-11-25) is several revisions past this announcement.

@@ -22,6 +22,7 @@ related:
   - [[background-agent-execution]]
   - [[agent-skills-progressive-disclosure]]
   - [[mcp-tasks-long-running-tools]]
+  - [[tool-interface-reliability-evidence]]
 status: living
 created: 2026-11-24
 ---
@@ -43,6 +44,12 @@ From the [MCP architecture docs](https://modelcontextprotocol.io/docs/learn/arch
 
 At the model layer the two are identical: the model emits a tool call with a name and JSON arguments either way ([mcp-tool-layer](mcp-tool-layer.md)).
 
+## Is MCP a "natural-language REST wrapper"?
+
+Partly. In practice most servers are exactly that: a REST call plus an English description of when to use it. But the description is the only natural-language part. The call itself is structured JSON-RPC with JSON-Schema arguments, not free text. And the protocol carries things REST has no slot for: server-to-client requests (elicitation, sampling), long-running task handles, and skills. The better frame is **an API designed for a model as the client**: it adds descriptions the model reads to choose, and it should be shaped around agent tasks rather than mirror the endpoints. A 1:1 endpoint mirror is the weakest form of MCP server.
+
+Granularity is measurable. Across 81 scenarios and 9 local models, a 4-tool interface beat both fine-grained primitives (+16.4% task completion) and one monolithic tool (+33.6%) and nearly doubled argument accuracy; a 3.2B model at the right granularity beat a 20.9B model at the wrong one ([2609.24161](https://arxiv.org/abs/2609.24161), MASCOTS 2026). See [tool-interface-reliability-evidence](tool-interface-reliability-evidence.md).
+
 ## What the evidence shows
 
 - **Most MCP servers are thin API wrappers.** Of 116 official servers, 88.6% are fully or partly backed by REST, and 92% implement tools as bare API wrappers. They expose a median of **19%** of the underlying operations ([2507.16044](https://arxiv.org/abs/2507.16044)). The value is the packaging, not new capability.
@@ -50,6 +57,9 @@ At the model layer the two are identical: the model emits a tool call with a nam
 - **Error messages written for developers break agents.** In 150 popular MCP servers, about a third of 3,001 error messages tell the caller what to do next, often something an agent can't do: run a terminal command, edit a config, or "wait before retrying." Naming a server tool in the error raised credential-error recovery from 45% to 84% ([2609.35381](https://arxiv.org/abs/2609.35381)).
 - **The harness matters more than the interface.** On one git task across seven agent scaffoldings, two with no MCP support finished every run through the command line and were 5–28× cheaper than the scaffoldings that support MCP ([2608.08654](https://arxiv.org/abs/2608.08654)). A separate study found identical capabilities behaved differently through MCP versus a CLI in 94.3% of paired episodes ([mcp-tool-layer](mcp-tool-layer.md)).
 - **Loading many tool definitions is the main cost.** Context use grows with every registered tool, so real deployments expose only a fraction of an organization's APIs ([2605.05247](https://arxiv.org/abs/2605.05247)). OpenAPI itself is verbose for a model: a compact format cut tokens 85.5% versus OpenAPI YAML across five production specs ([2602.18541](https://arxiv.org/abs/2602.18541)).
+- **For deterministic work, any LLM path is far slower.** On 1,000 arithmetic expressions, REST, SOAP, and native function calls were 100% accurate at negligible latency; the best agent calling MCP tools reached 99.9% at nearly 1,000,000× the native-call latency ([2610.23921](https://arxiv.org/abs/2610.23921), AAAI Fall Symposium 2026). If code can do it, don't route it through a model.
+- **Auth is where MCP fleets break.** One enterprise reported that dozens of internal MCP servers each implemented auth differently (none, API keys, OAuth), with no consistent way to offboard a departing employee; a central gateway fixed it ([2608.10760](https://arxiv.org/abs/2608.10760), industry report). Across 179 public remote servers, 95% of those on commercial platforms enforced OAuth 2.1 with PKCE, set by the platform rather than the operator ([2609.19100](https://arxiv.org/abs/2609.19100)).
+- **Per-call checks miss workflow-level overreach.** Each call can be allowed while the sequence exceeds the session's authorization; a lineage-based checker caught cases a static-plus-history baseline missed in 509 of 1,008 workflows ([2609.23498](https://arxiv.org/abs/2609.23498)).
 - **Security risks differ in kind, not just in degree.** Across 3,250 attack scenarios, in-process function calling had a higher overall attack success rate (73.5% vs 62.6%), but MCP had more model-side exposure such as prompt injection ([2507.06323](https://arxiv.org/abs/2507.06323), 2025 preprint).
 
 ## Skills, tasks, and elicitation move MCP up the stack
@@ -97,4 +107,4 @@ The graph's rule, synthesized from the above:
 
 ## References
 
-Sources and the wider MCP literature are in [references-model-context-protocol](../references/references-model-context-protocol.md). All arXiv numbers are author-reported and were read at the abstract only, fetched 2026-11-24.
+Sources and the wider MCP literature are in [references-model-context-protocol](../references/references-model-context-protocol.md). All arXiv numbers are author-reported and were read at the abstract only, fetched 2026-11-24 (granularity, latency, and auth additions fetched 2026-12-05).

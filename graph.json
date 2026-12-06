@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-05",
   "node_count": 188,
-  "edge_count": 1828,
+  "edge_count": 1829,
   "nodes": [
     {
       "id": "action-authority",
@@ -2749,7 +2749,8 @@
         "run-state-model",
         "background-agent-execution",
         "agent-skills-progressive-disclosure",
-        "mcp-tasks-long-running-tools"
+        "mcp-tasks-long-running-tools",
+        "tool-interface-reliability-evidence"
       ]
     },
     {
@@ -10423,6 +10424,11 @@
     {
       "from": "mcp-vs-direct-api",
       "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "mcp-vs-direct-api",
+      "to": "tool-interface-reliability-evidence",
       "kind": "related"
     },
     {
