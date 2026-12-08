@@ -23,6 +23,7 @@ related:
   - [[agent-skills-progressive-disclosure]]
   - [[mcp-tasks-long-running-tools]]
   - [[tool-interface-reliability-evidence]]
+  - [[webmcp]]
 status: living
 created: 2026-11-24
 ---
@@ -83,6 +84,10 @@ The graph's reading of what this means for a builder — not a claim the sources
 - **The case for MCP strengthens for vendor services.** A server shipping skills, tasks, and confirmations is far more than a thin wrapper. For a service you own that only your agent calls, a direct tool is still simpler.
 
 Support varies by client: the features are in the open spec, but each host implements them separately.
+
+## The browser variant
+
+When the "API" is a web page the user has open, there is a third option: the page registers tools itself through [webmcp](webmcp.md), reusing the user's session and keeping the UI in sync. It's a W3C Community Group draft, not a standard, as of 2026-12-08.
 
 ## The decision
 

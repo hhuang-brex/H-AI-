@@ -21,6 +21,7 @@ related:
   - [[mcp-vs-direct-api]]
   - [[mcp-tasks-long-running-tools]]
   - [[tool-interface-reliability-evidence]]
+  - [[webmcp]]
 status: living
 created: 2026-06-11
 ---
@@ -51,5 +52,5 @@ A tool that *reads* and a tool that *acts irreversibly* are different risk class
 - **Surfaces:** a tool that emits to a user is also an output surface — see [output-surface-taxonomy](../concepts/output-surface-taxonomy.md). Classify whether a tool reads, computes, or emits.
 - **Context:** tool results are the fastest way to blow your context budget. [code-execution-sandbox-pattern](../concepts/code-execution-sandbox-pattern.md) keeps large results out of the model entirely.
 - **Action language:** *what* the model emits to act — a typed tool-call, a DSL, or general code — is a choice above any single tool. [dsl-vs-code-vs-tool-calls](../concepts/dsl-vs-code-vs-tool-calls.md) is that decision: expressivity vs verifiability, gated by how well-trained the target language is. Zoom out and it becomes the "is the agent a compiler / is English the new programming language" question — [agent-as-compiler](../concepts/agent-as-compiler.md): where that analogy holds, where it's a category error, and why the prompt is not your source of truth.
-- **Where a tool lives:** reaching a service through an MCP server or through a tool you write against its REST API is a separate decision — [mcp-vs-direct-api](../concepts/mcp-vs-direct-api.md). The protocol itself is [mcp-tool-layer](../concepts/mcp-tool-layer.md). Whether schema design measurably changes reliability (it does) is [tool-interface-reliability-evidence](../concepts/tool-interface-reliability-evidence.md). A call that runs for minutes or pauses for user input is [mcp-tasks-long-running-tools](../concepts/mcp-tasks-long-running-tools.md).
+- **Where a tool lives:** reaching a service through an MCP server or through a tool you write against its REST API is a separate decision — [mcp-vs-direct-api](../concepts/mcp-vs-direct-api.md). The protocol itself is [mcp-tool-layer](../concepts/mcp-tool-layer.md). Tools a web page exposes to browser agents are [webmcp](../concepts/webmcp.md). Whether schema design measurably changes reliability (it does) is [tool-interface-reliability-evidence](../concepts/tool-interface-reliability-evidence.md). A call that runs for minutes or pauses for user input is [mcp-tasks-long-running-tools](../concepts/mcp-tasks-long-running-tools.md).
 - **Eval:** correct tool *sequences* are a trajectory property — [agent-trajectory-eval](../concepts/agent-trajectory-eval.md).

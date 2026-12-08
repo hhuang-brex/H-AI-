@@ -19,6 +19,7 @@ related:
   - [[run-state-model]]
   - [[mcp-vs-direct-api]]
   - [[mcp-tasks-long-running-tools]]
+  - [[webmcp]]
 status: living
 created: 2026-07-10
 summary: "the Model Context Protocol as the de-facto tool-interop standard — what it standardizes, the current stateless 2026-07-28 spec, the client-side MUSTs, and what 2026 papers show about failures and security."

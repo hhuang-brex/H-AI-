@@ -276,6 +276,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [tool-result-grounding](nodes/concepts/tool-result-grounding.md) — feeding tool output back into the loop so the model can act on it — trimming, shaping, and distinguishing error from success.
 - [tool-schema-design](nodes/concepts/tool-schema-design.md) — writing tool definitions the model can reliably pick and call — names, descriptions, parameter shapes, and the errors they return.
 - [tool-selection-and-routing](nodes/concepts/tool-selection-and-routing.md) — helping the model pick the right tool when there are many — disambiguation, hierarchical routing, and keeping the active set small.
+- [webmcp](nodes/concepts/webmcp.md) — WebMCP lets a web page expose JavaScript tools to browser agents (document.modelContext.registerTool), instead of agents scraping the DOM or a separate backend MCP server. What it is, its security model, and the Ajax analogy.
 
 ### Projects — by kind
 

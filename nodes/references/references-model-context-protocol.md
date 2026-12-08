@@ -13,6 +13,7 @@ related:
   - [[run-state-model]]
   - [[mcp-vs-direct-api]]
   - [[mcp-tasks-long-running-tools]]
+  - [[webmcp]]
 status: living
 created: 2026-08-02
 ---
@@ -136,3 +137,10 @@ All GitHub repos and Anthropic/Cloudflare pages are living artifacts and will ev
 
 - [Tasks overview](https://modelcontextprotocol.io/extensions/tasks/overview), [ext-tasks repo and 2026-07-28 schema](https://github.com/modelcontextprotocol/ext-tasks), and [spec site](https://tasks.extensions.modelcontextprotocol.io) — the handle-and-poll contract; distilled in [mcp-tasks-long-running-tools](../concepts/mcp-tasks-long-running-tools.md).
 - Async-agent research, abstracts only, author-reported: AsyncTool [2605.27995](https://arxiv.org/abs/2605.27995), SentinelBench [2606.05342](https://arxiv.org/abs/2606.05342), PASTE [2603.18897](https://arxiv.org/abs/2603.18897), TomasuLLM [2609.38201](https://arxiv.org/abs/2609.38201), FaaS MCP orchestration [2601.14735](https://arxiv.org/abs/2601.14735).
+
+## WebMCP (verified 2026-12-08)
+
+- [WebMCP spec](https://webmachinelearning.github.io/webmcp/) — W3C Web Machine Learning CG, Draft Community Group Report dated 2026-12-08; editors from Microsoft and Google; "not a W3C Standard." Read in full (security sections at offset 100k).
+- [WebMCP explainer](https://github.com/webmachinelearning/webmcp) — first published 2025-08-13; motivation, examples, alternatives considered, open questions.
+- [Chrome early preview post](https://developer.chrome.com/blog/webmcp-epp) — 2026-02-10; "available for prototyping to early preview program participants." No browser version named.
+- Distilled in [webmcp](../concepts/webmcp.md).

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05",
-  "node_count": 188,
-  "edge_count": 1829,
+  "generated": "2026-12-08",
+  "node_count": 189,
+  "edge_count": 1844,
   "nodes": [
     {
       "id": "action-authority",
@@ -2708,7 +2708,8 @@
         "confirm-before-act",
         "run-state-model",
         "mcp-vs-direct-api",
-        "mcp-tasks-long-running-tools"
+        "mcp-tasks-long-running-tools",
+        "webmcp"
       ]
     },
     {
@@ -2750,7 +2751,8 @@
         "background-agent-execution",
         "agent-skills-progressive-disclosure",
         "mcp-tasks-long-running-tools",
-        "tool-interface-reliability-evidence"
+        "tool-interface-reliability-evidence",
+        "webmcp"
       ]
     },
     {
@@ -4124,7 +4126,8 @@
         "confirm-before-act",
         "run-state-model",
         "mcp-vs-direct-api",
-        "mcp-tasks-long-running-tools"
+        "mcp-tasks-long-running-tools",
+        "webmcp"
       ]
     },
     {
@@ -5664,7 +5667,8 @@
         "mcp-tool-layer",
         "mcp-vs-direct-api",
         "mcp-tasks-long-running-tools",
-        "tool-interface-reliability-evidence"
+        "tool-interface-reliability-evidence",
+        "webmcp"
       ]
     },
     {
@@ -5917,6 +5921,41 @@
         "mcp-tool-layer",
         "references-ontology-agents-2026-11",
         "context-engineering"
+      ]
+    },
+    {
+      "id": "webmcp",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/webmcp.md",
+      "title": "WebMCP",
+      "summary": "WebMCP lets a web page expose JavaScript tools to browser agents (document.modelContext.registerTool), instead of agents scraping the DOM or a separate backend MCP server. What it is, its security model, and the Ajax analogy.",
+      "tags": [
+        "webmcp",
+        "mcp",
+        "browser-agent",
+        "web",
+        "tool-use",
+        "security",
+        "standards"
+      ],
+      "status": "living",
+      "created": "2026-12-08",
+      "clusters": [
+        "tool-use-design"
+      ],
+      "related": [
+        "mcp-tool-layer",
+        "mcp-vs-direct-api",
+        "tool-schema-design",
+        "tool-interface-reliability-evidence",
+        "prompt-injection-and-isolation",
+        "confirm-before-act",
+        "action-authority",
+        "assistant-agent-failure-modes",
+        "tool-use-design",
+        "references-model-context-protocol",
+        "mcp-tasks-long-running-tools"
       ]
     },
     {
@@ -10357,6 +10396,11 @@
       "kind": "related"
     },
     {
+      "from": "mcp-tool-layer",
+      "to": "webmcp",
+      "kind": "related"
+    },
+    {
       "from": "mcp-vs-direct-api",
       "to": "action-authority",
       "kind": "related"
@@ -10449,6 +10493,11 @@
     {
       "from": "mcp-vs-direct-api",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "mcp-vs-direct-api",
+      "to": "webmcp",
       "kind": "related"
     },
     {
@@ -12424,6 +12473,11 @@
     {
       "from": "references-model-context-protocol",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "references-model-context-protocol",
+      "to": "webmcp",
       "kind": "related"
     },
     {
@@ -14678,6 +14732,11 @@
     },
     {
       "from": "tool-use-design",
+      "to": "webmcp",
+      "kind": "related"
+    },
+    {
+      "from": "tool-use-design",
       "to": "worked-example-chatting-task-agent",
       "kind": "related"
     },
@@ -15019,6 +15078,61 @@
     {
       "from": "virtual-knowledge-graph",
       "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "mcp-tasks-long-running-tools",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "mcp-tool-layer",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "mcp-vs-direct-api",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "references-model-context-protocol",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "webmcp",
+      "to": "tool-use-design",
       "kind": "related"
     },
     {
