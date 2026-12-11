@@ -12,6 +12,7 @@ related:
   - [[decision-audit-trail]]
   - [[step-budget-and-runaway-control]]
   - [[background-agent-execution]]
+  - [[harness-steering-implementations]]
 status: living
 created: 2026-06-11
 ---

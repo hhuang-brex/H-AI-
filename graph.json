@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-10",
-  "node_count": 190,
-  "edge_count": 1864,
+  "node_count": 191,
+  "edge_count": 1879,
   "nodes": [
     {
       "id": "action-authority",
@@ -321,7 +321,8 @@
         "background-agent-execution",
         "harness-as-hyperparameter",
         "references-harness-evaluation",
-        "manus-context-engineering"
+        "manus-context-engineering",
+        "harness-steering-implementations"
       ]
     },
     {
@@ -755,7 +756,8 @@
         "when-to-delegate",
         "uber-agent-skills-at-scale",
         "mcp-tasks-long-running-tools",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "harness-steering-implementations"
       ]
     },
     {
@@ -2126,6 +2128,42 @@
       ]
     },
     {
+      "id": "harness-steering-implementations",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/harness-steering-implementations.md",
+      "title": "Steering Implementations Across Harnesses",
+      "summary": "How real harnesses handle a user message sent while the agent is working: queue vs steer vs interrupt, where the message is applied, what happens to running tools. Claude Code, Codex, OpenAI, LangGraph, Deep Agents, Cursor/Grok Build.",
+      "tags": [
+        "steering",
+        "interrupt",
+        "queue",
+        "harness",
+        "claude-code",
+        "codex",
+        "langgraph",
+        "human-in-the-loop"
+      ],
+      "status": "living",
+      "created": "2026-12-10",
+      "clusters": [
+        "agent-harness",
+        "human-in-the-loop-control"
+      ],
+      "related": [
+        "mid-task-steering",
+        "interrupt-and-resume",
+        "background-agent-execution",
+        "mcp-tasks-long-running-tools",
+        "confirm-before-act",
+        "idempotency-keys",
+        "perceive-reason-act-loop",
+        "agent-harness",
+        "human-in-the-loop-control",
+        "async-conversation-pacing"
+      ]
+    },
+    {
       "id": "harness-token-economics",
       "type": "concept",
       "kind": null,
@@ -2191,7 +2229,8 @@
         "action-authority",
         "hard-surface-irrevocability",
         "assistant-agent-failure-modes",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "harness-steering-implementations"
       ]
     },
     {
@@ -2310,7 +2349,8 @@
         "stop-and-yield-conditions",
         "decision-audit-trail",
         "step-budget-and-runaway-control",
-        "background-agent-execution"
+        "background-agent-execution",
+        "harness-steering-implementations"
       ]
     },
     {
@@ -3021,7 +3061,8 @@
         "interrupt-and-resume",
         "plan-execute-replan",
         "intent-and-disambiguation",
-        "perceive-reason-act-loop"
+        "perceive-reason-act-loop",
+        "harness-steering-implementations"
       ]
     },
     {
@@ -6662,6 +6703,11 @@
     },
     {
       "from": "agent-harness",
+      "to": "harness-steering-implementations",
+      "kind": "related"
+    },
+    {
+      "from": "agent-harness",
       "to": "harness-token-economics",
       "kind": "related"
     },
@@ -7428,6 +7474,11 @@
     {
       "from": "background-agent-execution",
       "to": "crash-recovery-consistency",
+      "kind": "related"
+    },
+    {
+      "from": "background-agent-execution",
+      "to": "harness-steering-implementations",
       "kind": "related"
     },
     {
@@ -9441,6 +9492,56 @@
       "kind": "related"
     },
     {
+      "from": "harness-steering-implementations",
+      "to": "agent-harness",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "async-conversation-pacing",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "human-in-the-loop-control",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "idempotency-keys",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "interrupt-and-resume",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "mcp-tasks-long-running-tools",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "mid-task-steering",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
+      "to": "perceive-reason-act-loop",
+      "kind": "related"
+    },
+    {
       "from": "harness-token-economics",
       "to": "agent-failure-modes",
       "kind": "related"
@@ -9528,6 +9629,11 @@
     {
       "from": "human-in-the-loop-control",
       "to": "hard-surface-irrevocability",
+      "kind": "related"
+    },
+    {
+      "from": "human-in-the-loop-control",
+      "to": "harness-steering-implementations",
       "kind": "related"
     },
     {
@@ -9668,6 +9774,11 @@
     {
       "from": "interrupt-and-resume",
       "to": "decision-audit-trail",
+      "kind": "related"
+    },
+    {
+      "from": "interrupt-and-resume",
+      "to": "harness-steering-implementations",
       "kind": "related"
     },
     {
@@ -10898,6 +11009,11 @@
     {
       "from": "message-segmentation-160",
       "to": "sms-multi-thread-chatbot",
+      "kind": "related"
+    },
+    {
+      "from": "mid-task-steering",
+      "to": "harness-steering-implementations",
       "kind": "related"
     },
     {

@@ -16,6 +16,7 @@ related:
   - [[hard-surface-irrevocability]]
   - [[assistant-agent-failure-modes]]
   - [[assistant-delegation-design]]
+  - [[harness-steering-implementations]]
 status: living
 created: 2026-06-11
 ---
@@ -40,7 +41,7 @@ The graph already covers neighboring pieces — this topic is specifically the *
 | Pattern | Question it answers | Concept |
 |---|---|---|
 | Confirm-before-act | Should I do this, or ask first? | [confirm-before-act](../concepts/confirm-before-act.md) |
-| Mid-task steering | The user said something while I was working — now what? | [mid-task-steering](../concepts/mid-task-steering.md) |
+| Mid-task steering | The user said something while I was working — now what? | [mid-task-steering](../concepts/mid-task-steering.md); per-harness: [harness-steering-implementations](../concepts/harness-steering-implementations.md) |
 | Interrupt & resume | Stop / pause / abort a run already in flight | [interrupt-and-resume](../concepts/interrupt-and-resume.md) |
 
 ## The governing principle: control scales with consequence

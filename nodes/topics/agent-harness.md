@@ -20,6 +20,7 @@ related:
   - [[harness-as-hyperparameter]]
   - [[references-harness-evaluation]]
   - [[manus-context-engineering]]
+  - [[harness-steering-implementations]]
 status: living
 created: 2026-07-10
 ---

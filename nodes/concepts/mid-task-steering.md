@@ -9,6 +9,7 @@ related:
   - [[plan-execute-replan]]
   - [[intent-and-disambiguation]]
   - [[perceive-reason-act-loop]]
+  - [[harness-steering-implementations]]
 status: living
 created: 2026-06-11
 ---
@@ -51,5 +52,8 @@ The safe checkpoint to apply a steer is exactly where confirm-before-act gates l
 - **Restart on redirect.** Discarding valid progress and risking repeated side effects.
 
 ## References
+
+How Claude Code, Codex, OpenAI, LangGraph, Deep Agents, and Grok Build actually deliver mid-run messages (queue vs steer vs interrupt, and where they apply) is in [harness-steering-implementations](harness-steering-implementations.md).
+
 
 [interrupt-and-resume](interrupt-and-resume.md) is the abort/pause case of steering; [plan-execute-replan](plan-execute-replan.md) is how a redirect is absorbed without restarting.

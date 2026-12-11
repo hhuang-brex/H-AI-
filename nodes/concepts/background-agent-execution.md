@@ -19,6 +19,7 @@ related:
   - [[uber-agent-skills-at-scale]]
   - [[mcp-tasks-long-running-tools]]
   - [[assistant-agent-failure-modes]]
+  - [[harness-steering-implementations]]
 status: living
 created: 2026-07-12
 ---
