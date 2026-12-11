@@ -26,6 +26,7 @@ related:
   - [[collaborative-agent-eval]]
   - [[live-traffic-eval]]
   - [[agent-failure-modes]]
+  - [[compaction-eval]]
 status: living
 created: 2026-06-05
 summary: "measuring whether LLM systems do what they should without bankrupting the team."
@@ -61,6 +62,7 @@ Anything not serving (1)–(3) is overhead.
 - [eval-statistical-significance](../concepts/eval-statistical-significance.md) — is the delta real? The variance budget (format, order, judge, agent path), paired and multi-prompt designs, and the winner's curse when sweeping variants.
 - [adaptive-eval-budget](../concepts/adaptive-eval-budget.md) — stop paying when the evidence suffices: confidence sequences, best-arm allocation, informative-item selection, with the ship gate kept deliberately non-adaptive.
 - [prompt-component-attribution](../concepts/prompt-component-attribution.md) — which sentence caused which output: per-instance context attribution vs population-level ablation, and how to instrument a playbook so both are cheap.
+- [compaction-eval](../concepts/compaction-eval.md) — test a compactor by paired continuation from the same state, hidden-question probes, and safety and authorization replays, not task accuracy alone.
 
 ## Canonical references
 

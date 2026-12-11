@@ -14,6 +14,7 @@ related:
   - [[skill-injection-decision]]
   - [[references-multi-turn-agent-eval]]
   - [[system-one-decision-models]]
+  - [[compaction-eval]]
 status: living
 created: 2026-06-05
 summary: "multi-turn, tool sequences, end-state."

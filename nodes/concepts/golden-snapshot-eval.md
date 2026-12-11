@@ -7,6 +7,7 @@ related:
   - [[test-pyramid-llm]]
   - [[agent-trajectory-eval]]
   - [[cost-aware-eval]]
+  - [[compaction-eval]]
 status: living
 created: 2026-06-05
 summary: "pre-LLM deterministic checks."

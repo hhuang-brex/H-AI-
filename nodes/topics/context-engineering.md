@@ -30,6 +30,7 @@ related:
   - [[open-knowledge-format]]
   - [[virtual-knowledge-graph]]
   - [[anthropic-context-engineering-guide]]
+  - [[compaction-eval]]
 status: living
 created: 2026-06-11
 ---

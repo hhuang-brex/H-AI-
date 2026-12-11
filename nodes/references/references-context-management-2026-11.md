@@ -11,6 +11,7 @@ related:
   - [[harness-token-economics]]
   - [[references-context-and-memory]]
   - [[references-just-in-time-context]]
+  - [[compaction-eval]]
 status: living
 created: 2026-11-20
 ---

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08",
-  "node_count": 189,
-  "edge_count": 1844,
+  "generated": "2026-12-10",
+  "node_count": 190,
+  "edge_count": 1863,
   "nodes": [
     {
       "id": "action-authority",
@@ -500,7 +500,8 @@
         "llm-as-judge",
         "skill-injection-decision",
         "references-multi-turn-agent-eval",
-        "system-one-decision-models"
+        "system-one-decision-models",
+        "compaction-eval"
       ]
     },
     {
@@ -572,7 +573,8 @@
         "offline-memory-consolidation",
         "manus-context-engineering",
         "recency-bias-prompt-design",
-        "references-context-and-memory"
+        "references-context-and-memory",
+        "compaction-eval"
       ]
     },
     {
@@ -945,6 +947,43 @@
       ]
     },
     {
+      "id": "compaction-eval",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/compaction-eval.md",
+      "title": "Evaluating Compaction",
+      "summary": "How to evaluate context compaction: paired continuations from the same state, hidden-question retention probes, behavior and safety checks, and authorization tests, with the 2026 evidence for each.",
+      "tags": [
+        "compaction",
+        "evaluation",
+        "context",
+        "summarization",
+        "long-horizon",
+        "security",
+        "regression-testing"
+      ],
+      "status": "living",
+      "created": "2026-12-10",
+      "clusters": [
+        "context-engineering",
+        "llm-evaluation"
+      ],
+      "related": [
+        "context-compaction",
+        "golden-snapshot-eval",
+        "agent-trajectory-eval",
+        "adversarial-eval",
+        "offline-memory-consolidation",
+        "just-in-time-context",
+        "harness-token-economics",
+        "prompt-injection-and-isolation",
+        "action-authority",
+        "anthropic-context-engineering-guide",
+        "references-context-management-2026-11",
+        "llm-evaluation"
+      ]
+    },
+    {
       "id": "complementary-learning-systems",
       "type": "concept",
       "kind": null,
@@ -1101,7 +1140,8 @@
         "episode-boundary-detection",
         "references-context-management-2026-11",
         "manus-context-engineering",
-        "anthropic-context-engineering-guide"
+        "anthropic-context-engineering-guide",
+        "compaction-eval"
       ]
     },
     {
@@ -1147,7 +1187,8 @@
         "semantic-context-layer",
         "open-knowledge-format",
         "virtual-knowledge-graph",
-        "anthropic-context-engineering-guide"
+        "anthropic-context-engineering-guide",
+        "compaction-eval"
       ]
     },
     {
@@ -1989,7 +2030,8 @@
         "llm-evaluation",
         "test-pyramid-llm",
         "agent-trajectory-eval",
-        "cost-aware-eval"
+        "cost-aware-eval",
+        "compaction-eval"
       ]
     },
     {
@@ -2480,7 +2522,8 @@
         "verbal-self-correction",
         "collaborative-agent-eval",
         "live-traffic-eval",
-        "agent-failure-modes"
+        "agent-failure-modes",
+        "compaction-eval"
       ]
     },
     {
@@ -3919,7 +3962,8 @@
         "just-in-time-context",
         "harness-token-economics",
         "references-context-and-memory",
-        "references-just-in-time-context"
+        "references-just-in-time-context",
+        "compaction-eval"
       ]
     },
     {
@@ -6962,6 +7006,11 @@
     },
     {
       "from": "agent-trajectory-eval",
+      "to": "compaction-eval",
+      "kind": "related"
+    },
+    {
+      "from": "agent-trajectory-eval",
       "to": "flat-channel-thread-tracking",
       "kind": "related"
     },
@@ -7073,6 +7122,11 @@
     {
       "from": "anthropic-context-engineering-guide",
       "to": "agent-skills-progressive-disclosure",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "compaction-eval",
       "kind": "related"
     },
     {
@@ -7681,6 +7735,66 @@
       "kind": "related"
     },
     {
+      "from": "compaction-eval",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "adversarial-eval",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "agent-trajectory-eval",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "context-compaction",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "golden-snapshot-eval",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "harness-token-economics",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "just-in-time-context",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "llm-evaluation",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "references-context-management-2026-11",
+      "kind": "related"
+    },
+    {
       "from": "complementary-learning-systems",
       "to": "agent-memory",
       "kind": "related"
@@ -7862,6 +7976,11 @@
     },
     {
       "from": "context-compaction",
+      "to": "compaction-eval",
+      "kind": "related"
+    },
+    {
+      "from": "context-compaction",
       "to": "context-budget-allocation",
       "kind": "related"
     },
@@ -7928,6 +8047,11 @@
     {
       "from": "context-engineering",
       "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
+      "to": "compaction-eval",
       "kind": "related"
     },
     {
@@ -9197,6 +9321,11 @@
     },
     {
       "from": "golden-snapshot-eval",
+      "to": "compaction-eval",
+      "kind": "related"
+    },
+    {
+      "from": "golden-snapshot-eval",
       "to": "cost-aware-eval",
       "kind": "related"
     },
@@ -9873,6 +10002,11 @@
     {
       "from": "llm-evaluation",
       "to": "collaborative-agent-eval",
+      "kind": "related"
+    },
+    {
+      "from": "llm-evaluation",
+      "to": "compaction-eval",
       "kind": "related"
     },
     {
@@ -12163,6 +12297,11 @@
     {
       "from": "references-context-and-memory",
       "to": "references-just-in-time-context",
+      "kind": "related"
+    },
+    {
+      "from": "references-context-management-2026-11",
+      "to": "compaction-eval",
       "kind": "related"
     },
     {

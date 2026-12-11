@@ -18,6 +18,7 @@ related:
   - [[manus-context-engineering]]
   - [[recency-bias-prompt-design]]
   - [[references-context-and-memory]]
+  - [[compaction-eval]]
 status: snapshot
 created: 2026-12-01
 ---

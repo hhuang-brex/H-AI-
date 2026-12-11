@@ -17,6 +17,7 @@ related:
   - [[references-context-management-2026-11]]
   - [[manus-context-engineering]]
   - [[anthropic-context-engineering-guide]]
+  - [[compaction-eval]]
 status: living
 created: 2026-06-11
 ---
@@ -55,6 +56,8 @@ A safe rule: compaction may lossily summarize *narrative*, but *constraints, com
 ## Compaction has a failure mode evals must catch
 
 Summarization is itself an LLM call that can hallucinate, drop, or distort. A compaction that quietly invents a "fact" or omits a constraint corrupts every downstream turn. Treat the compactor as a component with its own correctness bar — golden-snapshot checks on "does the summary preserve the stated constraints?" are cheap insurance. The bug is invisible in any single turn and only shows up as gradual drift, which makes it exactly the kind of thing to test deterministically.
+
+A full evaluation method (paired continuations, hidden-question probes, safety and authorization tests) is in [compaction-eval](compaction-eval.md).
 
 ## What the 2026-11 measurements show
 
