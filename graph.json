@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-10",
   "node_count": 190,
-  "edge_count": 1863,
+  "edge_count": 1864,
   "nodes": [
     {
       "id": "action-authority",
@@ -980,7 +980,8 @@
         "action-authority",
         "anthropic-context-engineering-guide",
         "references-context-management-2026-11",
-        "llm-evaluation"
+        "llm-evaluation",
+        "context-engineering"
       ]
     },
     {
@@ -7757,6 +7758,11 @@
     {
       "from": "compaction-eval",
       "to": "context-compaction",
+      "kind": "related"
+    },
+    {
+      "from": "compaction-eval",
+      "to": "context-engineering",
       "kind": "related"
     },
     {

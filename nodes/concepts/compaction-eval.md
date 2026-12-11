@@ -16,6 +16,7 @@ related:
   - [[anthropic-context-engineering-guide]]
   - [[references-context-management-2026-11]]
   - [[llm-evaluation]]
+  - [[context-engineering]]
 status: living
 created: 2026-12-10
 ---
