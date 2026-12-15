@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-14",
-  "node_count": 191,
-  "edge_count": 1880,
+  "node_count": 192,
+  "edge_count": 1897,
   "nodes": [
     {
       "id": "action-authority",
@@ -2837,7 +2837,8 @@
         "mcp-tasks-long-running-tools",
         "tool-interface-reliability-evidence",
         "webmcp",
-        "compaction-eval"
+        "compaction-eval",
+        "tool-result-format"
       ]
     },
     {
@@ -5621,7 +5622,45 @@
         "action-authority",
         "prompt-injection-and-isolation",
         "tool-use-design",
-        "references-tool-interface-reliability"
+        "references-tool-interface-reliability",
+        "tool-result-format"
+      ]
+    },
+    {
+      "id": "tool-result-format",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/tool-result-format.md",
+      "title": "Tool Result Format",
+      "summary": "What shape a tool result should take: readable text for the model, typed fields for code, and the 2026 evidence on JSON vs compact vs narrative formats, pruning, showing real outputs, and treating results as data.",
+      "tags": [
+        "tool-use",
+        "tool-result",
+        "format",
+        "json",
+        "serialization",
+        "mcp",
+        "structured-output",
+        "security"
+      ],
+      "status": "living",
+      "created": "2026-12-14",
+      "clusters": [
+        "tool-use-design"
+      ],
+      "related": [
+        "tool-result-grounding",
+        "mcp-vs-direct-api",
+        "tool-interface-reliability-evidence",
+        "tool-schema-design",
+        "truncated-pyramid-results",
+        "paginated-tool-contract",
+        "code-execution-sandbox-pattern",
+        "forced-tool-call-output",
+        "prompt-injection-and-isolation",
+        "compaction-eval",
+        "harness-token-economics",
+        "tool-use-design"
       ]
     },
     {
@@ -5651,7 +5690,8 @@
         "perceive-reason-act-loop",
         "prompt-injection-and-isolation",
         "mcp-tool-layer",
-        "mcp-vs-direct-api"
+        "mcp-vs-direct-api",
+        "tool-result-format"
       ]
     },
     {
@@ -5755,7 +5795,8 @@
         "mcp-vs-direct-api",
         "mcp-tasks-long-running-tools",
         "tool-interface-reliability-evidence",
-        "webmcp"
+        "webmcp",
+        "tool-result-format"
       ]
     },
     {
@@ -5781,7 +5822,8 @@
         "chatbot-pagination",
         "paginated-tool-contract",
         "turn-taking-and-proactivity",
-        "domain-chatbot-design"
+        "domain-chatbot-design",
+        "tool-result-format"
       ]
     },
     {
@@ -10734,6 +10776,11 @@
     },
     {
       "from": "mcp-vs-direct-api",
+      "to": "tool-result-format",
+      "kind": "related"
+    },
+    {
+      "from": "mcp-vs-direct-api",
       "to": "tool-result-grounding",
       "kind": "related"
     },
@@ -14749,6 +14796,11 @@
     },
     {
       "from": "tool-interface-reliability-evidence",
+      "to": "tool-result-format",
+      "kind": "related"
+    },
+    {
+      "from": "tool-interface-reliability-evidence",
       "to": "tool-result-grounding",
       "kind": "related"
     },
@@ -14765,6 +14817,66 @@
     {
       "from": "tool-interface-reliability-evidence",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "code-execution-sandbox-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "compaction-eval",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "forced-tool-call-output",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "harness-token-economics",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "mcp-vs-direct-api",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "paginated-tool-contract",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "tool-result-grounding",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-format",
+      "to": "truncated-pyramid-results",
       "kind": "related"
     },
     {
@@ -14795,6 +14907,11 @@
     {
       "from": "tool-result-grounding",
       "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "tool-result-grounding",
+      "to": "tool-result-format",
       "kind": "related"
     },
     {
@@ -14984,6 +15101,11 @@
     },
     {
       "from": "tool-use-design",
+      "to": "tool-result-format",
+      "kind": "related"
+    },
+    {
+      "from": "tool-use-design",
       "to": "tool-result-grounding",
       "kind": "related"
     },
@@ -15020,6 +15142,11 @@
     {
       "from": "truncated-pyramid-results",
       "to": "paginated-tool-contract",
+      "kind": "related"
+    },
+    {
+      "from": "truncated-pyramid-results",
+      "to": "tool-result-format",
       "kind": "related"
     },
     {

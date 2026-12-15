@@ -25,6 +25,7 @@ related:
   - [[tool-interface-reliability-evidence]]
   - [[webmcp]]
   - [[compaction-eval]]
+  - [[tool-result-format]]
 status: living
 created: 2026-11-24
 ---
@@ -100,7 +101,7 @@ So split by **who consumes the result**, not by protocol:
 | The model reads it and decides (triage, drafting, answering) | Text `content` | Short, readable, carries actionable errors |
 | Code acts on it (amounts, IDs, approvals, policy checks) | `structuredContent` with an `outputSchema`, or the API directly | Summaries keep at most 16% of specific details ([compaction-eval](compaction-eval.md)); plausible wrong values pass the model 41% of the time ([tool-interface-reliability-evidence](tool-interface-reliability-evidence.md)) |
 
-One call can serve both: text for the model, validated fields for code. Never parse the summary text to drive a deterministic step.
+One call can serve both: text for the model, validated fields for code. Never parse the summary text to drive a deterministic step. Format evidence for each reader is in [tool-result-format](tool-result-format.md).
 
 ## The browser variant
 

@@ -16,6 +16,7 @@ related:
   - [[prompt-injection-and-isolation]]
   - [[tool-use-design]]
   - [[references-tool-interface-reliability]]
+  - [[tool-result-format]]
 status: living
 created: 2026-12-01
 ---

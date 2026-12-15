@@ -7,6 +7,7 @@ related:
   - [[paginated-tool-contract]]
   - [[turn-taking-and-proactivity]]
   - [[domain-chatbot-design]]
+  - [[tool-result-format]]
 status: living
 created: 2026-06-09
 summary: "summary first, select-N exemplars, refinement buttons (NN/g)."

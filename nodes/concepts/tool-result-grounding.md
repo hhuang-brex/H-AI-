@@ -12,6 +12,7 @@ related:
   - [[prompt-injection-and-isolation]]
   - [[mcp-tool-layer]]
   - [[mcp-vs-direct-api]]
+  - [[tool-result-format]]
 status: living
 created: 2026-06-11
 ---
@@ -37,6 +38,8 @@ In [perceive-reason-act-loop](perceive-reason-act-loop.md), the tool result is t
 ## Grounding claims in results
 
 When the agent then *tells the user* something based on a tool result, that statement must be anchored to what the tool actually returned — not to the model's memory of what it expected. This is [grounding-and-citation](grounding-and-citation.md) applied to tool output: cite the result, don't paraphrase from prior belief.
+
+Which format to give the model versus code (JSON vs readable renderings, pruning, example results, provenance) is in [tool-result-format](tool-result-format.md).
 
 ## Pitfalls
 
