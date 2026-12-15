@@ -24,6 +24,7 @@ related:
   - [[mcp-tasks-long-running-tools]]
   - [[tool-interface-reliability-evidence]]
   - [[webmcp]]
+  - [[compaction-eval]]
 status: living
 created: 2026-11-24
 ---
@@ -84,6 +85,22 @@ The graph's reading of what this means for a builder — not a claim the sources
 - **The case for MCP strengthens for vendor services.** A server shipping skills, tasks, and confirmations is far more than a thin wrapper. For a service you own that only your agent calls, a direct tool is still simpler.
 
 Support varies by client: the features are in the open spec, but each host implements them separately.
+
+## Readable results vs deterministic results
+
+A common claim: MCP's advantage is that responses are LLM-friendly, so it suits work that doesn't need deterministic logic on structured data. That's half right.
+
+- **Readable results are a server choice, not a protocol property.** A server can return a short text summary (the spec's `list_users` example returns "Found 2 users: Alice … and Bob …"), but most servers are thin API wrappers that pass JSON through ([2507.16044](https://arxiv.org/abs/2507.16044)).
+- **MCP also carries typed data.** In the 2026-07-28 spec a result can include `structuredContent` alongside text; if the tool declares an `outputSchema`, "Servers **MUST** provide structured results that conform to this schema" and "Clients **SHOULD** validate" them. A tool returning structured content "SHOULD also return the serialized JSON in a TextContent block" ([tools spec](https://modelcontextprotocol.io/specification/2026-07-28/server/tools), fetched 2026-12-14).
+
+So split by **who consumes the result**, not by protocol:
+
+| Consumer | Use | Why |
+|---|---|---|
+| The model reads it and decides (triage, drafting, answering) | Text `content` | Short, readable, carries actionable errors |
+| Code acts on it (amounts, IDs, approvals, policy checks) | `structuredContent` with an `outputSchema`, or the API directly | Summaries keep at most 16% of specific details ([compaction-eval](compaction-eval.md)); plausible wrong values pass the model 41% of the time ([tool-interface-reliability-evidence](tool-interface-reliability-evidence.md)) |
+
+One call can serve both: text for the model, validated fields for code. Never parse the summary text to drive a deterministic step.
 
 ## The browser variant
 

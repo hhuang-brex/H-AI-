@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-14",
   "node_count": 191,
-  "edge_count": 1879,
+  "edge_count": 1880,
   "nodes": [
     {
       "id": "action-authority",
@@ -2836,7 +2836,8 @@
         "agent-skills-progressive-disclosure",
         "mcp-tasks-long-running-tools",
         "tool-interface-reliability-evidence",
-        "webmcp"
+        "webmcp",
+        "compaction-eval"
       ]
     },
     {
@@ -10669,6 +10670,11 @@
     {
       "from": "mcp-vs-direct-api",
       "to": "code-execution-sandbox-pattern",
+      "kind": "related"
+    },
+    {
+      "from": "mcp-vs-direct-api",
+      "to": "compaction-eval",
       "kind": "related"
     },
     {
