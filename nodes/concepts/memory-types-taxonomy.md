@@ -12,6 +12,7 @@ related:
   - [[agent-native-memory-framework]]
   - [[parametric-memory-and-editing]]
   - [[references-multi-turn-agent-eval]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-06-12
 ---

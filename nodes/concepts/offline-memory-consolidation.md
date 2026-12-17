@@ -17,6 +17,7 @@ related:
   - [[context-compaction]]
   - [[recursive-self-improvement]]
   - [[references-assistant-agents-2026-11]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-11-29
 ---

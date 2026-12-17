@@ -14,6 +14,7 @@ related:
   - [[idempotency-keys]]
   - [[schema-vs-validator]]
   - [[episode-boundary-detection]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-06-11
 ---

@@ -25,6 +25,7 @@ related:
   - [[references-context-management-2026-11]]
   - [[manus-context-engineering]]
   - [[anthropic-context-engineering-guide]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-10-15
 ---

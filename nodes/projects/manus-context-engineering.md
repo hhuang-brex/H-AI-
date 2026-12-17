@@ -25,6 +25,7 @@ related:
   - [[references-just-in-time-context]]
   - [[semantic-context-layer]]
   - [[anthropic-context-engineering-guide]]
+  - [[agent-note-taking]]
 status: snapshot
 created: 2026-11-24
 ---

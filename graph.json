@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14",
-  "node_count": 192,
-  "edge_count": 1897,
+  "generated": "2026-12-17",
+  "node_count": 193,
+  "edge_count": 1922,
   "nodes": [
     {
       "id": "action-authority",
@@ -368,7 +368,8 @@
         "proactive-memory-intervention",
         "prompt-time-knowledge-capture",
         "memory-poisoning",
-        "offline-memory-consolidation"
+        "offline-memory-consolidation",
+        "agent-note-taking"
       ]
     },
     {
@@ -399,6 +400,46 @@
         "eval-dataset-quality",
         "agentic-context-engineering-ace",
         "prompt-time-knowledge-capture"
+      ]
+    },
+    {
+      "id": "agent-note-taking",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/agent-note-taking.md",
+      "title": "Agent Note-Taking",
+      "summary": "Agent note-taking: scratchpads, progress files, todo lists, and checkpointed working memory that survive context resets. What to write, when, in what format, how to read it back, and how notes get poisoned.",
+      "tags": [
+        "note-taking",
+        "scratchpad",
+        "working-memory",
+        "progress-file",
+        "context-engineering",
+        "long-horizon",
+        "memory"
+      ],
+      "status": "living",
+      "created": "2026-12-17",
+      "clusters": [
+        "agent-memory",
+        "context-engineering"
+      ],
+      "related": [
+        "context-compaction",
+        "compaction-eval",
+        "offline-memory-consolidation",
+        "just-in-time-context",
+        "context-storage-and-hydration",
+        "run-state-model",
+        "plan-execute-replan",
+        "memory-types-taxonomy",
+        "memory-poisoning",
+        "anthropic-context-engineering-guide",
+        "manus-context-engineering",
+        "cot-as-forensic-artifact",
+        "context-engineering",
+        "agent-memory",
+        "crash-recovery-consistency"
       ]
     },
     {
@@ -575,7 +616,8 @@
         "manus-context-engineering",
         "recency-bias-prompt-design",
         "references-context-and-memory",
-        "compaction-eval"
+        "compaction-eval",
+        "agent-note-taking"
       ]
     },
     {
@@ -1144,7 +1186,8 @@
         "references-context-management-2026-11",
         "manus-context-engineering",
         "anthropic-context-engineering-guide",
-        "compaction-eval"
+        "compaction-eval",
+        "agent-note-taking"
       ]
     },
     {
@@ -1191,7 +1234,8 @@
         "open-knowledge-format",
         "virtual-knowledge-graph",
         "anthropic-context-engineering-guide",
-        "compaction-eval"
+        "compaction-eval",
+        "agent-note-taking"
       ]
     },
     {
@@ -2395,7 +2439,8 @@
         "run-state-model",
         "references-context-management-2026-11",
         "manus-context-engineering",
-        "anthropic-context-engineering-guide"
+        "anthropic-context-engineering-guide",
+        "agent-note-taking"
       ]
     },
     {
@@ -2713,7 +2758,8 @@
         "uber-agent-skills-at-scale",
         "references-just-in-time-context",
         "semantic-context-layer",
-        "anthropic-context-engineering-guide"
+        "anthropic-context-engineering-guide",
+        "agent-note-taking"
       ]
     },
     {
@@ -2947,7 +2993,8 @@
         "agent-native-memory-framework",
         "references-recursive-self-improvement",
         "recursive-self-improvement",
-        "offline-memory-consolidation"
+        "offline-memory-consolidation",
+        "agent-note-taking"
       ]
     },
     {
@@ -3009,7 +3056,8 @@
         "run-state-model",
         "agent-native-memory-framework",
         "parametric-memory-and-editing",
-        "references-multi-turn-agent-eval"
+        "references-multi-turn-agent-eval",
+        "agent-note-taking"
       ]
     },
     {
@@ -3165,7 +3213,8 @@
         "open-knowledge-format",
         "context-compaction",
         "recursive-self-improvement",
-        "references-assistant-agents-2026-11"
+        "references-assistant-agents-2026-11",
+        "agent-note-taking"
       ]
     },
     {
@@ -4712,7 +4761,8 @@
         "context-compaction",
         "idempotency-keys",
         "schema-vs-validator",
-        "episode-boundary-detection"
+        "episode-boundary-detection",
+        "agent-note-taking"
       ]
     },
     {
@@ -6801,6 +6851,11 @@
     },
     {
       "from": "agent-memory",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "agent-memory",
       "to": "agent-state-persistence",
       "kind": "related"
     },
@@ -6952,6 +7007,81 @@
     {
       "from": "agent-native-memory-framework",
       "to": "prompt-time-knowledge-capture",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "agent-memory",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "compaction-eval",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "context-compaction",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "context-storage-and-hydration",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "cot-as-forensic-artifact",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "crash-recovery-consistency",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "just-in-time-context",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "manus-context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "memory-poisoning",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "memory-types-taxonomy",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "plan-execute-replan",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "run-state-model",
       "kind": "related"
     },
     {
@@ -7207,6 +7337,11 @@
     {
       "from": "agentic-context-engineering-ace",
       "to": "verbal-reinforcement-vs-gradient-rl",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-context-engineering-guide",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {
@@ -8071,6 +8206,11 @@
     },
     {
       "from": "context-compaction",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "context-compaction",
       "to": "anthropic-context-engineering-guide",
       "kind": "related"
     },
@@ -8132,6 +8272,11 @@
     {
       "from": "context-engineering",
       "to": "agent-memory",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {
@@ -9846,6 +9991,11 @@
     },
     {
       "from": "just-in-time-context",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "just-in-time-context",
       "to": "agent-skills-progressive-disclosure",
       "kind": "related"
     },
@@ -10441,6 +10591,11 @@
     },
     {
       "from": "manus-context-engineering",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "manus-context-engineering",
       "to": "agent-skills-progressive-disclosure",
       "kind": "related"
     },
@@ -10931,6 +11086,11 @@
     },
     {
       "from": "memory-poisoning",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "memory-poisoning",
       "to": "bitemporal-fact-invalidation-memory",
       "kind": "related"
     },
@@ -11017,6 +11177,11 @@
     {
       "from": "memory-types-taxonomy",
       "to": "agent-native-memory-framework",
+      "kind": "related"
+    },
+    {
+      "from": "memory-types-taxonomy",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {
@@ -11192,6 +11357,11 @@
     {
       "from": "offline-memory-consolidation",
       "to": "agent-memory",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {
@@ -13357,6 +13527,11 @@
     {
       "from": "run-state-model",
       "to": "agent-memory",
+      "kind": "related"
+    },
+    {
+      "from": "run-state-model",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {

@@ -29,6 +29,7 @@ related:
   - [[prompt-time-knowledge-capture]]
   - [[memory-poisoning]]
   - [[offline-memory-consolidation]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-06-12
 ---

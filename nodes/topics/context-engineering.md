@@ -31,6 +31,7 @@ related:
   - [[virtual-knowledge-graph]]
   - [[anthropic-context-engineering-guide]]
   - [[compaction-eval]]
+  - [[agent-note-taking]]
 status: living
 created: 2026-06-11
 ---
@@ -73,6 +74,7 @@ The frame: treat the context window as a **managed budget**, not an append log. 
 - **The vendor playbook:** [anthropic-context-engineering-guide](../projects/anthropic-context-engineering-guide.md) — Anthropic's guide: smallest high-signal token set, prompts at the right altitude, minimal tools, and compaction vs notes vs sub-agents for long tasks.
 - **A production case:** [manus-context-engineering](../projects/manus-context-engineering.md) — how Manus designs around the KV cache, compacts by file path before summarizing, and gives each batch item its own sub-agent.
 - **Domain meaning as a lookup:** [semantic-context-layer](../concepts/semantic-context-layer.md) — ontologies, knowledge graphs, and data contracts help when they hold private semantics the agent fetches on demand, and often don't when they hold public facts. Querying enterprise data in place through an ontology is [virtual-knowledge-graph](../concepts/virtual-knowledge-graph.md).
+- **The agent's own notes:** [agent-note-taking](../concepts/agent-note-taking.md) — scratchpads, progress files, and checkpointed working memory that survive resets; write verified facts and pointers, and keep safety-critical state in system records.
 - **A file format for it:** [open-knowledge-format](../concepts/open-knowledge-format.md) — Google Cloud's markdown-plus-frontmatter format for agent-maintained knowledge, with provenance, trust tiers, staleness, and attested computations.
 
 ## The one rule

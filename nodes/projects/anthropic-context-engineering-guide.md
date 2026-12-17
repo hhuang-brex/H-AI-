@@ -19,6 +19,7 @@ related:
   - [[recency-bias-prompt-design]]
   - [[references-context-and-memory]]
   - [[compaction-eval]]
+  - [[agent-note-taking]]
 status: snapshot
 created: 2026-12-01
 ---
@@ -51,7 +52,7 @@ For tasks lasting "tens of minutes to multiple hours," a bigger window doesn't f
 | Technique | How Anthropic does it | Best for | Graph node |
 |---|---|---|---|
 | **Compaction** | Summarize near the limit and restart. Claude Code keeps architectural decisions, unresolved bugs, and implementation details, drops redundant tool outputs, and reloads the five most recently accessed files. Tune the prompt on hard traces: recall first, then precision. The lightest form is **tool-result clearing**. | Long back-and-forth | [context-compaction](../concepts/context-compaction.md) |
-| **Structured note-taking** | The agent writes notes outside the window (a to-do list, `NOTES.md`) and rereads them after a reset. Claude playing Pokémon kept tallies across thousands of steps and built maps without being told how. | Iterative work with milestones | [offline-memory-consolidation](../concepts/offline-memory-consolidation.md) |
+| **Structured note-taking** | The agent writes notes outside the window (a to-do list, `NOTES.md`) and rereads them after a reset. Claude playing Pokémon kept tallies across thousands of steps and built maps without being told how. | Iterative work with milestones | [agent-note-taking](../concepts/agent-note-taking.md) |
 | **Sub-agents** | Each sub-agent may use tens of thousands of tokens but returns a 1,000–2,000-token summary to the lead agent. | Parallel research and analysis | [subagent-context-isolation](../concepts/subagent-context-isolation.md) |
 
 ## How it compares

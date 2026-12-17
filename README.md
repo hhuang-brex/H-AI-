@@ -86,6 +86,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 
 **[agent-memory](nodes/topics/agent-memory.md)**
 - [agent-native-memory-framework](nodes/concepts/agent-native-memory-framework.md) — the R/S/Q/U four-module decomposition of agent memory as a data-management system (Zhou et al. 2026) — the cross-system lens for the cluster, plus its two headline results.
+- [agent-note-taking](nodes/concepts/agent-note-taking.md) — Agent note-taking: scratchpads, progress files, todo lists, and checkpointed working memory that survive context resets. What to write, when, in what format, how to read it back, and how notes get poisoned.
 - [associative-memory-and-attention](nodes/concepts/associative-memory-and-attention.md) — why retrieval and in-context recall work at all — attention IS associative-memory retrieval — and the capacity wall that forces agents to externalize memory rather than enlarge the window.
 - [bitemporal-fact-invalidation-memory](nodes/concepts/bitemporal-fact-invalidation-memory.md) — track valid-time + transaction-time and invalidate-not-delete on contradiction — the one thing flat-text memory structurally can't do — so an agent answers 'as of when' and keeps an audit trail for changing user facts.
 - [building-ontology-backed-memory](nodes/concepts/building-ontology-backed-memory.md) — the buildable HOW of ontology-backed agent memory — an ordered sequence (competency questions → frozen TBox → one schema artifact → single hybrid store → write pipeline → read pipeline → eval) with explicit decision forks, giving the extract/validate/resolve/invalidate/upsert/provenance WRITE PATH the most depth because that is where durable quality bugs are minted.
@@ -125,6 +126,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [truncated-pyramid-results](nodes/concepts/truncated-pyramid-results.md) — summary first, select-N exemplars, refinement buttons (NN/g).
 
 **[context-engineering](nodes/topics/context-engineering.md)**
+- [agent-note-taking](nodes/concepts/agent-note-taking.md) — Agent note-taking: scratchpads, progress files, todo lists, and checkpointed working memory that survive context resets. What to write, when, in what format, how to read it back, and how notes get poisoned.
 - [agent-skills-progressive-disclosure](nodes/concepts/agent-skills-progressive-disclosure.md) — package domain capability as a SKILL.md folder the agent loads in three stages — metadata always, instructions on match, bundled files on demand — so many capabilities cost almost no base-prompt tokens.
 - [agentic-context-engineering-ace](nodes/concepts/agentic-context-engineering-ace.md) — optimize the context-as-playbook itself (generate/reflect/curate, delta updates) — the structural counterpart to optimizing instruction prose.
 - [compaction-eval](nodes/concepts/compaction-eval.md) — How to evaluate context compaction: paired continuations from the same state, hidden-question retention probes, behavior and safety checks, and authorization tests, with the 2026 evidence for each.
