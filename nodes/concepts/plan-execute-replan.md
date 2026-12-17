@@ -10,6 +10,7 @@ related:
   - [[agent-control-loop]]
   - [[step-budget-and-runaway-control]]
   - [[stop-and-yield-conditions]]
+  - [[harness-todo-tools]]
 status: living
 created: 2026-06-11
 ---
@@ -48,6 +49,8 @@ When a step fails, revise the *remaining* plan — don't discard everything done
 ## Know when to stop replanning
 
 Replanning can itself run away — endlessly generating new plans that all fail. Replanning is bounded by the same budget as the loop ([step-budget-and-runaway-control](step-budget-and-runaway-control.md)), and a goal that survives N replans without progress should resolve to *failed* or *blocked* ([stop-and-yield-conditions](stop-and-yield-conditions.md)), not an N+1th plan. Sometimes the right replan is "yield to the user."
+
+How harnesses expose plans to the model as a to-do tool, and the evidence that it may not help strong models, is in [harness-todo-tools](harness-todo-tools.md).
 
 ## Pitfalls
 

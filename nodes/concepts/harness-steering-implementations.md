@@ -14,6 +14,7 @@ related:
   - [[agent-harness]]
   - [[human-in-the-loop-control]]
   - [[async-conversation-pacing]]
+  - [[harness-todo-tools]]
 status: living
 created: 2026-12-10
 ---

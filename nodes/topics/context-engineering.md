@@ -32,6 +32,7 @@ related:
   - [[anthropic-context-engineering-guide]]
   - [[compaction-eval]]
   - [[agent-note-taking]]
+  - [[harness-todo-tools]]
 status: living
 created: 2026-06-11
 ---

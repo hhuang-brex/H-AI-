@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-17",
-  "node_count": 193,
-  "edge_count": 1922,
+  "node_count": 194,
+  "edge_count": 1939,
   "nodes": [
     {
       "id": "action-authority",
@@ -322,7 +322,8 @@
         "harness-as-hyperparameter",
         "references-harness-evaluation",
         "manus-context-engineering",
-        "harness-steering-implementations"
+        "harness-steering-implementations",
+        "harness-todo-tools"
       ]
     },
     {
@@ -439,7 +440,8 @@
         "cot-as-forensic-artifact",
         "context-engineering",
         "agent-memory",
-        "crash-recovery-consistency"
+        "crash-recovery-consistency",
+        "harness-todo-tools"
       ]
     },
     {
@@ -1235,7 +1237,8 @@
         "virtual-knowledge-graph",
         "anthropic-context-engineering-guide",
         "compaction-eval",
-        "agent-note-taking"
+        "agent-note-taking",
+        "harness-todo-tools"
       ]
     },
     {
@@ -2052,7 +2055,8 @@
         "plan-execute-replan",
         "decision-engine-contract",
         "agent-control-loop",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "harness-todo-tools"
       ]
     },
     {
@@ -2204,7 +2208,44 @@
         "perceive-reason-act-loop",
         "agent-harness",
         "human-in-the-loop-control",
-        "async-conversation-pacing"
+        "async-conversation-pacing",
+        "harness-todo-tools"
+      ]
+    },
+    {
+      "id": "harness-todo-tools",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/harness-todo-tools.md",
+      "title": "Harness To-Do Tools",
+      "summary": "The built-in to-do or plan tool across harnesses (TodoWrite/Task*, update_plan, write_todos, task_tracker): schemas, storage, rules, and why Claude Code and Deep Agents now ship it off by default.",
+      "tags": [
+        "todo",
+        "planning",
+        "harness",
+        "claude-code",
+        "codex",
+        "langgraph",
+        "gemini-cli",
+        "openhands",
+        "context-engineering"
+      ],
+      "status": "living",
+      "created": "2026-12-17",
+      "clusters": [
+        "agent-harness",
+        "context-engineering"
+      ],
+      "related": [
+        "agent-note-taking",
+        "plan-execute-replan",
+        "goal-decomposition",
+        "stop-and-yield-conditions",
+        "harness-steering-implementations",
+        "harness-as-hyperparameter",
+        "manus-context-engineering",
+        "agent-harness",
+        "context-engineering"
       ]
     },
     {
@@ -2759,7 +2800,8 @@
         "references-just-in-time-context",
         "semantic-context-layer",
         "anthropic-context-engineering-guide",
-        "agent-note-taking"
+        "agent-note-taking",
+        "harness-todo-tools"
       ]
     },
     {
@@ -3596,7 +3638,8 @@
         "goal-decomposition",
         "agent-control-loop",
         "step-budget-and-runaway-control",
-        "stop-and-yield-conditions"
+        "stop-and-yield-conditions",
+        "harness-todo-tools"
       ]
     },
     {
@@ -5349,7 +5392,8 @@
         "turn-taking-and-proactivity",
         "escalation-handoff",
         "decision-model-deployment",
-        "episode-boundary-detection"
+        "episode-boundary-detection",
+        "harness-todo-tools"
       ]
     },
     {
@@ -6801,6 +6845,11 @@
     },
     {
       "from": "agent-harness",
+      "to": "harness-todo-tools",
+      "kind": "related"
+    },
+    {
+      "from": "agent-harness",
       "to": "harness-token-economics",
       "kind": "related"
     },
@@ -7047,6 +7096,11 @@
     {
       "from": "agent-note-taking",
       "to": "crash-recovery-consistency",
+      "kind": "related"
+    },
+    {
+      "from": "agent-note-taking",
+      "to": "harness-todo-tools",
       "kind": "related"
     },
     {
@@ -8331,6 +8385,11 @@
     },
     {
       "from": "context-engineering",
+      "to": "harness-todo-tools",
+      "kind": "related"
+    },
+    {
+      "from": "context-engineering",
       "to": "just-in-time-context",
       "kind": "related"
     },
@@ -9546,6 +9605,11 @@
     },
     {
       "from": "goal-decomposition",
+      "to": "harness-todo-tools",
+      "kind": "related"
+    },
+    {
+      "from": "goal-decomposition",
       "to": "plan-execute-replan",
       "kind": "related"
     },
@@ -9701,6 +9765,11 @@
     },
     {
       "from": "harness-steering-implementations",
+      "to": "harness-todo-tools",
+      "kind": "related"
+    },
+    {
+      "from": "harness-steering-implementations",
       "to": "human-in-the-loop-control",
       "kind": "related"
     },
@@ -9727,6 +9796,51 @@
     {
       "from": "harness-steering-implementations",
       "to": "perceive-reason-act-loop",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "agent-harness",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "goal-decomposition",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "harness-as-hyperparameter",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "harness-steering-implementations",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "manus-context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "plan-execute-replan",
+      "kind": "related"
+    },
+    {
+      "from": "harness-todo-tools",
+      "to": "stop-and-yield-conditions",
       "kind": "related"
     },
     {
@@ -10637,6 +10751,11 @@
     {
       "from": "manus-context-engineering",
       "to": "forced-tool-call-output",
+      "kind": "related"
+    },
+    {
+      "from": "manus-context-engineering",
+      "to": "harness-todo-tools",
       "kind": "related"
     },
     {
@@ -11922,6 +12041,11 @@
     {
       "from": "plan-execute-replan",
       "to": "goal-decomposition",
+      "kind": "related"
+    },
+    {
+      "from": "plan-execute-replan",
+      "to": "harness-todo-tools",
       "kind": "related"
     },
     {
@@ -14457,6 +14581,11 @@
     {
       "from": "stop-and-yield-conditions",
       "to": "escalation-handoff",
+      "kind": "related"
+    },
+    {
+      "from": "stop-and-yield-conditions",
+      "to": "harness-todo-tools",
       "kind": "related"
     },
     {

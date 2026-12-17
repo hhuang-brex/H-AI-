@@ -26,6 +26,7 @@ related:
   - [[semantic-context-layer]]
   - [[anthropic-context-engineering-guide]]
   - [[agent-note-taking]]
+  - [[harness-todo-tools]]
 status: snapshot
 created: 2026-11-24
 ---

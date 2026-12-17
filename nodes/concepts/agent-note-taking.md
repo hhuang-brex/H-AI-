@@ -19,6 +19,7 @@ related:
   - [[context-engineering]]
   - [[agent-memory]]
   - [[crash-recovery-consistency]]
+  - [[harness-todo-tools]]
 status: living
 created: 2026-12-17
 ---
@@ -81,6 +82,10 @@ Notes should point to evidence rather than restate it:
 - **Fold and unfold** lets the agent replace history with a summary note and restore the original when needed ([Self-Context, 2612.01681](https://arxiv.org/abs/2612.01681)).
 
 This is [just-in-time-context](just-in-time-context.md) applied to the agent's own history.
+
+## The to-do tool variant
+
+Most harnesses ship a structured to-do tool; Claude Code and Deep Agents now turn it off by default on newer models, citing context cost and no measured gain. See [harness-todo-tools](harness-todo-tools.md).
 
 ## Reading notes back is a separate skill
 

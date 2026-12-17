@@ -10,6 +10,7 @@ related:
   - [[decision-engine-contract]]
   - [[agent-control-loop]]
   - [[assistant-delegation-design]]
+  - [[harness-todo-tools]]
 status: living
 created: 2026-06-11
 ---
