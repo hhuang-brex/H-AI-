@@ -10,6 +10,7 @@ related:
   - [[plan-execute-replan]]
   - [[tool-use-design]]
   - [[references-ontology-llm-agents]]
+  - [[rattle-agent-verification]]
 status: living
 created: 2026-07-03
 ---
@@ -36,6 +37,8 @@ The whole pattern is only as sound as the **NL→formal translation**, and trans
 
 - **Yes:** the domain is formally modelable *and* a sound guarantee is required (scheduling under constraints, policy/eligibility entailment, multi-step plans that must be valid). And you can maintain the formal model (PDDL/ASP domain) as things drift — an unstudied but real TCO.
 - **No:** approximate answers are acceptable, or the domain resists clean formalization — the modeling + maintenance cost isn't repaid.
+
+A 2026 instance for code, where agents write the proofs and a compiler checks them on every build, is [rattle-agent-verification](../projects/rattle-agent-verification.md); its main lesson is that a sound checker moves the trust boundary to the spec.
 
 ## Pitfalls
 

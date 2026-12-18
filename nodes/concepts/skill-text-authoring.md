@@ -21,6 +21,7 @@ related:
   - [[worked-example-skillsv-valuation]]
   - [[references-agent-skill-authoring]]
   - [[uber-agent-skills-at-scale]]
+  - [[rattle-agent-verification]]
 status: living
 created: 2026-08-08
 ---
@@ -102,6 +103,8 @@ Two 2026 empirical studies of open-source repositories answer this with adoption
 | **Per-task agent plans** (plan files committed to the repo) | **85 plan files in 10 repositories**, from **36,710 repositories screened** — "a highly concentrated corpus" | [arXiv:2608.04661](https://arxiv.org/abs/2608.04661) (ESEM 2026) |
 
 The durable, maintained artifact is the **standing instruction file**; per-task plans are written and discarded. So the authoring effort described in this node — earning tokens, degrees of freedom, structure for partial reads, flat rule sets — belongs on the standing file, and a plan is best treated as scaffolding for one run rather than something to polish or version. (Both are open-source-repository studies; internal practice may differ, and neither measures whether the files *work*.)
+
+A worked example of a domain skill with a reading budget, a numbered loop, a done signal, "habits that fail," and anti-gaming rules is in [rattle-agent-verification](../projects/rattle-agent-verification.md).
 
 ## Pitfalls
 

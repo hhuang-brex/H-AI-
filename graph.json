@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17",
-  "node_count": 194,
-  "edge_count": 1939,
+  "generated": "2026-12-18",
+  "node_count": 195,
+  "edge_count": 1952,
   "nodes": [
     {
       "id": "action-authority",
@@ -477,7 +477,8 @@
         "references-agent-skill-authoring",
         "uber-agent-skills-at-scale",
         "mcp-tool-layer",
-        "open-knowledge-format"
+        "open-knowledge-format",
+        "rattle-agent-verification"
       ]
     },
     {
@@ -2574,7 +2575,8 @@
         "decision-engine-contract",
         "plan-execute-replan",
         "tool-use-design",
-        "references-ontology-llm-agents"
+        "references-ontology-llm-agents",
+        "rattle-agent-verification"
       ]
     },
     {
@@ -3859,6 +3861,37 @@
       ]
     },
     {
+      "id": "rattle-agent-verification",
+      "type": "project",
+      "kind": "snapshot",
+      "path": "nodes/projects/rattle-agent-verification.md",
+      "title": "Rattle: Agent-Written Proofs as a Case Study",
+      "summary": "Anthropic's Rattle (verified Rust-like language) as a case study in agent-written proofs: a compiler that verifies on every build, agent skills that teach the prove-and-repair loop, and rules against gaming the checker.",
+      "tags": [
+        "formal-verification",
+        "skills",
+        "agents",
+        "verifier",
+        "reward-hacking",
+        "anthropic",
+        "case-study"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-18",
+      "clusters": [],
+      "related": [
+        "llm-as-autoformalizer-plus-solver",
+        "agent-skills-progressive-disclosure",
+        "skill-text-authoring",
+        "tool-result-grounding",
+        "verbal-self-correction",
+        "harness-as-hyperparameter",
+        "eval-dataset-quality",
+        "recursive-self-improvement",
+        "tool-use-design"
+      ]
+    },
+    {
       "id": "recency-bias-prompt-design",
       "type": "concept",
       "kind": null,
@@ -5124,7 +5157,8 @@
         "dry-run-and-preview",
         "worked-example-skillsv-valuation",
         "references-agent-skill-authoring",
-        "uber-agent-skills-at-scale"
+        "uber-agent-skills-at-scale",
+        "rattle-agent-verification"
       ]
     },
     {
@@ -5890,7 +5924,8 @@
         "mcp-tasks-long-running-tools",
         "tool-interface-reliability-evidence",
         "webmcp",
-        "tool-result-format"
+        "tool-result-format",
+        "rattle-agent-verification"
       ]
     },
     {
@@ -7171,6 +7206,11 @@
     {
       "from": "agent-skills-progressive-disclosure",
       "to": "open-knowledge-format",
+      "kind": "related"
+    },
+    {
+      "from": "agent-skills-progressive-disclosure",
+      "to": "rattle-agent-verification",
       "kind": "related"
     },
     {
@@ -10325,6 +10365,11 @@
     },
     {
       "from": "llm-as-autoformalizer-plus-solver",
+      "to": "rattle-agent-verification",
+      "kind": "related"
+    },
+    {
+      "from": "llm-as-autoformalizer-plus-solver",
       "to": "references-ontology-llm-agents",
       "kind": "related"
     },
@@ -12449,6 +12494,51 @@
       "kind": "related"
     },
     {
+      "from": "rattle-agent-verification",
+      "to": "agent-skills-progressive-disclosure",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "eval-dataset-quality",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "harness-as-hyperparameter",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "llm-as-autoformalizer-plus-solver",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "skill-text-authoring",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "tool-result-grounding",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "verbal-self-correction",
+      "kind": "related"
+    },
+    {
       "from": "recency-bias-prompt-design",
       "to": "conversation-memory",
       "kind": "related"
@@ -14205,6 +14295,11 @@
     },
     {
       "from": "skill-text-authoring",
+      "to": "rattle-agent-verification",
+      "kind": "related"
+    },
+    {
+      "from": "skill-text-authoring",
       "to": "recency-bias-prompt-design",
       "kind": "related"
     },
@@ -15386,6 +15481,11 @@
     {
       "from": "tool-use-design",
       "to": "output-surface-taxonomy",
+      "kind": "related"
+    },
+    {
+      "from": "tool-use-design",
+      "to": "rattle-agent-verification",
       "kind": "related"
     },
     {

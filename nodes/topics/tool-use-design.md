@@ -23,6 +23,7 @@ related:
   - [[tool-interface-reliability-evidence]]
   - [[webmcp]]
   - [[tool-result-format]]
+  - [[rattle-agent-verification]]
 status: living
 created: 2026-06-11
 ---

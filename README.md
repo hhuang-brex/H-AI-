@@ -302,6 +302,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [dspy-domain-chatbot-cases](nodes/projects/dspy-domain-chatbot-cases.md) — verified DSPy domain-chatbot success examples (JetBlue, Dr.Copilot, etc.; 2026-06-09 snapshot).
 - [manus-context-engineering](nodes/projects/manus-context-engineering.md) — How Manus manages agent context, 2025–2026: KV-cache-first design, masked tools, restorable compaction, filesystem memory, isolated sub-agents, and what changed as the harness was rebuilt.
 - [prince-reliable-agentic-case-study](nodes/projects/prince-reliable-agentic-case-study.md) — Bayer/Thoughtworks PRINCE — a shipped, peer-reviewed production agentic-RAG + Text-to-SQL system; field validation that reliability = context engineering + harness engineering.
+- [rattle-agent-verification](nodes/projects/rattle-agent-verification.md) — Anthropic's Rattle (verified Rust-like language) as a case study in agent-written proofs: a compiler that verifies on every build, agent skills that teach the prove-and-repair loop, and rules against gaming the checker.
 - [uber-agent-skills-at-scale](nodes/projects/uber-agent-skills-at-scale.md) — Uber's account of running 5,000+ agent skills at 1M invocations a month: tiered review, per-skill telemetry, with-and-without ablation evals, an agent-filed friction log, and where the cost savings came from.
 
 **Worked examples**

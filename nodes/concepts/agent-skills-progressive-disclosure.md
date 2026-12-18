@@ -18,6 +18,7 @@ related:
   - [[uber-agent-skills-at-scale]]
   - [[mcp-tool-layer]]
   - [[open-knowledge-format]]
+  - [[rattle-agent-verification]]
 status: living
 created: 2026-06-21
 ---
