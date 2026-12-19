@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "node_count": 195,
-  "edge_count": 1952,
+  "edge_count": 1954,
   "nodes": [
     {
       "id": "action-authority",
@@ -3888,7 +3888,9 @@
         "harness-as-hyperparameter",
         "eval-dataset-quality",
         "recursive-self-improvement",
-        "tool-use-design"
+        "tool-use-design",
+        "agent-note-taking",
+        "adversarial-eval"
       ]
     },
     {
@@ -12491,6 +12493,16 @@
     {
       "from": "prompt-time-knowledge-capture",
       "to": "text-to-sql-retrieval",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "adversarial-eval",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
+      "to": "agent-note-taking",
       "kind": "related"
     },
     {

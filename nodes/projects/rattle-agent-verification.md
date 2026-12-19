@@ -14,13 +14,15 @@ related:
   - [[eval-dataset-quality]]
   - [[recursive-self-improvement]]
   - [[tool-use-design]]
+  - [[agent-note-taking]]
+  - [[adversarial-eval]]
 status: snapshot
 created: 2026-12-18
 ---
 
 # Rattle: Agent-Written Proofs as a Case Study
 
-**Source:** [anthropics/rattle](https://github.com/anthropics/rattle) (Apache-2.0; created 2026-12-17, read 2026-12-18): the README, [GUIDE.md](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md), `AGENTS.md`, the two agent skills (`skills/rattle`, `skills/antt`), and `THREAT_MODEL.md`. The README says: "Research preview. Not maintained and not accepting contributions" and "not security audited."
+**Source:** [anthropics/rattle](https://github.com/anthropics/rattle) (Apache-2.0; single "Initial release" commit 2026-12-17; read 2026-12-18 and 2026-12-19): the README, [GUIDE.md](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md), `AGENTS.md`, the two agent skills and their references, `THREAT_MODEL.md` and its details, the zlib and exprc READMEs, and AnTT's README and soundness record. The README says: "Research preview. Not maintained and not accepting contributions" and "not security audited."
 
 Rattle itself (a Rust-like language whose contracts and proofs are checked down to x86 bytes) is outside this graph's scope. It is here because it is designed for agents to write the proofs: "We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code," and its design is "intended to scale … with increasing model intelligence, where smarter models can assist with mechanizing the proofs." The agent-design lessons are what this node keeps.
 
@@ -69,9 +71,40 @@ The threat model names the residual risk: "**Misleading contracts**: A contract 
 
 **The lesson generalizes:** a sound checker moves the trust boundary to the *specification*. The proof can be perfect and the program still wrong if the spec is weak, so review specs like code and test them by breaking the implementation ([eval-dataset-quality](../concepts/eval-dataset-quality.md) makes the same point for eval checks).
 
-## Agents audited it, and kept finding bugs
+## Agents built it, attacked it, and kept finding bugs
 
-From the threat model: Anthropic "had AI agents attack and audit nearly all of this folder." The audit "found no miscompilations in the verified backend for programs without foreign code, but it found dozens of bugs in the front end, foreign code support and contracts. … since every search has found something, you should expect more." The front end (source to intermediate representation) is trusted, not verified, and "silently miscompiles some programs." This is a self-report.
+The repo is unusually explicit about AI agents' role, from `THREAT_MODEL_DETAILS.md` ("How it has been tested") and AnTT's [soundness record](https://github.com/anthropics/rattle/blob/main/antt/docs/soundness-record.md). All self-reported.
+
+| Role | What the docs say |
+|---|---|
+| **Authoring** | AnTT "is designed for large-scale verification projects consisting primarily of agent-authored code," favoring "more predictable algorithms at the cost that the user must sometimes provide additional annotations." For both its new kernel and its elaborator, "AnTT reports that AI agents wrote it in December 2026"; of the kernel, "No person has read it line by line." |
+| **Red-teaming the checker** | Agents attacked the trait solver (~420 programs), contract statements (~190 cases), and the prover (~230 programs, then "over a thousand false claims"). |
+| **Mutation-testing the kernel** | Its tests "caught 4,710 of 7,081 faults planted in it." |
+| **Auditing the tree** | Agents "read nearly all of this tree," finding "about 40 bugs in the front end, about ten in our support for foreign code, and over a dozen more ways for a contract to mislead." |
+| **Keeping the ledger** | The soundness record says "Nearly all rows were found by AI agents that attacked or read the code." |
+
+The pattern: when agents write the system, other agents attack it, and the findings become a public ledger. The docs end each list the same way: "Every search has found something, so expect more."
+
+**The weakest link was the cache, not the logic.** AnTT reports that "over half of the false statements that it is known to have accepted came through the cache," via stale steps, files mixed between builds, and races. For a verdict to count, "each of its steps began with an empty cache folder of its own." A deterministic checker is only as sound as its incremental-build machinery.
+
+## Specs that mislead: a catalogue
+
+The threat model lists over twenty ways a contract can silently say less than it reads, for example a constant's name in a pattern binds a fresh variable, so `Some LIMIT` matches any `Some`; `--` starts a comment; editing a constant changes every claim that cites it with no edit to any contract. The remedy for an untrusted author: "state what you need yourself" and prove by `refl` that the program's claim equals yours.
+
+For agent builders this is the general hazard of any checker an agent writes specs for: a test, a schema, or a policy rule can pass while meaning less than intended. Have a second party (human or agent) restate the requirement independently and check equality, rather than trusting the author's text.
+
+## Planning large work: "settle the claim" first
+
+The skill's `references/large.md` is a 12-step order for large proofs. Agent-relevant steps:
+
+1. "**Settle the claim.** Ask what a lazy or hostile program could return and still meet it."
+2. "**Run, test and time before proving**" with proofs off, since "edits rename goals, so prove once the design holds still."
+3. Write a plain version first as an oracle; the fast version gets the same contract text.
+4. "**Keep heuristics out of the proof**": search and scheduling need only bounds and termination; check guesses at run time and fall back.
+5. "Split at about a thousand lines," because each declaration has a step limit.
+6. "**Finish by planting bugs,** and see each proof fail."
+
+And: "Keep a short file of notes: the contracts that are settled, the goals that are open, and the lemmas that you have" ([agent-note-taking](../concepts/agent-note-taking.md)). The zlib demo applies the held-out rule too: it was tuned on one benchmark set and reports results "on a held-out set of 42 public files that we did not tune on."
 
 ## What the demos claim
 
@@ -85,4 +118,7 @@ Most task agents won't use a proof checker, but the pattern transfers to any **d
 2. **Keep a fast incremental check and one authoritative verdict,** and tell the agent which is which.
 3. **Forbid loosening the check** to pass it; require "say what's still failing and why" instead.
 4. **Test the spec,** not just the implementation: break something on purpose and confirm the checker catches it.
-5. **Write the domain skill like Rattle's:** a reading budget, the loop, the done signal, habits that fail, and examples to copy.
+5. **Have someone other than the spec's author restate it** and check that the two match.
+6. **Settle the claim before building:** ask what a lazy or hostile implementation could do and still pass.
+7. **Treat caches as part of the trust base;** a final verdict should come from a clean run.
+8. **Write the domain skill like Rattle's:** a reading budget, the loop, the done signal, habits that fail, and examples to copy.
