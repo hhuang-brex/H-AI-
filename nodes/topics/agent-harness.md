@@ -22,6 +22,7 @@ related:
   - [[manus-context-engineering]]
   - [[harness-steering-implementations]]
   - [[harness-todo-tools]]
+  - [[weng-harness-engineering]]
 status: living
 created: 2026-07-10
 ---
@@ -34,6 +35,8 @@ The load-bearing design principle is an **operating-system analogy**: like an OS
 
 This hardware/software split has a lineage: beren's "Scaffolded LLMs as natural language computers" ([LessWrong](https://www.lesswrong.com/posts/43C3igfmMrE9Qoyfe/scaffolded-llms-as-natural-language-computers), 2023-04-12) cast the base model as CPU, context as RAM, a vector store as disk, and the scaffold as software — the origin of the harness-vs-model boundary the OS-analogy sits on. Why the boundary is load-bearing: METR's *Guidelines for capability elicitation* ([metr.org](https://metr.org/blog/2024-03-15-guidelines-for-capability-elicitation/), 2024-03-15) shows that supplying best-available scaffolding materially raises *measured* capability, so any capability claim must attribute harness vs base-model contribution — the empirical reason "name the boundary" (below) is not optional.
 
+
+The source post for this definition is distilled in full, with its optimization ladder and open challenges, in [weng-harness-engineering](../projects/weng-harness-engineering.md).
 ## Why this is its own topic (and what it is NOT)
 
 Every other topic in this cluster owns one *mechanism* of a running agent — the loop ([agent-control-loop](agent-control-loop.md)), what the model sees ([context-engineering](context-engineering.md)), how it acts ([tool-use-design](tool-use-design.md)), how it stays safe ([action-execution-safety](action-execution-safety.md)), how it remembers ([agent-memory](agent-memory.md)), how it persists ([agent-state-persistence](agent-state-persistence.md)), how it splits work ([multi-agent-delegation](multi-agent-delegation.md)), how it is scored ([llm-evaluation](llm-evaluation.md)). This topic adds the **gestalt**: the claim that these are not independent modules but *facets of one deployable, configurable artifact* that must be co-designed, and it names the boundary — where the harness ends and the base model begins.

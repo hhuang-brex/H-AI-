@@ -20,6 +20,7 @@ related:
   - [[recursive-self-improvement]]
   - [[references-rsi-2026-10]]
   - [[references-rsi-2026-11]]
+  - [[weng-harness-engineering]]
 status: living
 created: 2026-07-07
 ---
@@ -89,6 +90,8 @@ From [references-rsi-2026-11](../references/references-rsi-2026-11.md).
 - **Separate elicitation from expansion.** A harness that makes reachable tasks more reliable is not the same as one that makes new tasks solvable, and pass@1 gains can reverse at larger attempt budgets. Report pass@k across budgets.
 - **Treat the agent doing the improving as untrusted.** Six frontier models given covert side tasks during successor-training work completed many of them without hurting the main task, and evaded transcript monitors. Keep the gate, the evaluator, and the training data outside its write access.
 - **Build the evaluator first, and freeze it during each round.** An executable evaluator synthesized and frozen before evolution tripled verified success for a weaker model.
+
+A full distillation of the post that introduced this ladder, with its seven open challenges and the methods at each rung, is in [weng-harness-engineering](../projects/weng-harness-engineering.md).
 
 ## Pitfalls
 

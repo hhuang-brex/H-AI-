@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-19",
-  "node_count": 195,
-  "edge_count": 1954,
+  "node_count": 197,
+  "edge_count": 1978,
   "nodes": [
     {
       "id": "action-authority",
@@ -323,7 +323,8 @@
         "references-harness-evaluation",
         "manus-context-engineering",
         "harness-steering-implementations",
-        "harness-todo-tools"
+        "harness-todo-tools",
+        "weng-harness-engineering"
       ]
     },
     {
@@ -582,7 +583,8 @@
         "prompt-component-attribution",
         "skill-text-authoring",
         "references-prompt-optimization",
-        "recursive-self-improvement"
+        "recursive-self-improvement",
+        "weng-harness-engineering"
       ]
     },
     {
@@ -3957,7 +3959,8 @@
         "llm-evaluation",
         "action-execution-safety",
         "references-rsi-2026-11",
-        "offline-memory-consolidation"
+        "offline-memory-consolidation",
+        "weng-harness-engineering"
       ]
     },
     {
@@ -4558,7 +4561,8 @@
         "skill-lifecycle-and-drift",
         "action-authority",
         "harness-as-hyperparameter",
-        "references-rsi-2026-11"
+        "references-rsi-2026-11",
+        "weng-harness-engineering"
       ]
     },
     {
@@ -4694,6 +4698,31 @@
         "tool-schema-design",
         "references-task-agent-design",
         "references-harness-evaluation"
+      ]
+    },
+    {
+      "id": "references-weng-harness-2026-07",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-weng-harness-2026-07.md",
+      "title": "References: Weng, Harness Engineering (2026-07)",
+      "summary": "The 39 references of Weng's 'Harness Engineering for Self-Improvement' (2026-07-04): which the graph already cites, and abstracts verified 2026-12-19 for the ones it didn't.",
+      "tags": [
+        "harness",
+        "self-improvement",
+        "rsi",
+        "reading-list",
+        "evolutionary-search"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-19",
+      "clusters": [],
+      "related": [
+        "weng-harness-engineering",
+        "self-improving-harness",
+        "references-rsi-2026-10",
+        "references-recursive-self-improvement",
+        "references-rsi-2026-11"
       ]
     },
     {
@@ -4962,7 +4991,8 @@
         "skill-lifecycle-and-drift",
         "recursive-self-improvement",
         "references-rsi-2026-10",
-        "references-rsi-2026-11"
+        "references-rsi-2026-11",
+        "weng-harness-engineering"
       ]
     },
     {
@@ -6219,6 +6249,42 @@
       ]
     },
     {
+      "id": "weng-harness-engineering",
+      "type": "project",
+      "kind": "snapshot",
+      "path": "nodes/projects/weng-harness-engineering.md",
+      "title": "Weng: Harness Engineering for Self-Improvement",
+      "summary": "Lilian Weng's 'Harness Engineering for Self-Improvement' (2026-07-04) distilled: three harness patterns, the optimization ladder from prompts to optimizer code, the methods at each rung, and seven open challenges.",
+      "tags": [
+        "harness",
+        "self-improvement",
+        "rsi",
+        "context-engineering",
+        "workflow",
+        "evolutionary-search",
+        "case-study"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-19",
+      "clusters": [],
+      "related": [
+        "agent-harness",
+        "self-improving-harness",
+        "recursive-self-improvement",
+        "agentic-context-engineering-ace",
+        "harness-as-hyperparameter",
+        "context-storage-and-hydration",
+        "subagent-context-isolation",
+        "background-agent-execution",
+        "agent-note-taking",
+        "harness-todo-tools",
+        "anthropic-context-engineering-guide",
+        "manus-context-engineering",
+        "references-weng-harness-2026-07",
+        "references-rsi-2026-10"
+      ]
+    },
+    {
       "id": "when-to-delegate",
       "type": "concept",
       "kind": null,
@@ -6931,6 +6997,11 @@
       "kind": "related"
     },
     {
+      "from": "agent-harness",
+      "to": "weng-harness-engineering",
+      "kind": "related"
+    },
+    {
       "from": "agent-memory",
       "to": "agent-native-memory-framework",
       "kind": "related"
@@ -7433,6 +7504,11 @@
     {
       "from": "agentic-context-engineering-ace",
       "to": "verbal-reinforcement-vs-gradient-rl",
+      "kind": "related"
+    },
+    {
+      "from": "agentic-context-engineering-ace",
+      "to": "weng-harness-engineering",
       "kind": "related"
     },
     {
@@ -12671,6 +12747,11 @@
       "kind": "related"
     },
     {
+      "from": "recursive-self-improvement",
+      "to": "weng-harness-engineering",
+      "kind": "related"
+    },
+    {
       "from": "references-adaptive-eval",
       "to": "adaptive-eval-budget",
       "kind": "related"
@@ -13501,6 +13582,11 @@
       "kind": "related"
     },
     {
+      "from": "references-rsi-2026-10",
+      "to": "weng-harness-engineering",
+      "kind": "related"
+    },
+    {
       "from": "references-rsi-2026-11",
       "to": "eval-statistical-significance",
       "kind": "related"
@@ -13638,6 +13724,31 @@
     {
       "from": "references-tool-interface-reliability",
       "to": "tool-schema-design",
+      "kind": "related"
+    },
+    {
+      "from": "references-weng-harness-2026-07",
+      "to": "references-recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "references-weng-harness-2026-07",
+      "to": "references-rsi-2026-10",
+      "kind": "related"
+    },
+    {
+      "from": "references-weng-harness-2026-07",
+      "to": "references-rsi-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "references-weng-harness-2026-07",
+      "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "references-weng-harness-2026-07",
+      "to": "weng-harness-engineering",
       "kind": "related"
     },
     {
@@ -13958,6 +14069,11 @@
     {
       "from": "self-improving-harness",
       "to": "verbal-reinforcement-vs-gradient-rl",
+      "kind": "related"
+    },
+    {
+      "from": "self-improving-harness",
+      "to": "weng-harness-engineering",
       "kind": "related"
     },
     {
@@ -15943,6 +16059,76 @@
     {
       "from": "webmcp",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "agent-harness",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "agent-note-taking",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "agentic-context-engineering-ace",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "anthropic-context-engineering-guide",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "context-storage-and-hydration",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "harness-as-hyperparameter",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "harness-todo-tools",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "manus-context-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "references-rsi-2026-10",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "references-weng-harness-2026-07",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "weng-harness-engineering",
+      "to": "subagent-context-isolation",
       "kind": "related"
     },
     {

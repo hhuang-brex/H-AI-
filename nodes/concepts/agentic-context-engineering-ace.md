@@ -16,6 +16,7 @@ related:
   - [[skill-text-authoring]]
   - [[references-prompt-optimization]]
   - [[recursive-self-improvement]]
+  - [[weng-harness-engineering]]
 status: living
 created: 2026-06-16
 summary: "optimize the context-as-playbook itself (generate/reflect/curate, delta updates) — the structural counterpart to optimizing instruction prose."

@@ -13,6 +13,7 @@ related:
   - [[action-authority]]
   - [[harness-as-hyperparameter]]
   - [[references-rsi-2026-11]]
+  - [[weng-harness-engineering]]
 status: living
 created: 2026-10-18
 ---

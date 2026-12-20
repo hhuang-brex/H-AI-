@@ -23,6 +23,7 @@ related:
   - [[action-execution-safety]]
   - [[references-rsi-2026-11]]
   - [[offline-memory-consolidation]]
+  - [[weng-harness-engineering]]
 status: living
 created: 2026-10-18
 ---

@@ -304,6 +304,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [prince-reliable-agentic-case-study](nodes/projects/prince-reliable-agentic-case-study.md) — Bayer/Thoughtworks PRINCE — a shipped, peer-reviewed production agentic-RAG + Text-to-SQL system; field validation that reliability = context engineering + harness engineering.
 - [rattle-agent-verification](nodes/projects/rattle-agent-verification.md) — Anthropic's Rattle (verified Rust-like language) as a case study in agent-written proofs: a compiler that verifies on every build, agent skills that teach the prove-and-repair loop, and rules against gaming the checker.
 - [uber-agent-skills-at-scale](nodes/projects/uber-agent-skills-at-scale.md) — Uber's account of running 5,000+ agent skills at 1M invocations a month: tiered review, per-skill telemetry, with-and-without ablation evals, an agent-filed friction log, and where the cost savings came from.
+- [weng-harness-engineering](nodes/projects/weng-harness-engineering.md) — Lilian Weng's 'Harness Engineering for Self-Improvement' (2026-07-04) distilled: three harness patterns, the optimization ladder from prompts to optimizer code, the methods at each rung, and seven open challenges.
 
 **Worked examples**
 - [worked-example-anthropic-thinking](nodes/projects/worked-example-anthropic-thinking.md) — Python code: capturing reasoning, signature continuity, forced-tool-call constraint, hidden billing.
@@ -341,6 +342,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [references-task-agent-design](nodes/references/references-task-agent-design.md) — verified primary sources grounding the agent cluster — ReAct, Reflexion, Toolformer, Tree of Thoughts, MetaGPT, and Anthropic's effective-agents guidance.
 - [references-template-rendered-output](nodes/references/references-template-rendered-output.md) — what's verifiable about template-rendered output in production — Rasa (mechanism confirmed), Ikki (architecture confirmed, outcomes refuted), and why most 'structured output' systems don't qualify.
 - [references-tool-interface-reliability](nodes/references/references-tool-interface-reliability.md) — Verified sources on whether tool interface and schema design affect agent reliability: SWE-agent, Gorilla, ToolLLM, BFCL, τ-bench, tool docs, structured-output studies, and 2026 schema-bias work.
+- [references-weng-harness-2026-07](nodes/references/references-weng-harness-2026-07.md) — The 39 references of Weng's 'Harness Engineering for Self-Improvement' (2026-07-04): which the graph already cites, and abstracts verified 2026-12-19 for the ones it didn't.
 
 <!-- END GENERATED -->
 
