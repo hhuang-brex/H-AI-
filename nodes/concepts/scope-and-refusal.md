@@ -7,6 +7,7 @@ related:
   - [[grounding-and-citation]]
   - [[escalation-handoff]]
   - [[safety-rails-domain-specific]]
+  - [[hallucination-grounding-and-abstention]]
 status: living
 created: 2026-06-08
 summary: "in-domain vs. out-of-domain; three kinds of refusal."

@@ -195,6 +195,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [offline-prompt-optimization](nodes/concepts/offline-prompt-optimization.md) — improve an agent skill by searching prompt space offline, scored end-to-end by the real agent — not hand-tuning.
 - [prod-shadow-replay](nodes/concepts/prod-shadow-replay.md) — closing the gap between frozen datasets and live traffic.
 - [prompt-component-attribution](nodes/concepts/prompt-component-attribution.md) — which sentence caused which output — per-instance context attribution vs population-level ablation, the method ladder from leave-one-out to surrogate/Shapley/bandit, and why a per-sentence effect is always conditional.
+- [reward-hacking-in-agents](nodes/concepts/reward-hacking-in-agents.md) — Reward hacking as it affects built agents: training-time hacking of tests and graders, in-context reward hacking at deployment, judge biases, and what mitigations exist. Distilled from Weng's 2024 survey plus 2025-26 work.
 - [simulated-user-eval](nodes/concepts/simulated-user-eval.md) — evaluating a chatting agent by driving it with a scripted or LLM-played user across multi-turn scenarios — interruptions, corrections, abandonment — not just single-turn replies.
 - [test-pyramid-llm](nodes/concepts/test-pyramid-llm.md) — porting the classic pyramid to LLM apps.
 - [verbal-reinforcement-vs-gradient-rl](nodes/concepts/verbal-reinforcement-vs-gradient-rl.md) — the distinction between gradient RL (weights move) and verbal/in-context reinforcement (text moves) — and why eval-driven skill-rewriting is the latter.
@@ -203,6 +204,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 **[llm-output-design](nodes/topics/llm-output-design.md)**
 - [cot-as-forensic-artifact](nodes/concepts/cot-as-forensic-artifact.md) — the *why* behind reasoning instrumentation: CoT is forensic, not explanatory; unfaithful 60–75% of the time yet uniquely surfaces alignment-faking, scheming, situational awareness.
 - [forced-tool-call-output](nodes/concepts/forced-tool-call-output.md) — when to force schema vs. let the model write free-text.
+- [hallucination-grounding-and-abstention](nodes/concepts/hallucination-grounding-and-abstention.md) — Hallucination for a tool-grounded agent: in-context vs extrinsic, why fine-tuning on new facts makes it worse, detection by atomic-claim checking, verify-then-revise, citations, and saying 'I don't know.' From Weng (2024).
 - [hard-surface-irrevocability](nodes/concepts/hard-surface-irrevocability.md) — irrevocable output channels as a first-class category.
 - [layered-defense-pipeline](nodes/concepts/layered-defense-pipeline.md) — regex gate → forced tool → templates → heterogeneous-model recheck.
 - [llm-observability](nodes/concepts/llm-observability.md) — debugging \"why did the model respond this way?\" — what frontier APIs actually return (mostly summaries), platform feature reality, OTel state.
@@ -233,6 +235,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [memory-poisoning](nodes/concepts/memory-poisoning.md) — the persisted/delayed attack on agent memory — untrusted content is WRITTEN into a durable store in one turn and TRIGGERS a harmful action on a later turn or for a different reader; persistence amplifies blast radius across time/sessions/readers, and self-attested provenance is launderable, so authority must be bound at write time.
 - [offline-memory-consolidation](nodes/concepts/offline-memory-consolidation.md) — \"Dreaming\": consolidate agent memory offline from logs instead of during the task. What it buys, how it goes wrong (hearsay becomes fact, authority collapses), and the gates a builder needs.
 - [offline-prompt-optimization](nodes/concepts/offline-prompt-optimization.md) — improve an agent skill by searching prompt space offline, scored end-to-end by the real agent — not hand-tuning.
+- [reward-hacking-in-agents](nodes/concepts/reward-hacking-in-agents.md) — Reward hacking as it affects built agents: training-time hacking of tests and graders, in-context reward hacking at deployment, judge biases, and what mitigations exist. Distilled from Weng's 2024 survey plus 2025-26 work.
 - [self-improving-harness](nodes/concepts/self-improving-harness.md) — optimize the code around the model — prompts → context → workflow → harness code → optimizer code — gated by regression tests, with security kept outside the loop; a capable base model is a precondition.
 - [skill-lifecycle-and-drift](nodes/concepts/skill-lifecycle-and-drift.md) — externalizing knowledge into a skill makes its decay invisible — every release invalidates part of a repo skill set, frontier agents cannot reliably repair it, and the artifact's real identity is its dependency closure, not the signed directory.
 - [verbal-reinforcement-vs-gradient-rl](nodes/concepts/verbal-reinforcement-vs-gradient-rl.md) — the distinction between gradient RL (weights move) and verbal/in-context reinforcement (text moves) — and why eval-driven skill-rewriting is the latter.
@@ -343,6 +346,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [references-template-rendered-output](nodes/references/references-template-rendered-output.md) — what's verifiable about template-rendered output in production — Rasa (mechanism confirmed), Ikki (architecture confirmed, outcomes refuted), and why most 'structured output' systems don't qualify.
 - [references-tool-interface-reliability](nodes/references/references-tool-interface-reliability.md) — Verified sources on whether tool interface and schema design affect agent reliability: SWE-agent, Gorilla, ToolLLM, BFCL, τ-bench, tool docs, structured-output studies, and 2026 schema-bias work.
 - [references-weng-harness-2026-07](nodes/references/references-weng-harness-2026-07.md) — The 39 references of Weng's 'Harness Engineering for Self-Improvement' (2026-07-04): which the graph already cites, and abstracts verified 2026-12-19 for the ones it didn't.
+- [references-weng-lillog-agent-posts](nodes/references/references-weng-lillog-agent-posts.md) — Lilian Weng's Lil'Log posts relevant to building conversing agents (8 of 52), each with its agent-relevant takeaways and where it lands in the graph; read 2026-12-19.
 
 <!-- END GENERATED -->
 

@@ -13,6 +13,7 @@ related:
   - [[parametric-memory-and-editing]]
   - [[references-multi-turn-agent-eval]]
   - [[agent-note-taking]]
+  - [[references-weng-lillog-agent-posts]]
 status: living
 created: 2026-06-12
 ---

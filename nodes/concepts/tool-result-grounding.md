@@ -13,6 +13,7 @@ related:
   - [[mcp-tool-layer]]
   - [[mcp-vs-direct-api]]
   - [[tool-result-format]]
+  - [[hallucination-grounding-and-abstention]]
 status: living
 created: 2026-06-11
 ---

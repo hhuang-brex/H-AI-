@@ -24,6 +24,7 @@ related:
   - [[references-rsi-2026-11]]
   - [[offline-memory-consolidation]]
   - [[weng-harness-engineering]]
+  - [[reward-hacking-in-agents]]
 status: living
 created: 2026-10-18
 ---

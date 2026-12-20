@@ -7,6 +7,7 @@ related:
   - [[llm-evaluation]]
   - [[agent-eval-case-study]]
   - [[prompt-injection-and-isolation]]
+  - [[reward-hacking-in-agents]]
 status: living
 created: 2026-06-05
 summary: "red-team / safety / prompt injection."

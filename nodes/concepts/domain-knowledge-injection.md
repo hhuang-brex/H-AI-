@@ -12,6 +12,7 @@ related:
   - [[cost-aware-eval]]
   - [[operator-trust-injection]]
   - [[recency-bias-prompt-design]]
+  - [[hallucination-grounding-and-abstention]]
 status: living
 created: 2026-06-08
 summary: "RAG, prompt-stuffing, structured state, fine-tuning per knowledge type."

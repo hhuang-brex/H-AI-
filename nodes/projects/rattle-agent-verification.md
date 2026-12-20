@@ -16,6 +16,7 @@ related:
   - [[tool-use-design]]
   - [[agent-note-taking]]
   - [[adversarial-eval]]
+  - [[reward-hacking-in-agents]]
 status: snapshot
 created: 2026-12-18
 ---

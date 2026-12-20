@@ -14,6 +14,7 @@ related:
   - [[offline-prompt-optimization]]
   - [[agent-native-memory-framework]]
   - [[collaborative-agent-eval]]
+  - [[references-weng-lillog-agent-posts]]
 status: living
 created: 2026-06-18
 ---

@@ -7,6 +7,7 @@ related:
   - [[domain-knowledge-injection]]
   - [[scope-and-refusal]]
   - [[safety-rails-domain-specific]]
+  - [[hallucination-grounding-and-abstention]]
 status: living
 created: 2026-06-08
 summary: "anchoring claims in domain sources; refusal as the right answer."
@@ -58,6 +59,8 @@ Symptoms that the bot is bluffing:
 - **Hallucination canaries** — questions whose answers are *not* in the corpus; assert the bot doesn't fabricate.
 
 ## See also
+
+- [hallucination-grounding-and-abstention](hallucination-grounding-and-abstention.md) — atomic-claim checking, factored verification, and abstention evidence (Weng 2024).
 
 - [domain-knowledge-injection](domain-knowledge-injection.md) — how knowledge enters the prompt in the first place.
 - [scope-and-refusal](scope-and-refusal.md) — refusal as the correct grounded answer.

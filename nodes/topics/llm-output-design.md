@@ -17,6 +17,7 @@ related:
   - [[llm-observability]]
   - [[cot-as-forensic-artifact]]
   - [[system-one-decision-models]]
+  - [[hallucination-grounding-and-abstention]]
 status: living
 created: 2026-06-07
 summary: "how an LLM emits to the world; per-surface decisions."
@@ -26,6 +27,8 @@ summary: "how an LLM emits to the world; per-surface decisions."
 
 How an LLM emits to the world. Distinct from prompt design (what goes in) and from eval (what was true after the fact). The output side is where most production failures land — a malformed message reaches a customer; an ill-shaped tool call breaks a downstream service; a streaming token sequence corrupts a UI.
 
+
+How to keep answers grounded in tool results, verify them claim by claim, and abstain when the record is missing is [hallucination-grounding-and-abstention](../concepts/hallucination-grounding-and-abstention.md).
 ## Mental model
 
 A forced tool-call is to LLM output what a typed RPC is to a network call. You wouldn't let a microservice send arbitrary strings to a customer-facing endpoint without a schema; treat LLM outputs the same way — *per surface*.

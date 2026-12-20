@@ -19,13 +19,14 @@ related:
   - [[manus-context-engineering]]
   - [[references-weng-harness-2026-07]]
   - [[references-rsi-2026-10]]
+  - [[references-weng-lillog-agent-posts]]
 status: snapshot
 created: 2026-12-19
 ---
 
 # Weng: Harness Engineering for Self-Improvement
 
-**Source:** Lilian Weng, ["Harness Engineering for Self-Improvement"](https://lilianweng.github.io/posts/2026-07-04-harness/), Lil'Log, 2026-07-04; re-fetched 2026-12-19. 39 references, 35 on arXiv; their verification status is in [references-weng-harness-2026-07](../references/references-weng-harness-2026-07.md). Earlier passes used the post for its definition of a harness ([agent-harness](../topics/agent-harness.md)) and its optimization ladder ([self-improving-harness](../concepts/self-improving-harness.md)); this node covers the whole post.
+**Source:** Lilian Weng, ["Harness Engineering for Self-Improvement"](https://lilianweng.github.io/posts/2026-07-04-harness/), Lil'Log, 2026-07-04; re-fetched 2026-12-19. 39 references, 35 on arXiv. Their verification status is in [references-weng-harness-2026-07](../references/references-weng-harness-2026-07.md). Her other agent-relevant posts are summarized in [references-weng-lillog-agent-posts](../references/references-weng-lillog-agent-posts.md). Earlier passes used the post for its definition of a harness ([agent-harness](../topics/agent-harness.md)) and its optimization ladder ([self-improving-harness](../concepts/self-improving-harness.md)); this node covers the whole post.
 
 ## The framing
 

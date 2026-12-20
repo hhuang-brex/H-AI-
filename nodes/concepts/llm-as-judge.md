@@ -15,6 +15,7 @@ related:
   - [[system-one-decision-models]]
   - [[decision-model-deployment]]
   - [[uber-agent-skills-at-scale]]
+  - [[reward-hacking-in-agents]]
 status: living
 created: 2026-06-05
 summary: "calibration, bias, multi-vote, cascading."

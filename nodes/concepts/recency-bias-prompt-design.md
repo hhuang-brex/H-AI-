@@ -8,6 +8,7 @@ related:
   - [[conversation-memory]]
   - [[domain-knowledge-injection]]
   - [[layered-defense-pipeline]]
+  - [[references-weng-lillog-agent-posts]]
 status: living
 created: 2026-06-09
 summary: "placement matters; rules near the end and reinforcements near the injection point earn more weight."
