@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "node_count": 200,
-  "edge_count": 2028,
+  "edge_count": 2029,
   "nodes": [
     {
       "id": "action-authority",
@@ -3444,7 +3444,8 @@
         "memory-consolidation-and-forgetting",
         "references-ontology-llm-agents",
         "references-context-and-memory",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "virtual-knowledge-graph"
       ]
     },
     {
@@ -12116,6 +12117,11 @@
     {
       "from": "ontology-knowledge-memory-layering",
       "to": "semantic-context-layer",
+      "kind": "related"
+    },
+    {
+      "from": "ontology-knowledge-memory-layering",
+      "to": "virtual-knowledge-graph",
       "kind": "related"
     },
     {

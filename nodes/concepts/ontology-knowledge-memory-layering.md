@@ -17,6 +17,7 @@ related:
   - [[references-ontology-llm-agents]]
   - [[references-context-and-memory]]
   - [[semantic-context-layer]]
+  - [[virtual-knowledge-graph]]
 status: living
 created: 2026-07-13
 ---
@@ -64,6 +65,21 @@ The biology is inspiration, not mechanism — keep only the engineering content:
 - **"Working memory = context window" is loose** — the window is passive KV storage read via attention, with no rehearsal or executive control; enlarging it doesn't buy manipulation.
 - **MemGPT's tiering is an OS analogy** (main-context=RAM / external=disk, function-call paging), not neuroscience — load-bearing as a fast/slow organizing principle, decorative in detail.
 - **Generative Agents (Park et al., 2023)** — score = recency (exp decay 0.995) × importance (LLM 1–10) × relevance (cosine); reflection fires past an importance threshold. Notably it has **no KG and no episodic/semantic tables** — a flat time-stamped stream + reflections *is* two-tier memory. Proof the KG and the four-type taxonomy are **optional**.
+
+## In practice: does a knowledge graph need an ontology?
+
+Most graphs built by LLM extraction have no ontology. 2026 work says what that costs, and when adding one pays (abstracts fetched 2026-12-20; author-reported):
+
+| Choice | Evidence |
+|---|---|
+| **Schema-free extraction** gives "flat graphs: deduplicated entities and relations with no type hierarchy and no domain/range constraints." Frontier models still produce "relevant and document-faithful triples with limited hallucination" zero-shot. | [AutoOntic, 2611.15467](https://arxiv.org/abs/2611.15467); [2510.11297](https://arxiv.org/abs/2510.11297) |
+| **Induce the ontology afterward:** canonicalize types, build a hierarchy, mine domain/range. Over 90% of induced types aligned with reference classes; the organized graph reached 88% retrieval accuracy. | AutoOntic |
+| **Schema as a contract** for both building and querying: a closed-world field catalog limits schema discovery to attested fields, and the schema then routes retrieval. Beat retrieval-only baselines on four QA benchmarks. | [Executable Schema Contracts, 2606.05415](https://arxiv.org/abs/2606.05415) |
+| **Large ontologies don't fit in a prompt;** search-and-navigate the schema and validate types with SHACL. | [ANCHOR, 2606.01208](https://arxiv.org/abs/2606.01208), ACSAC 2026 |
+| **The ontology helps the query writer:** putting the full OWL ontology in context let a model write correct SPARQL zero-shot (89.9% on DBLP-QuAD 3.1; 98% vs a 86% baseline on SemOpenAlex). | [NLKGQ, 2609.14652](https://arxiv.org/abs/2609.14652) |
+| **Cross-system joins are where the graph earns its keep:** blocking cross-system tools cut recall from 1.00 to 0.31 on an 11-system manufacturing graph (author-built manifest). | [2608.24918](https://arxiv.org/abs/2608.24918) |
+
+**Rule of thumb:** start schema-free if you only need retrieval; add an ontology when you need consistent types for deduplication, constraint checks before writes, or a vocabulary an LLM can query against. Property graphs (Neo4j, Cypher) usually carry a lighter implicit schema; RDF/OWL makes it explicit and reasoner-checkable ([virtual-knowledge-graph](virtual-knowledge-graph.md), [semantic-context-layer](semantic-context-layer.md)).
 
 ## For a builder
 

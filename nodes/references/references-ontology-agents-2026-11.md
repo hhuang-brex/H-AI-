@@ -69,6 +69,10 @@ Sources for [semantic-context-layer](../concepts/semantic-context-layer.md). Thi
 
 - [Semantic Layer for Agentic AI using Ontology, Symbolic Reasoning, and Virtual Knowledge Graph](https://docs.aws.amazon.com/prescriptive-guidance/latest/semantic-layer-agentic-ai-ontology-reasoning-virtual-knowledge-graph/semantic-layer-agentic-ai-ontology-reasoning-virtual-knowledge-graph.html) — AWS Prescriptive Guidance, Simpson, Riggan, Schiros; published 2026-07-24; tradeoffs page dated "as of May 2026." Seven of its pages read. No measured results. Distilled in [virtual-knowledge-graph](../concepts/virtual-knowledge-graph.md).
 
+## Schema-free vs ontology-guided KGs (fetched 2026-12-20)
+
+For [ontology-knowledge-memory-layering](../concepts/ontology-knowledge-memory-layering.md): AutoOntic [2611.15467](https://arxiv.org/abs/2611.15467); D2A-HKG [2510.11297](https://arxiv.org/abs/2510.11297); Executable Schema Contracts [2606.05415](https://arxiv.org/abs/2606.05415); ANCHOR [2606.01208](https://arxiv.org/abs/2606.01208) (ACSAC 2026); NLKGQ [2609.14652](https://arxiv.org/abs/2609.14652); manufacturing digital thread [2608.24918](https://arxiv.org/abs/2608.24918). Excluded: [2609.31663](https://arxiv.org/abs/2609.31663), which arXiv has removed for a licensing issue.
+
 ## Read but not used
 
 - [2611.09282](https://arxiv.org/abs/2611.09282) — ontology-defined conversation strategy for job-interview practice, with fine-tuning. Relevant to conversation design but has no comparative number in the abstract.
