@@ -22,6 +22,7 @@ related:
   - [[references-rsi-2026-11]]
   - [[weng-harness-engineering]]
   - [[reward-hacking-in-agents]]
+  - [[references-rsi-2026-12]]
 status: living
 created: 2026-07-07
 ---

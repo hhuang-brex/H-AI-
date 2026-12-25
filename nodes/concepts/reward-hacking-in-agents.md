@@ -17,6 +17,7 @@ related:
   - [[harness-todo-tools]]
   - [[references-weng-lillog-agent-posts]]
   - [[llm-evaluation]]
+  - [[references-rsi-2026-12]]
 status: living
 created: 2026-12-19
 ---

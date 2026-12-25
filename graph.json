@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-24",
-  "node_count": 200,
-  "edge_count": 2029,
+  "node_count": 201,
+  "edge_count": 2040,
   "nodes": [
     {
       "id": "action-authority",
@@ -4008,7 +4008,8 @@
         "references-rsi-2026-11",
         "offline-memory-consolidation",
         "weng-harness-engineering",
-        "reward-hacking-in-agents"
+        "reward-hacking-in-agents",
+        "references-rsi-2026-12"
       ]
     },
     {
@@ -4639,7 +4640,35 @@
         "self-improving-harness",
         "eval-statistical-significance",
         "llm-as-judge",
-        "skill-lifecycle-and-drift"
+        "skill-lifecycle-and-drift",
+        "references-rsi-2026-12"
+      ]
+    },
+    {
+      "id": "references-rsi-2026-12",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-rsi-2026-12.md",
+      "title": "References \u2014 Recursive Self-Improvement, December 2026",
+      "summary": "RSI papers from 2026-10-31 to 12-20: most self-improvement gains don't compound, single evaluations mislead, edits break untargeted behavior, agents miss silent changes, and frontier models accept reckless risk.",
+      "tags": [
+        "recursive-self-improvement",
+        "harness-evolution",
+        "evaluation",
+        "safety",
+        "reading-list"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-24",
+      "clusters": [],
+      "related": [
+        "recursive-self-improvement",
+        "self-improving-harness",
+        "references-rsi-2026-11",
+        "reward-hacking-in-agents",
+        "weng-harness-engineering",
+        "skill-lifecycle-and-drift",
+        "eval-statistical-significance"
       ]
     },
     {
@@ -4925,7 +4954,8 @@
         "rattle-agent-verification",
         "harness-todo-tools",
         "references-weng-lillog-agent-posts",
-        "llm-evaluation"
+        "llm-evaluation",
+        "references-rsi-2026-12"
       ]
     },
     {
@@ -5113,7 +5143,8 @@
         "references-rsi-2026-10",
         "references-rsi-2026-11",
         "weng-harness-engineering",
-        "reward-hacking-in-agents"
+        "reward-hacking-in-agents",
+        "references-rsi-2026-12"
       ]
     },
     {
@@ -12971,6 +13002,11 @@
     },
     {
       "from": "recursive-self-improvement",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "recursive-self-improvement",
       "to": "reward-hacking-in-agents",
       "kind": "related"
     },
@@ -13856,12 +13892,52 @@
     },
     {
       "from": "references-rsi-2026-11",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-11",
       "to": "self-improving-harness",
       "kind": "related"
     },
     {
       "from": "references-rsi-2026-11",
       "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "eval-statistical-significance",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "references-rsi-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "reward-hacking-in-agents",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
+      "to": "weng-harness-engineering",
       "kind": "related"
     },
     {
@@ -14181,6 +14257,11 @@
     },
     {
       "from": "reward-hacking-in-agents",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "reward-hacking-in-agents",
       "to": "references-weng-lillog-agent-posts",
       "kind": "related"
     },
@@ -14422,6 +14503,11 @@
     {
       "from": "self-improving-harness",
       "to": "references-rsi-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "self-improving-harness",
+      "to": "references-rsi-2026-12",
       "kind": "related"
     },
     {

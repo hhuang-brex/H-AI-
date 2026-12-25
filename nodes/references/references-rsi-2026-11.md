@@ -11,6 +11,7 @@ related:
   - [[eval-statistical-significance]]
   - [[llm-as-judge]]
   - [[skill-lifecycle-and-drift]]
+  - [[references-rsi-2026-12]]
 status: living
 created: 2026-10-31
 ---

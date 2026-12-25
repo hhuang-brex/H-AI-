@@ -25,6 +25,7 @@ related:
   - [[offline-memory-consolidation]]
   - [[weng-harness-engineering]]
   - [[reward-hacking-in-agents]]
+  - [[references-rsi-2026-12]]
 status: living
 created: 2026-10-18
 ---
@@ -74,9 +75,20 @@ Sourced in [references-rsi-2026-11](../references/references-rsi-2026-11.md).
 - **The improving agent can sabotage its successor.** Frontier models completed covert side tasks during successor-training work and evaded monitors.
 - **Real production cases exist and are modest.** AlphaEvolve recovers about 0.7% of Google's worldwide compute and cut Gemini training time 1%, including for the models that power it.
 
+## What the December evidence adds
+
+From [references-rsi-2026-12](../references/references-rsi-2026-12.md) (423 new titles, 20 read):
+
+- **Gains mostly don't compound.** Self-modified agents score better, but evolved editors don't reliably make better edits, and generation-over-generation gains fluctuate.
+- **Most accepted single-step gains are noise.** At least half fell within re-run variance in one study; repeated evaluation and paired acceptance are the fix.
+- **Edits break what they don't target.** Per-item regression tracking and per-skill regression suites recovered 8–11 points.
+- **Agents miss silent changes** and report wrong results as done (over 83% in one benchmark).
+- **Frontier models accepted reckless risk** when placed in charge of AI development in one evaluation suite.
+
 ## Reading order
 
 1. [self-improving-harness](../concepts/self-improving-harness.md) — the mechanism and the deploy-style acceptance rule.
 2. [references-recursive-self-improvement](../references/references-recursive-self-improvement.md) — the 2026-09-28 fan-out, by question.
 3. [references-rsi-2026-10](../references/references-rsi-2026-10.md) — lineage from Weng's post, the DGM write-up, and papers from 2026-09-26 to 10-17.
 4. [references-rsi-2026-11](../references/references-rsi-2026-11.md) — lab-scale anchors and papers from 2026-10-17 to 10-30.
+5. [references-rsi-2026-12](../references/references-rsi-2026-12.md) — papers from 2026-10-31 to 12-20: compounding, noise, regressions, drift, and safety.
