@@ -60,6 +60,26 @@ For operations that take more than a few seconds:
 
 Without these, the bot looks frozen. Users retry. Retries cause race conditions in agentic systems.
 
+### Wording a single progress message
+
+When a channel allows only one progress message before the result (a common constraint for SMS and chat agents), choose the words by what the user has already seen:
+
+| Situation | Message | Why |
+|---|---|---|
+| **No typing indicator; first message** | "Working on it, I'll send the result here when it's done." | "Still working" implies an earlier message the user never got. The second clause tells them not to resend. |
+| **Typing indicator has been showing** | "This one takes a bit longer. I'll send the result here when it's done." | The dots already say "working"; the message must add what they can't: that this is slower than a normal reply. "Still on it" works here, since the dots were the earlier signal. |
+| **User asked "hello?" while waiting** | "Still working on it." | Now "still" answers their question directly. |
+
+Rules for the wording:
+
+- **Never invent a duration.** A wrong "about 30 seconds" costs more trust than none. Add "usually under a minute" only once measured run times back it.
+- **Name the task if it fits in a few words** ("Checking your receipts…").
+- **Send earlier if timing allows.** Around 3–5 seconds reassures before users start resending; at 20 seconds some already have.
+- **Keep the typing indicator alive until the result.** Many platforms expire it after a few seconds unless the typing event is re-sent; if it vanishes after the progress message, the user assumes the job stopped.
+- **End on an outcome:** the result, a failure, or what the agent needs. A progress message is never the last word.
+
+This is the graph's synthesis from a design discussion (2026-12-21), not a measured study; validate wording with your own users.
+
 ## Closing
 
 Most bots never close. They keep "Anything else?"-ing forever. Real conversations have endings:
