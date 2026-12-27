@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-26",
-  "node_count": 202,
-  "edge_count": 2055,
+  "node_count": 204,
+  "edge_count": 2079,
   "nodes": [
     {
       "id": "action-authority",
@@ -36,7 +36,8 @@
         "prompt-injection-and-isolation",
         "recursive-self-improvement",
         "assistant-agent-failure-modes",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "software-factory"
       ]
     },
     {
@@ -325,7 +326,8 @@
         "manus-context-engineering",
         "harness-steering-implementations",
         "harness-todo-tools",
-        "weng-harness-engineering"
+        "weng-harness-engineering",
+        "software-factory"
       ]
     },
     {
@@ -808,7 +810,8 @@
         "uber-agent-skills-at-scale",
         "mcp-tasks-long-running-tools",
         "assistant-agent-failure-modes",
-        "harness-steering-implementations"
+        "harness-steering-implementations",
+        "software-factory"
       ]
     },
     {
@@ -2361,7 +2364,8 @@
         "hard-surface-irrevocability",
         "assistant-agent-failure-modes",
         "assistant-delegation-design",
-        "harness-steering-implementations"
+        "harness-steering-implementations",
+        "software-factory"
       ]
     },
     {
@@ -3942,7 +3946,8 @@
         "tool-use-design",
         "agent-note-taking",
         "adversarial-eval",
-        "reward-hacking-in-agents"
+        "reward-hacking-in-agents",
+        "software-factory"
       ]
     },
     {
@@ -4703,7 +4708,31 @@
         "reward-hacking-in-agents",
         "weng-harness-engineering",
         "skill-lifecycle-and-drift",
-        "eval-statistical-significance"
+        "eval-statistical-significance",
+        "software-factory"
+      ]
+    },
+    {
+      "id": "references-software-factory-2026",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-software-factory-2026.md",
+      "title": "References: Software Factory, 2026",
+      "summary": "Verified 2026 papers on software factories and agent-authored pull requests: merge-readiness, review agents, merge-gate integrity, CI/CD authority, post-merge fixes, and factory design.",
+      "tags": [
+        "software-factory",
+        "coding-agents",
+        "code-review",
+        "ci-cd",
+        "reading-list"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-26",
+      "clusters": [],
+      "related": [
+        "software-factory",
+        "references-rsi-2026-12",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -4991,7 +5020,8 @@
         "references-weng-lillog-agent-posts",
         "llm-evaluation",
         "references-rsi-2026-12",
-        "references-agents-2026-12-late"
+        "references-agents-2026-12-late",
+        "software-factory"
       ]
     },
     {
@@ -5180,7 +5210,8 @@
         "references-rsi-2026-11",
         "weng-harness-engineering",
         "reward-hacking-in-agents",
-        "references-rsi-2026-12"
+        "references-rsi-2026-12",
+        "software-factory"
       ]
     },
     {
@@ -5553,6 +5584,44 @@
         "action-authority",
         "conversation-memory",
         "episode-boundary-detection"
+      ]
+    },
+    {
+      "id": "software-factory",
+      "type": "concept",
+      "kind": null,
+      "path": "nodes/concepts/software-factory.md",
+      "title": "Software Factory",
+      "summary": "Software factories: agents turn tickets, alerts, and failing tests into merged code with little human work. 2026 evidence on review agents, merge gates, what happens after merge, and where humans must stay in control.",
+      "tags": [
+        "software-factory",
+        "coding-agents",
+        "code-review",
+        "merge-gates",
+        "ci-cd",
+        "governance",
+        "autonomy"
+      ],
+      "status": "living",
+      "created": "2026-12-26",
+      "clusters": [
+        "agent-harness",
+        "human-in-the-loop-control"
+      ],
+      "related": [
+        "action-authority",
+        "confirm-before-act",
+        "background-agent-execution",
+        "reward-hacking-in-agents",
+        "rattle-agent-verification",
+        "self-improving-harness",
+        "harness-steering-implementations",
+        "agent-trajectory-eval",
+        "assistant-delegation-design",
+        "references-software-factory-2026",
+        "references-rsi-2026-12",
+        "agent-harness",
+        "human-in-the-loop-control"
       ]
     },
     {
@@ -6699,6 +6768,11 @@
     },
     {
       "from": "action-authority",
+      "to": "software-factory",
+      "kind": "related"
+    },
+    {
+      "from": "action-authority",
       "to": "tool-use-design",
       "kind": "related"
     },
@@ -7185,6 +7259,11 @@
     {
       "from": "agent-harness",
       "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "agent-harness",
+      "to": "software-factory",
       "kind": "related"
     },
     {
@@ -8075,6 +8154,11 @@
     {
       "from": "background-agent-execution",
       "to": "run-state-model",
+      "kind": "related"
+    },
+    {
+      "from": "background-agent-execution",
+      "to": "software-factory",
       "kind": "related"
     },
     {
@@ -10355,6 +10439,11 @@
     {
       "from": "human-in-the-loop-control",
       "to": "simulated-user-eval",
+      "kind": "related"
+    },
+    {
+      "from": "human-in-the-loop-control",
+      "to": "software-factory",
       "kind": "related"
     },
     {
@@ -12934,6 +13023,11 @@
     },
     {
       "from": "rattle-agent-verification",
+      "to": "software-factory",
+      "kind": "related"
+    },
+    {
+      "from": "rattle-agent-verification",
       "to": "tool-result-grounding",
       "kind": "related"
     },
@@ -14039,7 +14133,27 @@
     },
     {
       "from": "references-rsi-2026-12",
+      "to": "software-factory",
+      "kind": "related"
+    },
+    {
+      "from": "references-rsi-2026-12",
       "to": "weng-harness-engineering",
+      "kind": "related"
+    },
+    {
+      "from": "references-software-factory-2026",
+      "to": "references-agents-2026-12-late",
+      "kind": "related"
+    },
+    {
+      "from": "references-software-factory-2026",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "references-software-factory-2026",
+      "to": "software-factory",
       "kind": "related"
     },
     {
@@ -14379,6 +14493,11 @@
     },
     {
       "from": "reward-hacking-in-agents",
+      "to": "software-factory",
+      "kind": "related"
+    },
+    {
+      "from": "reward-hacking-in-agents",
       "to": "verbal-self-correction",
       "kind": "related"
     },
@@ -14625,6 +14744,11 @@
     {
       "from": "self-improving-harness",
       "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "self-improving-harness",
+      "to": "software-factory",
       "kind": "related"
     },
     {
@@ -15250,6 +15374,71 @@
     {
       "from": "sms-state-machine",
       "to": "sms-multi-thread-chatbot",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "agent-harness",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "agent-trajectory-eval",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "harness-steering-implementations",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "human-in-the-loop-control",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "rattle-agent-verification",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "references-software-factory-2026",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "reward-hacking-in-agents",
+      "kind": "related"
+    },
+    {
+      "from": "software-factory",
+      "to": "self-improving-harness",
       "kind": "related"
     },
     {

@@ -17,6 +17,7 @@ related:
   - [[agent-note-taking]]
   - [[adversarial-eval]]
   - [[reward-hacking-in-agents]]
+  - [[software-factory]]
 status: snapshot
 created: 2026-12-18
 ---

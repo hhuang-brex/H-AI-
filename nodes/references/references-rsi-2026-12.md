@@ -11,6 +11,7 @@ related:
   - [[weng-harness-engineering]]
   - [[skill-lifecycle-and-drift]]
   - [[eval-statistical-significance]]
+  - [[software-factory]]
 status: snapshot
 created: 2026-12-24
 ---

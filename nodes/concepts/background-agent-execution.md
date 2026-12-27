@@ -20,6 +20,7 @@ related:
   - [[mcp-tasks-long-running-tools]]
   - [[assistant-agent-failure-modes]]
   - [[harness-steering-implementations]]
+  - [[software-factory]]
 status: living
 created: 2026-07-12
 ---

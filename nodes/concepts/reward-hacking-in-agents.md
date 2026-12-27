@@ -19,6 +19,7 @@ related:
   - [[llm-evaluation]]
   - [[references-rsi-2026-12]]
   - [[references-agents-2026-12-late]]
+  - [[software-factory]]
 status: living
 created: 2026-12-19
 ---

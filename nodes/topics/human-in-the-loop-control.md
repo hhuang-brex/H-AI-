@@ -17,6 +17,7 @@ related:
   - [[assistant-agent-failure-modes]]
   - [[assistant-delegation-design]]
   - [[harness-steering-implementations]]
+  - [[software-factory]]
 status: living
 created: 2026-06-11
 ---

@@ -23,6 +23,7 @@ related:
   - [[weng-harness-engineering]]
   - [[reward-hacking-in-agents]]
   - [[references-rsi-2026-12]]
+  - [[software-factory]]
 status: living
 created: 2026-07-07
 ---
