@@ -15,6 +15,7 @@ related:
   - [[references-multi-turn-agent-eval]]
   - [[system-one-decision-models]]
   - [[compaction-eval]]
+  - [[references-agents-2026-12-late]]
 status: living
 created: 2026-06-05
 summary: "multi-turn, tool sequences, end-state."

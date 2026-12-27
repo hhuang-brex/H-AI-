@@ -11,6 +11,7 @@ related:
   - [[references-task-agent-design]]
   - [[assistant-delegation-design]]
   - [[offline-memory-consolidation]]
+  - [[references-agents-2026-12-late]]
 status: snapshot
 created: 2026-11-29
 ---

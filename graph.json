@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24",
-  "node_count": 201,
-  "edge_count": 2040,
+  "generated": "2026-12-26",
+  "node_count": 202,
+  "edge_count": 2055,
   "nodes": [
     {
       "id": "action-authority",
@@ -548,7 +548,8 @@
         "skill-injection-decision",
         "references-multi-turn-agent-eval",
         "system-one-decision-models",
-        "compaction-eval"
+        "compaction-eval",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -666,7 +667,8 @@
         "task-agent-pattern",
         "human-in-the-loop-control",
         "references-assistant-agents-2026-11",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -708,7 +710,8 @@
         "prompt-injection-and-isolation",
         "task-agent-pattern",
         "references-assistant-agents-2026-11",
-        "offline-memory-consolidation"
+        "offline-memory-consolidation",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -1095,7 +1098,8 @@
         "system-one-decision-models",
         "decision-model-deployment",
         "assistant-agent-failure-modes",
-        "assistant-delegation-design"
+        "assistant-delegation-design",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -4076,6 +4080,36 @@
       ]
     },
     {
+      "id": "references-agents-2026-12-late",
+      "type": "reference",
+      "kind": null,
+      "path": "nodes/references/references-agents-2026-12-late.md",
+      "title": "References \u2014 Agents, Late December 2026",
+      "summary": "Late-December 2026 sources for agent builders: a 13-model misbehavior study, LangChain's persistent-agent and production patterns, a trajectory-eval model, OpenAI's EIM-1 incident report, and key arXiv papers.",
+      "tags": [
+        "news",
+        "misbehavior",
+        "persistent-agents",
+        "trajectory-eval",
+        "oversight",
+        "tripwires",
+        "reading-list"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-26",
+      "clusters": [],
+      "related": [
+        "reward-hacking-in-agents",
+        "assistant-delegation-design",
+        "assistant-agent-failure-modes",
+        "agent-trajectory-eval",
+        "confirm-before-act",
+        "offline-memory-consolidation",
+        "turn-taking-and-proactivity",
+        "references-assistant-agents-2026-11"
+      ]
+    },
+    {
       "id": "references-assistant-agents-2026-11",
       "type": "reference",
       "kind": null,
@@ -4101,7 +4135,8 @@
         "conversation-memory",
         "references-task-agent-design",
         "assistant-delegation-design",
-        "offline-memory-consolidation"
+        "offline-memory-consolidation",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -4955,7 +4990,8 @@
         "harness-todo-tools",
         "references-weng-lillog-agent-posts",
         "llm-evaluation",
-        "references-rsi-2026-12"
+        "references-rsi-2026-12",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -6203,7 +6239,8 @@
         "intent-and-disambiguation",
         "turn-outcome-signal",
         "episode-boundary-detection",
-        "assistant-agent-failure-modes"
+        "assistant-agent-failure-modes",
+        "references-agents-2026-12-late"
       ]
     },
     {
@@ -7577,6 +7614,11 @@
     },
     {
       "from": "agent-trajectory-eval",
+      "to": "references-agents-2026-12-late",
+      "kind": "related"
+    },
+    {
+      "from": "agent-trajectory-eval",
       "to": "references-multi-turn-agent-eval",
       "kind": "related"
     },
@@ -7807,6 +7849,11 @@
     },
     {
       "from": "assistant-agent-failure-modes",
+      "to": "references-agents-2026-12-late",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-agent-failure-modes",
       "to": "references-assistant-agents-2026-11",
       "kind": "related"
     },
@@ -7893,6 +7940,11 @@
     {
       "from": "assistant-delegation-design",
       "to": "prompt-injection-and-isolation",
+      "kind": "related"
+    },
+    {
+      "from": "assistant-delegation-design",
+      "to": "references-agents-2026-12-late",
       "kind": "related"
     },
     {
@@ -8423,6 +8475,11 @@
     {
       "from": "confirm-before-act",
       "to": "human-in-the-loop-control",
+      "kind": "related"
+    },
+    {
+      "from": "confirm-before-act",
+      "to": "references-agents-2026-12-late",
       "kind": "related"
     },
     {
@@ -13131,6 +13188,46 @@
       "kind": "related"
     },
     {
+      "from": "references-agents-2026-12-late",
+      "to": "agent-trajectory-eval",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "assistant-agent-failure-modes",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "assistant-delegation-design",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "confirm-before-act",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "references-assistant-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "reward-hacking-in-agents",
+      "kind": "related"
+    },
+    {
+      "from": "references-agents-2026-12-late",
+      "to": "turn-taking-and-proactivity",
+      "kind": "related"
+    },
+    {
       "from": "references-assistant-agents-2026-11",
       "to": "assistant-agent-failure-modes",
       "kind": "related"
@@ -13153,6 +13250,11 @@
     {
       "from": "references-assistant-agents-2026-11",
       "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "references-assistant-agents-2026-11",
+      "to": "references-agents-2026-12-late",
       "kind": "related"
     },
     {
@@ -14253,6 +14355,11 @@
     {
       "from": "reward-hacking-in-agents",
       "to": "recursive-self-improvement",
+      "kind": "related"
+    },
+    {
+      "from": "reward-hacking-in-agents",
+      "to": "references-agents-2026-12-late",
       "kind": "related"
     },
     {
@@ -16233,6 +16340,11 @@
     {
       "from": "turn-taking-and-proactivity",
       "to": "intent-and-disambiguation",
+      "kind": "related"
+    },
+    {
+      "from": "turn-taking-and-proactivity",
+      "to": "references-agents-2026-12-late",
       "kind": "related"
     },
     {

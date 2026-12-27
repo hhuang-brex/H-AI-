@@ -16,6 +16,7 @@ related:
   - [[decision-model-deployment]]
   - [[assistant-agent-failure-modes]]
   - [[assistant-delegation-design]]
+  - [[references-agents-2026-12-late]]
 status: living
 created: 2026-06-11
 ---

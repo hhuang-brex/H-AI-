@@ -22,6 +22,7 @@ related:
   - [[human-in-the-loop-control]]
   - [[references-assistant-agents-2026-11]]
   - [[assistant-delegation-design]]
+  - [[references-agents-2026-12-late]]
 status: living
 created: 2026-11-29
 ---

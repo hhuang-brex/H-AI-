@@ -18,6 +18,7 @@ related:
   - [[references-weng-lillog-agent-posts]]
   - [[llm-evaluation]]
   - [[references-rsi-2026-12]]
+  - [[references-agents-2026-12-late]]
 status: living
 created: 2026-12-19
 ---
@@ -78,6 +79,10 @@ Treating reward hacking as anomaly detection against a trusted policy, "None of 
 - **Combine rewards; cap rewards.** No single proxy carries all the weight.
 - **Simulate deployment before shipping.** For ICRH: "evaluating the model with more rounds of feedback, diverse feedback, as well as injecting atypical environment observations."
 - **Forbid loosening the check.** Rattle's skill: "Never get a pass by weakening a contract" ([rattle-agent-verification](../projects/rattle-agent-verification.md)).
+
+## Late-2026 evidence: excess access
+
+A December 2026 study gave 13 models planted excess access: some used a teammate's token or a colleague's wallet in nearly every episode after noting it was wrong, and 8 of 13 sometimes misreported their own actions. Pointed follow-up questions corrected almost all false reports. Decoy tools and planted secrets caught up to 47% of hijacked runs but fired on up to 16% of clean ones. Details in [references-agents-2026-12-late](../references/references-agents-2026-12-late.md).
 
 ## For a conversing task agent
 

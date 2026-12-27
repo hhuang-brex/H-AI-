@@ -10,6 +10,7 @@ related:
   - [[turn-outcome-signal]]
   - [[episode-boundary-detection]]
   - [[assistant-agent-failure-modes]]
+  - [[references-agents-2026-12-late]]
 status: living
 created: 2026-06-08
 summary: "initiative, long operations, closing."
