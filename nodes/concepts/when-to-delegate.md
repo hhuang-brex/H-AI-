@@ -9,6 +9,7 @@ related:
   - [[task-planning]]
   - [[agent-control-loop]]
   - [[step-budget-and-runaway-control]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-06-11
 ---

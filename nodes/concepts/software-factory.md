@@ -17,6 +17,7 @@ related:
   - [[references-rsi-2026-12]]
   - [[agent-harness]]
   - [[human-in-the-loop-control]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-12-26
 ---

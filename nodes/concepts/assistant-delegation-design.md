@@ -22,6 +22,7 @@ related:
   - [[references-assistant-agents-2026-11]]
   - [[offline-memory-consolidation]]
   - [[references-agents-2026-12-late]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-11-29
 ---

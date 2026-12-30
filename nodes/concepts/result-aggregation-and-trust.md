@@ -9,6 +9,7 @@ related:
   - [[adversarial-eval]]
   - [[llm-as-judge]]
   - [[grounding-and-citation]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-06-11
 ---

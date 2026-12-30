@@ -18,6 +18,7 @@ related:
   - [[assistant-delegation-design]]
   - [[harness-steering-implementations]]
   - [[software-factory]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-06-11
 ---

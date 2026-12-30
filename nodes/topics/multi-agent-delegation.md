@@ -15,6 +15,7 @@ related:
   - [[escalation-handoff]]
   - [[engine-vs-conversation-routing]]
   - [[background-agent-execution]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-06-11
 ---
@@ -38,6 +39,7 @@ One agent can spawn others to do scoped pieces of a task — a researcher fans o
 | Should this be one agent or many? | Needless cost/latency, or a single overloaded context | [when-to-delegate](../concepts/when-to-delegate.md) |
 | What context does each sub-agent get? | Leaked state, bloated children, cross-contamination | [subagent-context-isolation](../concepts/subagent-context-isolation.md) |
 | How do you combine and trust their outputs? | A confident-but-wrong child poisons the result | [result-aggregation-and-trust](../concepts/result-aggregation-and-trust.md) |
+| How does a human direct many agents without managing each? | Babysitting sessions; decisions buried in transcripts | [coordinator-agent](../concepts/coordinator-agent.md) |
 
 ## The governing principle: delegate for isolation, not for verbs
 

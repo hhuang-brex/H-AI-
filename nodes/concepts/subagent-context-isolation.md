@@ -13,6 +13,7 @@ related:
   - [[agent-skills-progressive-disclosure]]
   - [[manus-context-engineering]]
   - [[anthropic-context-engineering-guide]]
+  - [[coordinator-agent]]
 status: living
 created: 2026-06-11
 ---
