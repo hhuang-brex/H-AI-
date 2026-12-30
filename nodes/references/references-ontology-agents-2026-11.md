@@ -11,6 +11,7 @@ related:
   - [[memory-graph-topology]]
   - [[open-knowledge-format]]
   - [[virtual-knowledge-graph]]
+  - [[anthropic-kg-cookbook]]
 status: snapshot
 created: 2026-11-25
 ---

@@ -16,6 +16,7 @@ related:
   - [[memory-graph-topology]]
   - [[references-ontology-llm-agents]]
   - [[semantic-context-layer]]
+  - [[anthropic-kg-cookbook]]
 status: living
 created: 2026-07-14
 ---
@@ -64,6 +65,8 @@ Eight stages. Stage order matters — **content-derived IDs (6) only work after 
 - **5 · Invalidate, never delete.** Two clocks per edge — valid-time (world truth) and transaction-time (when the system learned/retracted). Superseding closes the old edge and writes a new one; the old row physically remains, making Stage 3/4 mistakes recoverable. *Two-clock model owned by [bitemporal-fact-invalidation-memory](bitemporal-fact-invalidation-memory.md).* **Enforce the "currently valid" filter in a query LAYER**, not by developer discipline — a forgotten temporal filter silently returns retracted facts. And "never delete" collides with **GDPR erasure / PII retention** — build a real hard-delete or crypto-shred escape hatch.
 - **6 · Idempotent commit (content-derived IDs).** Node ID = `hash(entity_type + normalized canonical key)`; edge ID = `hash(subject_id, predicate, object_id, + valid-time discriminator)`; write via upsert (Cypher `MERGE` / SQL `ON CONFLICT DO UPDATE`) so retries/replays converge. **Hash the stable surrogate/canonical key, NOT the display name** — a renamed/corrected field would change the hash and mint a new node that orphans all inbound edges. Changing the hash recipe re-keys the whole store.
 - **7 · Provenance + trust.** PROV-O per fact (`wasDerivedFrom` → Stage-0 chunk, `generatedAtTime`, an Activity node for model-id+prompt-version+run-id). Add a **non-PROV trust layer** because the write path reads an *untrusted* channel: a `source_trust` tier (user-stated vs agent-inferred vs third-party) + the ordinal confidence, so retrieval/conflict-resolution can prefer high-trust facts. Model provenance as its own nodes (RDF-star / named graphs over classic reification) so it survives invalidation; start with flat provenance columns, reify only when audit/interop demands it.
+
+A minimal runnable version of stages 1, 3, and a gold-set scorer, with what it omits from this write path, is [anthropic-kg-cookbook](../projects/anthropic-kg-cookbook.md).
 
 ## Pitfalls
 

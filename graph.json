@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
-  "node_count": 206,
-  "edge_count": 2115,
+  "generated": "2026-12-30",
+  "node_count": 207,
+  "edge_count": 2129,
   "nodes": [
     {
       "id": "action-authority",
@@ -630,6 +630,37 @@
       ]
     },
     {
+      "id": "anthropic-kg-cookbook",
+      "type": "project",
+      "kind": "worked-example",
+      "path": "nodes/projects/anthropic-kg-cookbook.md",
+      "title": "Anthropic's Knowledge-Graph Cookbook",
+      "summary": "Anthropic's knowledge-graph cookbook (2026): extract typed entities and triples with structured outputs, resolve aliases with Claude, summarize hubs, query subgraphs, and score against gold. What it shows, and what its own outputs reveal.",
+      "tags": [
+        "knowledge-graph",
+        "entity-resolution",
+        "extraction",
+        "structured-output",
+        "evaluation",
+        "cookbook"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-30",
+      "clusters": [],
+      "related": [
+        "building-ontology-backed-memory",
+        "ontology-knowledge-memory-layering",
+        "semantic-context-layer",
+        "memory-graph-topology",
+        "forced-tool-call-output",
+        "tool-interface-reliability-evidence",
+        "eval-dataset-quality",
+        "virtual-knowledge-graph",
+        "hallucination-grounding-and-abstention",
+        "references-ontology-agents-2026-11"
+      ]
+    },
+    {
       "id": "assistant-agent-failure-modes",
       "type": "concept",
       "kind": null,
@@ -913,7 +944,8 @@
         "agent-native-memory-framework",
         "memory-graph-topology",
         "references-ontology-llm-agents",
-        "semantic-context-layer"
+        "semantic-context-layer",
+        "anthropic-kg-cookbook"
       ]
     },
     {
@@ -3529,7 +3561,8 @@
         "references-ontology-llm-agents",
         "references-context-and-memory",
         "semantic-context-layer",
-        "virtual-knowledge-graph"
+        "virtual-knowledge-graph",
+        "anthropic-kg-cookbook"
       ]
     },
     {
@@ -4571,7 +4604,8 @@
         "building-ontology-backed-memory",
         "memory-graph-topology",
         "open-knowledge-format",
-        "virtual-knowledge-graph"
+        "virtual-knowledge-graph",
+        "anthropic-kg-cookbook"
       ]
     },
     {
@@ -5335,7 +5369,8 @@
         "context-engineering",
         "task-agent-pattern",
         "open-knowledge-format",
-        "virtual-knowledge-graph"
+        "virtual-knowledge-graph",
+        "anthropic-kg-cookbook"
       ]
     },
     {
@@ -7950,6 +7985,56 @@
       "kind": "related"
     },
     {
+      "from": "anthropic-kg-cookbook",
+      "to": "building-ontology-backed-memory",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "eval-dataset-quality",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "forced-tool-call-output",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "hallucination-grounding-and-abstention",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "memory-graph-topology",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "ontology-knowledge-memory-layering",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "references-ontology-agents-2026-11",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "semantic-context-layer",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "tool-interface-reliability-evidence",
+      "kind": "related"
+    },
+    {
+      "from": "anthropic-kg-cookbook",
+      "to": "virtual-knowledge-graph",
+      "kind": "related"
+    },
+    {
       "from": "assistant-agent-failure-modes",
       "to": "action-authority",
       "kind": "related"
@@ -8367,6 +8452,11 @@
     {
       "from": "building-ontology-backed-memory",
       "to": "agent-native-memory-framework",
+      "kind": "related"
+    },
+    {
+      "from": "building-ontology-backed-memory",
+      "to": "anthropic-kg-cookbook",
       "kind": "related"
     },
     {
@@ -12471,6 +12561,11 @@
     },
     {
       "from": "ontology-knowledge-memory-layering",
+      "to": "anthropic-kg-cookbook",
+      "kind": "related"
+    },
+    {
+      "from": "ontology-knowledge-memory-layering",
       "to": "bitemporal-fact-invalidation-memory",
       "kind": "related"
     },
@@ -14026,6 +14121,11 @@
     },
     {
       "from": "references-ontology-agents-2026-11",
+      "to": "anthropic-kg-cookbook",
+      "kind": "related"
+    },
+    {
+      "from": "references-ontology-agents-2026-11",
       "to": "building-ontology-backed-memory",
       "kind": "related"
     },
@@ -15002,6 +15102,11 @@
     {
       "from": "semantic-context-layer",
       "to": "action-authority",
+      "kind": "related"
+    },
+    {
+      "from": "semantic-context-layer",
+      "to": "anthropic-kg-cookbook",
       "kind": "related"
     },
     {

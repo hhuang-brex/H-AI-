@@ -18,6 +18,7 @@ related:
   - [[references-context-and-memory]]
   - [[semantic-context-layer]]
   - [[virtual-knowledge-graph]]
+  - [[anthropic-kg-cookbook]]
 status: living
 created: 2026-07-13
 ---

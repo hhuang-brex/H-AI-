@@ -314,6 +314,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [weng-harness-engineering](nodes/projects/weng-harness-engineering.md) — Lilian Weng's 'Harness Engineering for Self-Improvement' (2026-07-04) distilled: three harness patterns, the optimization ladder from prompts to optimizer code, the methods at each rung, and seven open challenges.
 
 **Worked examples**
+- [anthropic-kg-cookbook](nodes/projects/anthropic-kg-cookbook.md) — Anthropic's knowledge-graph cookbook (2026): extract typed entities and triples with structured outputs, resolve aliases with Claude, summarize hubs, query subgraphs, and score against gold. What it shows, and what its own outputs reveal.
 - [brainmaxxing-skill-refinement](nodes/projects/brainmaxxing-skill-refinement.md) — poteto's Plan 119 for brainmaxxing: why it rejected GEPA for a small in-skill hill-climbing loop (5 runs, binary evals, separate grader, one mutation, human-approved promotion), and a curator gate for memory edits.
 - [worked-example-anthropic-thinking](nodes/projects/worked-example-anthropic-thinking.md) — Python code: capturing reasoning, signature continuity, forced-tool-call constraint, hidden billing.
 - [worked-example-chatting-task-agent](nodes/projects/worked-example-chatting-task-agent.md) — annotated code for one end-to-end chatting task agent — control loop, tools, planning, context, HITL, execution safety, persistence — threading the agent concept cluster into a single runnable shape.

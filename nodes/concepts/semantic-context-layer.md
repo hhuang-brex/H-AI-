@@ -25,6 +25,7 @@ related:
   - [[task-agent-pattern]]
   - [[open-knowledge-format]]
   - [[virtual-knowledge-graph]]
+  - [[anthropic-kg-cookbook]]
 status: living
 created: 2026-11-25
 ---
