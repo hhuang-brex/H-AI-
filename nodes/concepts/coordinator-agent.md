@@ -17,6 +17,7 @@ related:
   - [[multi-agent-delegation]]
   - [[human-in-the-loop-control]]
   - [[references-software-factory-2026]]
+  - [[brainmaxxing-skill-refinement]]
 status: living
 created: 2026-12-29
 ---

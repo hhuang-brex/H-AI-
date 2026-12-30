@@ -13,6 +13,7 @@ related:
   - [[self-improving-harness]]
   - [[worked-example-skillsv-valuation]]
   - [[references-prompt-optimization]]
+  - [[brainmaxxing-skill-refinement]]
 status: snapshot
 created: 2026-08-30
 ---

@@ -19,6 +19,7 @@ related:
   - [[references-recursive-self-improvement]]
   - [[recursive-self-improvement]]
   - [[uber-agent-skills-at-scale]]
+  - [[brainmaxxing-skill-refinement]]
 status: living
 created: 2026-09-11
 ---

@@ -18,6 +18,7 @@ related:
   - [[recursive-self-improvement]]
   - [[references-assistant-agents-2026-11]]
   - [[agent-note-taking]]
+  - [[brainmaxxing-skill-refinement]]
 status: living
 created: 2026-11-29
 ---

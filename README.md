@@ -314,6 +314,7 @@ Frontmatter `related:` is the machine-readable edge list (uses `[[id]]` form). B
 - [weng-harness-engineering](nodes/projects/weng-harness-engineering.md) — Lilian Weng's 'Harness Engineering for Self-Improvement' (2026-07-04) distilled: three harness patterns, the optimization ladder from prompts to optimizer code, the methods at each rung, and seven open challenges.
 
 **Worked examples**
+- [brainmaxxing-skill-refinement](nodes/projects/brainmaxxing-skill-refinement.md) — poteto's Plan 119 for brainmaxxing: why it rejected GEPA for a small in-skill hill-climbing loop (5 runs, binary evals, separate grader, one mutation, human-approved promotion), and a curator gate for memory edits.
 - [worked-example-anthropic-thinking](nodes/projects/worked-example-anthropic-thinking.md) — Python code: capturing reasoning, signature continuity, forced-tool-call constraint, hidden billing.
 - [worked-example-chatting-task-agent](nodes/projects/worked-example-chatting-task-agent.md) — annotated code for one end-to-end chatting task agent — control loop, tools, planning, context, HITL, execution safety, persistence — threading the agent concept cluster into a single runnable shape.
 - [worked-example-gepa-mechanism](nodes/projects/worked-example-gepa-mechanism.md) — GEPA read at source: the genetic loop, the feedback function's two trace types, Pareto illumination as the load-bearing component, where the rollout budget actually goes, and the results the abstract leaves out.

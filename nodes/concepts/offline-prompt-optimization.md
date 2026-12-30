@@ -19,6 +19,7 @@ related:
   - [[eval-statistical-significance]]
   - [[references-prompt-optimization]]
   - [[recursive-self-improvement]]
+  - [[brainmaxxing-skill-refinement]]
 status: living
 created: 2026-06-15
 summary: "improve an agent skill by searching prompt space offline, scored end-to-end by the real agent — not hand-tuning."
@@ -67,6 +68,8 @@ What to do with it: **run the naive single-lineage loop as your baseline before 
 Optimization is only as good as the metric. Weight a **deterministic programmatic check** (right tool, right args, right final state) highest; use [llm-as-judge](llm-as-judge.md) for the rest; keep humans *out* of the loop but use them to calibrate the judge and spot-check the winner. Score against a **held-out test set** the optimizer never sees, behind a **regression gate** (must beat baseline *and* break zero critical cases). See [agent-eval-improvement-tiers](../projects/agent-eval-improvement-tiers.md).
 
 **Make the metric return text, not just a number.** GEPA's metric returns a score *and* a textual feedback string — "Actionable Side Information," framed as the text analogue of a gradient. Richer feedback is *why* GEPA needs ~100–500 rollouts vs RL's 5k–25k+. So have your programmatic + judge layer emit *why* it failed ("skipped the confirmation step"), not just a scalar — that text is the optimization signal.
+
+A worked case of rejecting GEPA for a 5-run, one-mutation hill climb because each eval is a full agent run is [brainmaxxing-skill-refinement](../projects/brainmaxxing-skill-refinement.md).
 
 ## Pitfalls
 

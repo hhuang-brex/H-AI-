@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-29",
-  "node_count": 205,
-  "edge_count": 2099,
+  "node_count": 206,
+  "edge_count": 2115,
   "nodes": [
     {
       "id": "action-authority",
@@ -847,6 +847,38 @@
       ]
     },
     {
+      "id": "brainmaxxing-skill-refinement",
+      "type": "project",
+      "kind": "worked-example",
+      "path": "nodes/projects/brainmaxxing-skill-refinement.md",
+      "title": "brainmaxxing: Skill Refinement Without GEPA",
+      "summary": "poteto's Plan 119 for brainmaxxing: why it rejected GEPA for a small in-skill hill-climbing loop (5 runs, binary evals, separate grader, one mutation, human-approved promotion), and a curator gate for memory edits.",
+      "tags": [
+        "skill-refinement",
+        "prompt-optimization",
+        "gepa",
+        "self-improvement",
+        "memory",
+        "curator",
+        "design-decision"
+      ],
+      "status": "snapshot",
+      "created": "2026-12-29",
+      "clusters": [],
+      "related": [
+        "worked-example-gepa-mechanism",
+        "offline-prompt-optimization",
+        "skill-lifecycle-and-drift",
+        "skill-text-authoring",
+        "self-improving-harness",
+        "offline-memory-consolidation",
+        "reward-hacking-in-agents",
+        "llm-as-judge",
+        "coordinator-agent",
+        "references-rsi-2026-12"
+      ]
+    },
+    {
       "id": "building-ontology-backed-memory",
       "type": "concept",
       "kind": null,
@@ -1361,7 +1393,8 @@
         "mcp-tasks-long-running-tools",
         "multi-agent-delegation",
         "human-in-the-loop-control",
-        "references-software-factory-2026"
+        "references-software-factory-2026",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -3352,7 +3385,8 @@
         "context-compaction",
         "recursive-self-improvement",
         "references-assistant-agents-2026-11",
-        "agent-note-taking"
+        "agent-note-taking",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -3392,7 +3426,8 @@
         "worked-example-gepa-mechanism",
         "eval-statistical-significance",
         "references-prompt-optimization",
-        "recursive-self-improvement"
+        "recursive-self-improvement",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -5253,7 +5288,8 @@
         "weng-harness-engineering",
         "reward-hacking-in-agents",
         "references-rsi-2026-12",
-        "software-factory"
+        "software-factory",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -5410,7 +5446,8 @@
         "references-agent-skill-authoring",
         "references-recursive-self-improvement",
         "recursive-self-improvement",
-        "uber-agent-skills-at-scale"
+        "uber-agent-skills-at-scale",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -6702,7 +6739,8 @@
         "eval-statistical-significance",
         "self-improving-harness",
         "worked-example-skillsv-valuation",
-        "references-prompt-optimization"
+        "references-prompt-optimization",
+        "brainmaxxing-skill-refinement"
       ]
     },
     {
@@ -8272,6 +8310,56 @@
       "kind": "related"
     },
     {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "coordinator-agent",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "llm-as-judge",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "offline-memory-consolidation",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "offline-prompt-optimization",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "references-rsi-2026-12",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "reward-hacking-in-agents",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "self-improving-harness",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "skill-lifecycle-and-drift",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "skill-text-authoring",
+      "kind": "related"
+    },
+    {
+      "from": "brainmaxxing-skill-refinement",
+      "to": "worked-example-gepa-mechanism",
+      "kind": "related"
+    },
+    {
       "from": "building-ontology-backed-memory",
       "to": "agent-memory",
       "kind": "related"
@@ -9044,6 +9132,11 @@
     {
       "from": "coordinator-agent",
       "to": "background-agent-execution",
+      "kind": "related"
+    },
+    {
+      "from": "coordinator-agent",
+      "to": "brainmaxxing-skill-refinement",
       "kind": "related"
     },
     {
@@ -12148,6 +12241,11 @@
     },
     {
       "from": "offline-memory-consolidation",
+      "to": "brainmaxxing-skill-refinement",
+      "kind": "related"
+    },
+    {
+      "from": "offline-memory-consolidation",
       "to": "context-compaction",
       "kind": "related"
     },
@@ -12199,6 +12297,11 @@
     {
       "from": "offline-prompt-optimization",
       "to": "agentic-context-engineering-ace",
+      "kind": "related"
+    },
+    {
+      "from": "offline-prompt-optimization",
+      "to": "brainmaxxing-skill-refinement",
       "kind": "related"
     },
     {
@@ -14813,6 +14916,11 @@
     },
     {
       "from": "self-improving-harness",
+      "to": "brainmaxxing-skill-refinement",
+      "kind": "related"
+    },
+    {
+      "from": "self-improving-harness",
       "to": "eval-statistical-significance",
       "kind": "related"
     },
@@ -15129,6 +15237,11 @@
     {
       "from": "skill-lifecycle-and-drift",
       "to": "bitemporal-fact-invalidation-memory",
+      "kind": "related"
+    },
+    {
+      "from": "skill-lifecycle-and-drift",
+      "to": "brainmaxxing-skill-refinement",
       "kind": "related"
     },
     {
@@ -17149,6 +17262,11 @@
     {
       "from": "worked-example-chatting-task-agent",
       "to": "tool-use-design",
+      "kind": "related"
+    },
+    {
+      "from": "worked-example-gepa-mechanism",
+      "to": "brainmaxxing-skill-refinement",
       "kind": "related"
     },
     {
